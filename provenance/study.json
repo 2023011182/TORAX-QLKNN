@@ -1,0 +1,102 @@
+{
+  "source": "Manuscript tables and methods. This is descriptive metadata, not a TORAX run configuration.",
+  "title": "Multi-Step Training of Neural Networks with a Differentiable Physics Solver for Tokamak Plasma Transport Simulations",
+  "torax": "2.0.0",
+  "qlknn10d_revision": "de3c1cf04a6c3e7da3a9b752eda61b5c251ec9ff",
+  "qualikiz_reference": "2.8.7",
+  "qualikiz_point_database": "2.4.0",
+  "point_database": "https://zenodo.org/records/3497066",
+  "heating_mw": {
+    "train": [
+      18,
+      20,
+      22
+    ],
+    "validation": [
+      19
+    ],
+    "test_interpolation": [
+      21
+    ],
+    "test_extrapolation": [
+      17,
+      23
+    ]
+  },
+  "profiles": {
+    "duration_s": 80,
+    "output_interval_s": 2,
+    "cells": 25,
+    "scored_rho": "0.25 <= rho < 0.90",
+    "scored_cells": 16,
+    "units": [
+      "keV",
+      "keV",
+      "1e19 m^-3"
+    ],
+    "order": [
+      "Ti",
+      "Te",
+      "ne"
+    ],
+    "initial_frame_scored": false
+  },
+  "pointwise": {
+    "rows": {
+      "train": 6653,
+      "validation": 3247,
+      "test": 4000
+    },
+    "background_groups": {
+      "train": 298,
+      "validation": 141,
+      "test": 170
+    },
+    "learning_rates": [
+      0.00001,
+      0.00003
+    ],
+    "updates_per_rate": 1000,
+    "batch_size": 128,
+    "selected_update": 975,
+    "selected_rate": 0.00003
+  },
+  "coupled": {
+    "paired_starts": [
+      "Pretrained",
+      "Pretrained + pointwise",
+      "Random"
+    ],
+    "methods": [
+      "single-step",
+      "multi-step"
+    ],
+    "optimizer": "Adam",
+    "window_frames": 3,
+    "window_stride": 1,
+    "windows": 117,
+    "updates": 120,
+    "validation_every": 20,
+    "paired_seed": 20261210,
+    "learning_rate": 0.000001,
+    "clip_global_norm": 1,
+    "pointwise_batch_size": 256,
+    "pointwise_loss_weight": 0.1
+  },
+  "evaluation": {
+    "original_steps_per_interval": 16,
+    "retest_steps_per_interval": 128,
+    "mean_over": "Three equal-weight test powers. The score is averaged after evaluating each trajectory.",
+    "columns": {
+      "ti_kev": "Volume-weighted ion temperature RMSE",
+      "te_kev": "Volume-weighted electron temperature RMSE",
+      "ne_1e19_m3": "Volume-weighted electron density RMSE in 10^19 m^-3",
+      "score": "Mean of three normalized squared errors over time and scored cells"
+    }
+  },
+  "evidence": {
+    "manifest": "qlk_experiments/checks/paper_evidence.json",
+    "sha256": "a937c56b7582058b0d5bc3d6c2a26c965a24dbaf18323fd33ee4179de9016bb0",
+    "description": "Digest recorded in the paper for the original manifest. Later validation and retest files are listed separately."
+  }
+}

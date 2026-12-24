@@ -1,0 +1,8 @@
+* text=auto eol=lf
+# The checksums refer to the original bytes, including any original line endings.
+inputs/** -text -diff
+inputs/**/LICENSE -text diff whitespace=cr-at-eol
+inputs/qlknn10d/README.txt -text diff whitespace=cr-at-eol,-blank-at-eol
+*.npz binary
+*.npy binary
+*.nc binary
