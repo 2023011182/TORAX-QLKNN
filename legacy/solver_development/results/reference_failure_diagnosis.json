@@ -1,0 +1,52 @@
+{
+  "checked_utc": "2026-12-10T05:12:24.972355+00:00",
+  "method": "existing logs, local source, official TORAX v2.0.0 documentation; no new solver run",
+  "confirmed": {
+    "pc_sweeps_per_step": 2,
+    "pc_termination": "max_iterations, not residual convergence",
+    "coarse_end_max_scaled_physical_residual": 1.0930407249356855,
+    "fine_end_max_scaled_physical_residual": 0.21220327849546025,
+    "diagnostic_root_target": 0.0001,
+    "refinement_rmse_over_fine_rms": {
+      "Ti": 0.045189217467954505,
+      "Te": 0.15855068216643697,
+      "ne": 0.11102371041718491
+    },
+    "initial_pedestal_mismatch": {
+      "rho": 0.9,
+      "initial_ne_fGW": 1.05,
+      "target_ne_fGW": 0.3,
+      "initial_T_keV": 0.69,
+      "target_T_keV": 1.0
+    },
+    "qualified_short_step": {
+      "dt_s": 0.0001,
+      "residual": 3.835876389267471e-05
+    },
+    "qualikiz_warning_log_files": 326,
+    "qualikiz_total_log_files": 349,
+    "warning_meaning": "contour segmentation reaches maxM; not proof every returned flux is invalid",
+    "full_contour_repeatability": "sampled identical input repeated with zero flux differences"
+  },
+  "interpretation": "Finite-iteration stiff transient integration is underresolved. Nonlinear iteration error, time discretization and Pereverzev lag are mixed in current coarse/fine comparison. Root cause contributions not isolated by ablation. Intrinsic inability of TORAX or QuaLiKiz is not established.",
+  "unresolved": [
+    "effect of boundary-compatible initialization",
+    "flux sensitivity to contour maxM and quadrature tolerance",
+    "time convergence at converged inner iteration",
+    "physical version/species consistency with A"
+  ],
+  "evidence": [
+    "src/reference_pc.py",
+    "src/reference_generate.py",
+    "logs/reference_pc_calibration.log",
+    "logs/reference_production_physical.log",
+    "logs/reference_repeatability.jsonl",
+    "results/reference_pc_refinement_20_2s.json",
+    "vendor/QuaLiKiz/src/calcroutines.f90"
+  ],
+  "sources": [
+    "https://torax.readthedocs.io/en/v2.0.0/physics_models/transport.html",
+    "https://torax.readthedocs.io/en/v2.0.0/configuration/solver.html",
+    "https://torax.readthedocs.io/en/v2.0.0/configuration/transport.html"
+  ]
+}

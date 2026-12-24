@@ -1,0 +1,16 @@
+{
+  "python": "3.12.3",
+  "packages": {
+    "jax": "0.12.1",
+    "jaxlib": "0.12.1",
+    "optax": "0.2.9",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "reportlab": "5.1.3",
+    "Pillow": "13.0.0"
+  },
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "original_platform": "Linux; GPU JAX runtime",
+  "notes": "CPU JAX can be used for verification and training; performance and exact floating-point replay may differ."
+}

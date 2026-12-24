@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "autodiff": 0.0020012103797387177,
+  "finite_difference": 0.002001213072433893,
+  "relative_error": 1.345533284557045e-06,
+  "epsilon": 0.0001
+}

@@ -1,0 +1,2 @@
+# Lean path for tools/reproduce.py. Use Python 3.13 for the recorded environment.
+numpy==2.5.5

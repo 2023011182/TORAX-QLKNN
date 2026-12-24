@@ -36,6 +36,27 @@ def training_files(records):
     return fixed
 
 
+def verify_choice(work, key, result, paths):
+    """Replay validation-only selection, including the documented last-iterate fallback."""
+    for mode in ("single", "multi"):
+        chosen = paths[key + "_" + mode]
+        require(chosen == result["choice"][mode], f"Lock differs from training result: {key}/{mode}")
+        valid = []
+        for step in range(0, 121, 20):
+            row = read(child(work, f"runs/{key}/val_{mode}_{step:03d}.json"))
+            require(row["mode"] == mode and row["update"] == step and row["power"] == 19,
+                    f"Unexpected selection input: {key}/{mode}/{step}")
+            if row["complete"]:
+                require(row["valid_until_s"] == 80 and row["score"] is not None,
+                        "Incomplete validation candidate")
+                valid.append((row["score"], step))
+            if step == chosen["update"]:
+                require(chosen["snapshot"] == row["snapshot"], f"Different selected checkpoint: {key}/{mode}")
+        winner = min(valid) if valid else (None, 120)
+        require((chosen["score"], chosen["update"]) == winner and chosen["complete_validation_found"] == bool(valid),
+                f"Checkpoint was not selected by the validation protocol: {key}/{mode}")
+
+
 def confirm_selection(out):
     """Enforce the same source, protocol, schedule and checkpoint links as heldout.py."""
     work = out / EXP
@@ -51,6 +72,7 @@ def confirm_selection(out):
     for key, expected in lock["results"].items():
         path = child(work, f"runs/{key}/result.json")
         require(digest(path) == expected and read(path)["updates"] == 120, f"Incomplete run: {key}")
+        verify_choice(work, key, read(path), lock["paths"])
     require(set(lock["sources"]) == {"paired_training", "paired_support", "train_joint",
                                      "trainable_qlknn", "train_offline"}, "Source list changed")
     for key, expected in lock["sources"].items():
@@ -93,8 +115,7 @@ def prepare(out, evaluation=False):
         require(digest(dest) == records[name], f"Copy mismatch: {name}")
     message = "Evaluation data and release record verified" if evaluation else "Training inputs only, no fitted model or test labels"
     print(f"OK  {message}. {len(names)} files at {out}")
-    print("Run in a disposable Linux environment mounted at /root/shared-nvme/coursework.")
-    print("Training imports modify the installed TORAX package. See README.md before running.")
+    print("Use tools/run_stage.py in a Linux venv to keep TORAX changes in a disposable copy.")
 
 
 if __name__ == "__main__":

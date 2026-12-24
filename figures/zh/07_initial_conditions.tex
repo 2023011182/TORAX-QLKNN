@@ -1,0 +1,47 @@
+% 在三项剖面和综合评分上，多步相对单步的误差降幅
+\begin{tikzpicture}[diagram]
+\path[use as bounding box] (0,0) rectangle (395,143);
+\symbA{75}{134}{2.3}
+\node[anchor=west] at (83,134) {预训练起点};
+\symbD{214}{134}{2.65}
+\node[anchor=west] at (222,134) {预训练 + 逐点起点};
+\path[fill=pale!76!white] (203,22) rectangle (385,111);
+\node[tick] at (132.8,118) {单步误差较小};
+\node[tick] at (294,118) {多步误差较小};
+\draw[guide] (73,22) -- (73,111);
+\node[tick] at (73,14) {$-1.0$};
+\draw[guide] (138,22) -- (138,111);
+\node[tick] at (138,14) {$-0.5$};
+\draw[draw=soft,line width=.7bp] (203,22) -- (203,111);
+\node[tick] at (203,14) {0};
+\draw[guide] (268,22) -- (268,111);
+\node[tick] at (268,14) {$0.5$};
+\draw[guide] (333,22) -- (333,111);
+\node[tick] at (333,14) {$1.0$};
+\draw[axisline] (73,22) -- (385,22);
+\node[anchor=east] at (54,101) {离子温度};
+\draw[draw=hair,line width=1bp] (239.4,104) -- (268,98);
+\symbA{239.4}{104}{2.25}
+\symbD{268}{98}{2.67}
+\node[tick,anchor=east,text=blue] at (233.4,104) {$0.28$};
+\node[tick,anchor=west,text=teal] at (274,98) {$0.50$};
+\node[anchor=east] at (54,78.5) {电子温度};
+\draw[draw=hair,line width=1bp] (109.4,81.5) -- (339.5,75.5);
+\symbA{109.4}{81.5}{2.25}
+\symbD{339.5}{75.5}{2.67}
+\node[tick,anchor=east,text=blue] at (103.4,81.5) {$-0.72$};
+\node[tick,anchor=west,text=teal] at (345.5,75.5) {$1.05$};
+\node[anchor=east] at (54,56) {电子密度};
+\draw[draw=hair,line width=1bp] (327.8,59) -- (331.7,53);
+\symbA{327.8}{59}{2.25}
+\symbD{331.7}{53}{2.67}
+\node[tick,anchor=east,text=blue] at (321.8,59) {$0.96$};
+\node[tick,anchor=west,text=teal] at (337.7,53) {$0.99$};
+\node[font=\figemph,anchor=east] at (54,33.5) {综合评分};
+\draw[draw=hair,line width=1bp] (271.9,36.5) -- (366.8,30.5);
+\symbA{271.9}{36.5}{2.25}
+\symbD{366.8}{30.5}{2.67}
+\node[tick,anchor=east,text=blue] at (265.9,36.5) {$0.53$};
+\node[tick,anchor=west,text=teal] at (372.8,30.5) {$1.26$};
+\node[tick] at (212,3) {多步相对单步的误差降幅（\%）};
+\end{tikzpicture}

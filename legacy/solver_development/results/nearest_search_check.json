@@ -1,0 +1,14 @@
+{
+  "method": "exact Cartesian separable kNN vs exhaustive 345600-point grid per query",
+  "max_squared_distance_errors": [
+    4.440892098500626e-16,
+    8.881784197001252e-16,
+    4.440892098500626e-16
+  ],
+  "group_counts": [
+    117600,
+    25200,
+    25200
+  ],
+  "seed": 20261211
+}

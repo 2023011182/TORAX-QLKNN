@@ -1,0 +1,177 @@
+[
+  {
+    "id": "E01",
+    "path": "src/standalone_transport.py",
+    "locator": "equations, reference integration, geometry and sources",
+    "sha256": "d067cf738243036e2fa917e88ce037aafe8a73cc63414b35bbe893bc8dfa0d82",
+    "verification": "agent inspected; human verification pending"
+  },
+  {
+    "id": "E02",
+    "path": "src/coursework2_reference.py",
+    "locator": "seven power settings and time refinement protocol",
+    "sha256": "990e552c0ad6253b5c18cbfb542d5018ff9d95bf7d021449423ce9b2abcba7a9",
+    "verification": "agent inspected; human verification pending"
+  },
+  {
+    "id": "E03",
+    "path": "src/coursework2_sim.py",
+    "locator": "student MLP and differentiable finite-volume discretization",
+    "sha256": "641257a7aef735e53bd456e37f1c295c07134bfc919c8c31b9141184f8cb82af",
+    "verification": "agent inspected; human verification pending"
+  },
+  {
+    "id": "E04",
+    "path": "src/coursework2_train.py",
+    "locator": "data division, matched optimization, metrics",
+    "sha256": "b41e9a0c75f2f438341db447df186021fbf354d454ad3188444df6039b27b97b",
+    "verification": "agent inspected; human verification pending"
+  },
+  {
+    "id": "E05",
+    "path": "coursework2/teacher_audits.json",
+    "locator": "time refinement results for seven cases",
+    "sha256": "125b22becbcbd532425e37556b9b60690d745adacbc14430c166f3e5dc60aba1",
+    "verification": "agent inspected; human verification pending"
+  },
+  {
+    "id": "E06",
+    "path": "coursework2/validated/metrics.json",
+    "locator": "held-out trajectories, point nRMSE and mean RMSE",
+    "sha256": "ad9d74b546635a81e40edfe00738f3a097d2c9cfea2de57909f32161b59fdd06",
+    "verification": "agent inspected; human verification pending"
+  },
+  {
+    "id": "E07",
+    "path": "coursework2/validated/gradient_audit.json",
+    "locator": "finite difference gradient direction",
+    "sha256": "0073b825e2908c4ec99dab6bd3e45992b31c8135554d39d70153aff2a0735cd8",
+    "verification": "agent inspected; human verification pending"
+  },
+  {
+    "id": "E08",
+    "path": "coursework2/validated/student_discretization.json",
+    "locator": "true closure, three numerical steps",
+    "sha256": "c1bfd147bc6167324cd482ad0fcf4e4190d3d89bdbfcef0c87a4ca66b8ea7d04",
+    "verification": "agent inspected; human verification pending"
+  },
+  {
+    "id": "E09",
+    "path": "coursework2/validated/audit.json",
+    "locator": "recomputed saved predictions and hashes",
+    "sha256": "be40db0ad49ad1e9ff9bf1e57cca61b0df08a214db2ea5748308de7f1369adec",
+    "verification": "agent inspected; human verification pending"
+  },
+  {
+    "id": "E10",
+    "path": "coursework2/validated/B_history.json",
+    "locator": "B checkpoint selection",
+    "sha256": "0e795f368b35de141af69970404677c48109f645b69800f3555672c7678caa8f",
+    "verification": "agent inspected; human verification pending"
+  },
+  {
+    "id": "E11",
+    "path": "coursework2/validated/C_history.json",
+    "locator": "C checkpoint selection",
+    "sha256": "dcd3eb02e18109c44cb29c969c0cee5fa3db2b1599c9983fcfdfd5d81cd96ba0",
+    "verification": "agent inspected; human verification pending"
+  },
+  {
+    "id": "E12",
+    "path": "coursework2/validated/single_history.json",
+    "locator": "S checkpoint selection",
+    "sha256": "71c2a4011d50b30b35b2ac6a091ab8b6b90e8a02b1b8e6b04b01a98ef31f6655",
+    "verification": "agent inspected; human verification pending"
+  },
+  {
+    "id": "E13",
+    "path": "coursework2/validated/mean_rmse.png",
+    "locator": "mean RMSE figure",
+    "sha256": "979c182739a86f7fe043f68799aa05558f490b9bb4ab1026f616106539e657cc",
+    "verification": "agent inspected; human verification pending"
+  },
+  {
+    "id": "E14",
+    "path": "coursework2/validated/profiles_21MW.png",
+    "locator": "21 MW profiles at 20 and 80 seconds",
+    "sha256": "509fb4c2e881fccf9bab6fb9d4b99580198d23f7e023c34477ac157dd08408a1",
+    "verification": "agent inspected; human verification pending"
+  },
+  {
+    "id": "E15",
+    "path": "coursework2/validated/window_diagnostic.json",
+    "locator": "fixed B 117 windows and 9 gradient diagnostics",
+    "sha256": "a811da8a8b361edbfd95dbe4d1248a99005f5eb73e99646e9096bf566f0cc4b2",
+    "verification": "agent inspected; human verification pending"
+  },
+  {
+    "id": "E16",
+    "path": "src/coursework2_window_diagnostic.py",
+    "locator": "post hoc diagnostic implementation",
+    "sha256": "e5709681f8a5e56c4209a793b202ccd23518eee0b40632549d6ce22447de6ddf",
+    "verification": "agent inspected; human verification pending"
+  },
+  {
+    "id": "E17",
+    "path": "coursework2/validated/A_21MW.npz",
+    "locator": "saved 21 MW prediction and reference, with corresponding B, C and single arrays",
+    "sha256": "55935ee2ac672f51ae8768fd76354c4ec0eecce5512ee58b6b10ef014e0ae540",
+    "verification": "agent inspected; human verification pending"
+  },
+  {
+    "id": "E18",
+    "path": "coursework2/A_direct_trajectory/protocol.json",
+    "locator": "matched initialization method",
+    "sha256": "5a5fad16264b5a47310e6e49feda28a2b1db0f770feca3bd28e04eeaacec9747",
+    "verification": "agent inspected; human verification pending"
+  },
+  {
+    "id": "E19",
+    "path": "coursework2/A_direct_trajectory/audit.json",
+    "locator": "validation history, test errors, audited comparisons",
+    "sha256": "9839df8ee126accc5c776d30767dd93af29207ee72afe2ac7b325608486df046",
+    "verification": "agent inspected; human verification pending"
+  },
+  {
+    "id": "E20",
+    "path": "coursework2/random_continued/protocol.json",
+    "locator": "matched continuation and predeclared stopping criterion",
+    "sha256": "60702621f14525533d0d682d677627518e9be93e5da97ff7141aabce6588bf07",
+    "verification": "agent inspected; human verification pending"
+  },
+  {
+    "id": "E21",
+    "path": "coursework2/random_continued/training_summary.json",
+    "locator": "validation curves and selected update",
+    "sha256": "9a7bd6dfe057eea14c27b0617b7c92ff932143f3bc66ebb48ed9d10c2c6995b2",
+    "verification": "agent inspected; human verification pending"
+  },
+  {
+    "id": "E22",
+    "path": "coursework2/random_continued/audit.json",
+    "locator": "held-out errors and paired initialization analysis",
+    "sha256": "2c36fc7b8bf1f0de4cafd5f1b3ab761c8c99a4eb061731b49d2032d1dceae4a0",
+    "verification": "agent inspected; human verification pending"
+  },
+  {
+    "id": "E23",
+    "path": "coursework2/random_initialization/audit.json",
+    "locator": "120-update intermediate baseline",
+    "sha256": "4fcbcdf3d5d591bf07efb7f3d1112e0b8cf0bc57d4ca16749f49ae0cd3c0e1a0",
+    "verification": "agent inspected; human verification pending"
+  },
+  {
+    "id": "E24",
+    "path": "coursework2/validated/C_history.json",
+    "locator": "B initialized multi-step validation curve",
+    "sha256": "dcd3eb02e18109c44cb29c969c0cee5fa3db2b1599c9983fcfdfd5d81cd96ba0",
+    "verification": "agent inspected; human verification pending"
+  },
+  {
+    "id": "E25",
+    "path": "coursework2/validated/single_history.json",
+    "locator": "B initialized single-interval validation curve",
+    "sha256": "71c2a4011d50b30b35b2ac6a091ab8b6b90e8a02b1b8e6b04b01a98ef31f6655",
+    "verification": "agent inspected; human verification pending"
+  }
+]

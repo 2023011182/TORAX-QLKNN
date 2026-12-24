@@ -1,0 +1,9 @@
+{
+  "selected_learning_rate": 3e-05,
+  "selected_update": 975,
+  "validation_score": 0.1398420245604695,
+  "checkpoint": "weights/B.pkl",
+  "checkpoint_sha256": "134f619c20dda91904735d308ee5f1d01a0124f4c3747a9a53bee8801c80ab12",
+  "all_candidates_completed": true,
+  "test_labels_used": false
+}

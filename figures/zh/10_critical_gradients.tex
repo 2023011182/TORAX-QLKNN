@@ -1,0 +1,60 @@
+% 三组共同识别的扫描线。数值依据临界梯度定位记录 E041。
+\begin{tikzpicture}[diagram]
+\path[use as bounding box] (0,0) rectangle (395,148);
+\symbA{53}{139}{2.3}
+\node[anchor=west] at (60,139) {预训练};
+\symbB{136}{139}{2.3}
+\node[anchor=west] at (143,139) {预训练 + 逐点};
+\symbD{252}{139}{2.3}
+\node[anchor=west] at (259,139) {预训练 + 逐点 + 多步};
+\node[font=\figlabel,rotate=90] at (7,52.5) {平均绝对偏差};
+\path[fill=light,rounded corners=1bp] (34,109) rectangle (146,125);
+\node[subtitle] at (90,117) {ITG（79 条）};
+\draw[axisline] (35,8) -- (145,8);
+\node[tick,anchor=east] at (30,8) {0.0};
+\draw[guide] (35,37.6667) -- (145,37.6667);
+\node[tick,anchor=east] at (30,37.6667) {0.5};
+\draw[guide] (35,67.3333) -- (145,67.3333);
+\node[tick,anchor=east] at (30,67.3333) {1.0};
+\draw[guide] (35,97) -- (145,97);
+\node[tick,anchor=east] at (30,97) {1.5};
+\draw[axisline] (35,8) -- (35,97);
+\draw[draw=soft,line width=.87bp] (52,57.751) -- (90,47.9847);
+\draw[draw=soft,line width=.87bp] (90,47.9847) -- (128,44.0509);
+\symbA{52}{57.751}{2.45}
+\node[font=\figlabel,text=blue,fill=white,inner sep=0.4bp] at (52,67.251) {0.8385};
+\symbB{90}{47.9847}{2.45}
+\node[font=\figlabel,text=amber,fill=white,inner sep=0.4bp] at (90,57.4847) {0.6739};
+\symbD{128}{44.0509}{2.45}
+\node[font=\figlabel,text=teal,fill=white,inner sep=0.4bp] at (128,53.5509) {0.6076};
+\path[fill=light,rounded corners=1bp] (157,109) rectangle (269,125);
+\node[subtitle] at (213,117) {TEM（18 条）};
+\draw[axisline] (158,8) -- (268,8);
+\draw[guide] (158,37.6667) -- (268,37.6667);
+\draw[guide] (158,67.3333) -- (268,67.3333);
+\draw[guide] (158,97) -- (268,97);
+\draw[axisline] (158,8) -- (158,97);
+\draw[draw=soft,line width=.87bp] (175,53.2891) -- (213,84.629);
+\draw[draw=soft,line width=.87bp] (213,84.629) -- (251,82.3387);
+\symbA{175}{53.2891}{2.45}
+\node[font=\figlabel,text=blue,fill=white,inner sep=0.4bp] at (175,43.2891) {0.7633};
+\symbB{213}{84.629}{2.45}
+\node[font=\figlabel,text=amber,fill=white,inner sep=0.4bp] at (213,94.129) {1.2915};
+\symbD{251}{82.3387}{2.45}
+\node[font=\figlabel,text=teal,fill=white,inner sep=0.4bp] at (251,91.8387) {1.2529};
+\path[fill=light,rounded corners=1bp] (280,109) rectangle (392,125);
+\node[subtitle] at (336,117) {ETG（76 条）};
+\draw[axisline] (281,8) -- (391,8);
+\draw[guide] (281,37.6667) -- (391,37.6667);
+\draw[guide] (281,67.3333) -- (391,67.3333);
+\draw[guide] (281,97) -- (391,97);
+\draw[axisline] (281,8) -- (281,97);
+\draw[draw=soft,line width=.87bp] (298,34.3381) -- (336,32.208);
+\draw[draw=soft,line width=.87bp] (336,32.208) -- (374,26.5476);
+\symbA{298}{34.3381}{2.45}
+\node[font=\figlabel,text=blue,fill=white,inner sep=0.4bp] at (298,43.8381) {0.4439};
+\symbB{336}{32.208}{2.45}
+\node[font=\figlabel,text=amber,fill=white,inner sep=0.4bp] at (336,41.708) {0.4080};
+\symbD{374}{26.5476}{2.45}
+\node[font=\figlabel,text=teal,fill=white,inner sep=0.4bp] at (374,36.0476) {0.3126};
+\end{tikzpicture}

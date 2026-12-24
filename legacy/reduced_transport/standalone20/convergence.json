@@ -1,0 +1,49 @@
+{
+  "verified": true,
+  "reference_kind": "independent_reduced_finite_volume_model",
+  "solver": "scipy Radau",
+  "assumption": "circular fixed torus, fuelling and pedestal prescribed, phenomenological critical-gradient closure",
+  "power_MW": 20,
+  "duration_s": 80,
+  "radial_cells": 25,
+  "heating_integral_W": 20000000.000000007,
+  "step_cap_s": [
+    0.5,
+    0.25,
+    0.125
+  ],
+  "step_statistics": [
+    {
+      "steps": 289,
+      "max_accepted_step": 0.5,
+      "rhs_calls": 2347
+    },
+    {
+      "steps": 433,
+      "max_accepted_step": 0.2500000000000071,
+      "rhs_calls": 3346
+    },
+    {
+      "steps": 737,
+      "max_accepted_step": 0.1250000000000009,
+      "rhs_calls": 5459
+    }
+  ],
+  "metric": "shell-volume weighted space-time relative RMSE",
+  "relative_tolerance": 0.01,
+  "coarse_medium": {
+    "T_i": 1.597820456201897e-09,
+    "T_e": 7.779543542889578e-10,
+    "n_e": 3.16138709588445e-10
+  },
+  "medium_fine": {
+    "T_i": 9.820075175777068e-10,
+    "T_e": 3.3806215601355556e-09,
+    "n_e": 5.557095201541835e-10
+  },
+  "terminal_medium_fine": {
+    "T_i": 1.0697128070167351e-12,
+    "T_e": 4.5350297689089786e-14,
+    "n_e": 2.6249391912534035e-14
+  }
+}

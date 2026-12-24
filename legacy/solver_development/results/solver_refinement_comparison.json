@@ -1,0 +1,52 @@
+[
+  {
+    "complete": true,
+    "last_time_s": 80.0,
+    "accepted_steps": 80,
+    "sim_error": "SimError.NO_ERROR",
+    "positive_profiles": true,
+    "failed_time_s": null,
+    "backtracks": 0,
+    "nonzero_solver_errors": 0,
+    "nonfinite_values": 0,
+    "rmse": {
+      "T_i": 0.01006856686660917,
+      "T_e": 0.07833601227032481,
+      "n_e": 0.02878945600541234
+    },
+    "scored_times": 40,
+    "full_trajectory_score": true,
+    "reference": "A_newton_dt1",
+    "prediction": "A_linear15_dt1",
+    "relative_to_rms_profile": {
+      "T_i": 0.0034237928204657454,
+      "T_e": 0.014368888338506467,
+      "n_e": 0.008081940478696885
+    }
+  },
+  {
+    "complete": true,
+    "last_time_s": 80.0,
+    "accepted_steps": 40,
+    "sim_error": "SimError.NO_ERROR",
+    "positive_profiles": true,
+    "failed_time_s": null,
+    "backtracks": 0,
+    "nonzero_solver_errors": 0,
+    "nonfinite_values": 0,
+    "rmse": {
+      "T_i": 0.03169515799480336,
+      "T_e": 0.14676524224046983,
+      "n_e": 0.058559150418230684
+    },
+    "scored_times": 40,
+    "full_trajectory_score": true,
+    "reference": "A_newton_dt1",
+    "prediction": "A",
+    "relative_to_rms_profile": {
+      "T_i": 0.010777864995465946,
+      "T_e": 0.026920611818353153,
+      "n_e": 0.01643905908031831
+    }
+  }
+]

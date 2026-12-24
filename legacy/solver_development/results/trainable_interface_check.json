@@ -1,0 +1,29 @@
+{
+  "forward_max_abs": 0.0,
+  "check_loss": 0.00039423383325668535,
+  "gradient_norm": {
+    "net_etgleading": 0.020180519467740774,
+    "net_gamma_max": 0.19529476910099372,
+    "net_itgleading": 0.05558894417435851,
+    "net_itgpfediv": 0.030357477326998908,
+    "net_itgqediv": 0.046047726910388866,
+    "net_temleading": 0.08357685213663599,
+    "net_tempfediv": 0.026567658815722737,
+    "net_temqidiv": 0.023803266196542685
+  },
+  "parameter_counts": {
+    "net_itgleading": 34433,
+    "net_itgqediv": 34433,
+    "net_itgpfediv": 34433,
+    "net_temleading": 34433,
+    "net_temqidiv": 34433,
+    "net_tempfediv": 34433,
+    "net_etgleading": 34433,
+    "net_gamma_max": 34433,
+    "total": 275464
+  },
+  "devices": [
+    "cuda:0"
+  ],
+  "note": "Artificial labels only for derivative verification, never training data."
+}

@@ -1,0 +1,13 @@
+{
+  "analytic_offsets": [
+    1,
+    2,
+    3
+  ],
+  "computed_rmse": {
+    "T_i": 1.0,
+    "T_e": 2.0,
+    "n_e": 3.0
+  },
+  "extrapolation_rejected": true
+}

@@ -1,0 +1,35 @@
+% 各图共用的标记、线型和色板。长度以 bp 标记，按 5.5 英寸的栏宽绘制。
+\definecolor{ink}{HTML}{142C43}
+\definecolor{soft}{HTML}{415A71}
+\definecolor{hair}{HTML}{A9BACA}
+\definecolor{gridc}{HTML}{D6E0E8}
+\definecolor{light}{HTML}{F2F6F9}
+\definecolor{pale}{HTML}{E9F4F4}
+\definecolor{blue}{HTML}{225E9F}
+\definecolor{amber}{HTML}{B6530E}
+\definecolor{purple}{HTML}{794494}
+\definecolor{teal}{HTML}{007468}
+\definecolor{alertc}{HTML}{AD3843}
+\newcommand{\figlabel}{\fontsize{8.6pt}{10.1pt}\selectfont}
+\newcommand{\figsmall}{\fontsize{8pt}{9.4pt}\selectfont}
+\newcommand{\figemph}{\fontsize{9.3pt}{11pt}\selectfont\bfseries}
+\tikzset{
+ diagram/.style={x=1bp,y=1bp,line join=round,line cap=round,>=Stealth,
+  every node/.style={text=ink,font=\figlabel,inner sep=0pt,outer sep=0pt}},
+ tick/.style={font=\figsmall,text=soft},
+ subtitle/.style={font=\figemph,text=ink}, 
+ guide/.style={draw=gridc,line width=.38bp},
+ axisline/.style={draw=hair,line width=.54bp},
+ flow/.style={-{Stealth[length=4.1bp,width=4bp]},line width=.88bp,draw=ink},
+ loopline/.style={-{Stealth[length=4bp,width=3.7bp]},line width=.85bp,draw=teal},
+ refcurve/.style={draw=ink,line width=1.40bp},
+ precurve/.style={draw=blue,line width=1.00bp,dash pattern=on 4.4bp off 2.1bp},
+ loccurve/.style={draw=amber,line width=.97bp,dash pattern=on 4bp off 1.6bp on .85bp off 1.6bp},
+ manycurve/.style={draw=teal,line width=1.13bp},
+ onecurve/.style={draw=purple,line width=1.03bp,dash pattern=on 1.35bp off 2.4bp},
+} 
+\newcommand{\symbA}[3]{\draw[draw=blue,fill=white,line width=.74bp] (#1-#3,#2-#3) rectangle (#1+#3,#2+#3);}
+\newcommand{\symbB}[3]{\draw[draw=amber,fill=white,line width=.74bp] (#1,#2+1.24*#3) -- (#1-1.13*#3,#2-.86*#3) -- (#1+1.13*#3,#2-.86*#3) -- cycle;}
+\newcommand{\symbC}[3]{\draw[draw=purple,fill=white,line width=.8bp] (#1,#2+1.25*#3) -- (#1-1.25*#3,#2) -- (#1,#2-1.25*#3) -- (#1+1.25*#3,#2) -- cycle;}
+\newcommand{\symbD}[3]{\draw[draw=white,fill=teal,line width=.38bp] (#1,#2) circle[radius=#3bp];}
+\newcommand{\keyline}[5]{\draw[#1] (#2,#3)--(#2+18,#3);#4\node[anchor=west] at (#2+21,#3) {#5};}

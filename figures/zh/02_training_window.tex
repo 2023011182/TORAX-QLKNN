@@ -1,0 +1,45 @@
+% 四秒窗口中对照单步重置和多步反馈。预测、监督与时间索引一一对应。
+\begin{tikzpicture}[diagram]
+\path[use as bounding box] (0,0) rectangle (395,165);
+\draw[axisline] (2,141) -- (393,141);
+\node[font=\figemph] at (35,155) {$t$};
+\fill[ink] (35,141) circle (1.65bp);
+\node[font=\figemph] at (144,155) {$t+2$ s};
+\fill[ink] (144,141) circle (1.65bp);
+\node[font=\figemph] at (353,155) {$t+4$ s};
+\fill[ink] (353,141) circle (1.65bp);
+\path[fill=soft!5!white,draw=soft,line width=.72bp,rounded corners=3bp] (2.5,62.5) rectangle (67.5,101.5);
+\node[text=soft,font=\figemph] at (35,90) {参考初态};
+\node[text=soft,font=\normalsize] at (35,75) {$x_t^\star$};
+\path[fill=blue!5!white,draw=blue,line width=.72bp,rounded corners=3bp] (111.5,62.5) rectangle (176.5,101.5);
+\node[text=blue,font=\figemph] at (144,90) {中点预测};
+\node[text=blue,font=\normalsize] at (144,75) {$\widehat x_{t+2}$};
+\draw[flow] (69,82) -- (110,82);
+\node[tick] at (89,91) {推进 2 s};
+\path[fill=purple!5!white,draw=purple,line width=.72bp,rounded corners=3bp] (201.5,91.5) rectangle (276.5,130.5);
+\node[text=purple,font=\figemph] at (239,119) {重置为参考态};
+\node[text=purple,font=\normalsize] at (239,104) {$x^\star_{t+2}$};
+\path[fill=purple!5!white,draw=purple,line width=.72bp,rounded corners=3bp] (314,91.5) rectangle (392,130.5);
+\node[text=purple,font=\figemph] at (353,119) {单步训练};
+\node[text=purple,font=\normalsize] at (353,104) {$\widehat x^{\text{单步}}_{t+4}$};
+\draw[draw=purple,line width=.93bp,dash pattern=on 3bp off 2bp,-{Stealth[length=4.2bp,width=3.6bp]}] (278,111) -- (312,111);
+\node[tick] at (295,120) {推进 2 s};
+\draw[draw=purple,line width=.93bp,dash pattern=on 3bp off 2bp,-{Stealth[length=4.2bp,width=3.6bp]},rounded corners=3bp] (177,82)--(187,82)--(187,111)--(200,111);
+\path[fill=teal!5!white,draw=teal,line width=.72bp,rounded corners=3bp] (201.5,33.5) rectangle (276.5,72.5);
+\node[text=teal,font=\figemph] at (239,61) {保留预测态};
+\node[text=teal,font=\normalsize] at (239,46) {$\widehat x_{t+2}$};
+\path[fill=teal!5!white,draw=teal,line width=.72bp,rounded corners=3bp] (314,33.5) rectangle (392,72.5);
+\node[text=teal,font=\figemph] at (353,61) {多步训练};
+\node[text=teal,font=\normalsize] at (353,46) {$\widehat x^{\text{多步}}_{t+4}$};
+\draw[loopline] (278,53) -- (312,53);
+\node[tick] at (295,62) {推进 2 s};
+\draw[loopline,rounded corners=3bp] (177,82)--(187,82)--(187,53)--(200,53);
+\draw[draw=blue,line width=.73bp,dash pattern=on 1.2bp off 1.8bp] (142,61) -- (142,29);
+\draw[draw=soft,line width=.73bp,dash pattern=on 1.2bp off 1.8bp] (353,32) -- (353,28);
+\path[fill=light,rounded corners=2bp] (2,2) rectangle (392,26);
+\node[text=ink,font=\figemph] at (35,14) {共同监督};
+\node[text=soft] at (144,14) {比较预测与参考中点};
+\node[text=soft] at (310,14) {比较预测与参考终点};
+\draw[axisline] (66,8) -- (66,20);
+\draw[axisline] (226,8) -- (226,20);
+\end{tikzpicture}

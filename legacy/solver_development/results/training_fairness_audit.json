@@ -1,0 +1,88 @@
+{
+  "audit_kind": "Independent static source review; not evidence that C/single completed",
+  "created_utc": "2026-12-09T21:23:30.879376+00:00",
+  "reviewer": "point_data_b",
+  "source": "/root/shared-nvme/coursework/src/train_joint.py",
+  "audited_source_sha256": "07668f78a70b4ebf3d1a0bb41d9eebe17a38cff9b4a7f0a92d68077e08d62b6c",
+  "current_source_sha256_at_report_write": "07668f78a70b4ebf3d1a0bb41d9eebe17a38cff9b4a7f0a92d68077e08d62b6c",
+  "source_unchanged_since_review": true,
+  "scope": "C/single paired sampling, optimization budget, reset semantics, failure handling, validation/test isolation, and controlled-teacher provenance",
+  "source_modifications_by_reviewer": false,
+  "findings": {
+    "paired_sampling": {
+      "status": "pass_by_inspection",
+      "seed": 20261210,
+      "windows": 117,
+      "updates_per_group": 120,
+      "targets_per_update": 2,
+      "target_exposures_per_group": 240,
+      "aux_batch": 256,
+      "aux_row_exposures_per_group": 30720,
+      "first_epoch_unique_windows": 117,
+      "extra_window_indices": [
+        90,
+        110,
+        72
+      ],
+      "detail": "Both groups pre-generate the same window permutations and auxiliary row indices from the same NumPy RNG seed, dataset and arguments. Queue supplies identical common arguments."
+    },
+    "initialization_and_optimizer": {
+      "status": "pass_by_inspection",
+      "detail": "Both reload the same locked B checkpoint and start fresh Adam moments; all eight networks and all layers enter the parameter tree and optimizer. Same learning rate, clipping, auxiliary weights and update count."
+    },
+    "reset_semantics": {
+      "status": "pass_by_inspection",
+      "C": "Reset only at the start of each four-second window. The second two-second interval consumes the predicted first-interval state and post, retaining cross-interval parameter gradients.",
+      "single": "Reset state and post to reference at the start of each of the two two-second intervals, predicting the same two target profiles. Combine the two losses into one update.",
+      "terminology_limit": "A two-second scoring interval may include multiple adaptive internal integration steps. Single denotes one supervised scoring interval, not necessarily one internal TORAX step."
+    },
+    "budget_interpretation": {
+      "status": "matched_supervision_and_updates",
+      "detail": "Equal labels, auxiliary row exposures and optimizer updates do not guarantee equal accepted internal solver steps or wall-clock compute."
+    },
+    "validation": {
+      "status": "pass_by_inspection",
+      "power_MW": 19,
+      "duration_s": 80,
+      "validation_updates": [
+        0,
+        20,
+        40,
+        60,
+        80,
+        100,
+        120
+      ],
+      "detail": "Both groups select the lowest finite full-free-run trajectory loss, including update-zero B. Ties retain the earlier checkpoint. Auxiliary point-validation metrics are logged but do not select checkpoints."
+    },
+    "test_sealing": {
+      "status": "pass_by_inspection",
+      "detail": "Training and formal gradient checks read only reference train 18/20/22 MW, validation 19 MW, point_train and point_val. No point_test or 17/21/23 MW reference files are opened by train_joint.py."
+    },
+    "failed_windows": {
+      "status": "no_silent_resampling",
+      "detail": "Nonconverged/nonfinite training windows raise immediately. No failed sample is skipped, replaced or retried with a different window. An optimizer proposal is computed before the host check but the failed job exits and does not count as a completed paired experiment."
+    },
+    "completion_marker": {
+      "status": "mandatory",
+      "detail": "weights/C.pkl or weights/single.pkl may exist as initial B or an intermediate best checkpoint even after failure. File existence alone is not completion. Require results/CS_DONE.json and both recorded checkpoint hashes, plus complete group logs/metadata."
+    },
+    "gradient_gate": {
+      "status": "queue_path_safe_direct_run_requires_care",
+      "detail": "Main --queue freezes B/reference/config versions, verifies point/source hashes, then runs a fresh formal --check-only before C and single with common locked inputs. A direct run only checks the passed boolean in results/gradient_check.json and does not bind that report to the current B/config/reference hashes. A new experiment must run its own formal checks with its current inputs."
+    },
+    "controlled_teacher_isolation": {
+      "status": "required_for_synthetic_fallback",
+      "detail": "Changing only --reference-dir is insufficient: ROOT also controls output weights/results, gradient reports, A and point-data paths. Controlled/synthetic teacher work must use an independent experiment ROOT or equivalent complete namespace isolation and must not overwrite real-QuaLiKiz experiment artifacts."
+    },
+    "source_labels": {
+      "status": "required_for_synthetic_fallback",
+      "detail": "The reviewed formal_gradient_checks contains a hard-coded True QuaLiKiz training trajectories provenance string. Synthetic/controlled teachers require an explicit independent source label identifying A plus fixed transport coefficient factors and must never be described as true QuaLiKiz reference data or physical-accuracy validation."
+    }
+  },
+  "limitations": [
+    "Static review does not establish that training ran, gradients passed on a particular teacher, or final checkpoint accuracy improved.",
+    "Pair manifests and completion hashes must be checked after both runs finish."
+  ],
+  "communication": "Findings sent to root and torax_training_review. No review scope expansion requested."
+}

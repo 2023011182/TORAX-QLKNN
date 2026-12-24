@@ -1,0 +1,306 @@
+{
+  "purpose": "Numerical refinement audit only; no solver run or acceptance decision",
+  "inputs": {
+    "coarse": {
+      "reference_model": "QuaLiKiz",
+      "version": "2.8.7",
+      "source": "real_external_Fortran_QuaLiKiz",
+      "source_commit": "c4c85108fbc9a39695e29f74b179e209e6cd034d",
+      "torax_version": "2.0.0",
+      "solver": "linear_fixed_point",
+      "config_sha256": "8220f9f3b4683b4ba2eb9f8813d3c730671164127e93d69a7fef9189dcc7fed8",
+      "dt_nominal": 2.0,
+      "residual_tolerance": null,
+      "path": "/root/shared-nvme/coursework/data/reference/ref_train_20_dt2_fp15_t2.pkl",
+      "sha256": "8dada95551bb686aad7aac25f0ac1a59e9f6620f54c14c008e94849dd00ba5b1",
+      "power_MW": 20.0,
+      "stored_complete_flag": true,
+      "stored_verified_flag": null,
+      "t_first_s": 0.0,
+      "t_last_s": 2.0,
+      "stored_states": 2
+    },
+    "fine": {
+      "reference_model": "QuaLiKiz",
+      "version": "2.8.7",
+      "source": "real_external_Fortran_QuaLiKiz",
+      "source_commit": "c4c85108fbc9a39695e29f74b179e209e6cd034d",
+      "torax_version": "2.0.0",
+      "solver": "linear_fixed_point",
+      "config_sha256": "8220f9f3b4683b4ba2eb9f8813d3c730671164127e93d69a7fef9189dcc7fed8",
+      "dt_nominal": 2.0,
+      "residual_tolerance": null,
+      "path": "/root/shared-nvme/coursework/data/reference/ref_train_20_dt2_fp15_t2.pkl",
+      "sha256": "8dada95551bb686aad7aac25f0ac1a59e9f6620f54c14c008e94849dd00ba5b1",
+      "power_MW": 20.0,
+      "stored_complete_flag": true,
+      "stored_verified_flag": null,
+      "t_first_s": 0.0,
+      "t_last_s": 2.0,
+      "stored_states": 2
+    }
+  },
+  "common_coverage": {
+    "requested_start_s": 0.0,
+    "requested_end_s": 2.0,
+    "start_s": 0.0,
+    "end_s": 2.0,
+    "duration_s": 2.0,
+    "requested_end_covered_by_both": true,
+    "coarse_available_end_s": 2.0,
+    "fine_available_end_s": 2.0
+  },
+  "scoring": {
+    "sampling": "regular_scoring_anchors_equal_weight",
+    "times_s": [
+      2.0
+    ],
+    "scored_time_count": 1,
+    "requested_anchor_count": 1,
+    "omitted_uncovered_anchor_count": 0,
+    "rho_interval": "0.25 <= rho < 0.9",
+    "rho_scored": [
+      0.26,
+      0.30000000000000004,
+      0.33999999999999997,
+      0.38,
+      0.42000000000000004,
+      0.45999999999999996,
+      0.5,
+      0.54,
+      0.5800000000000001,
+      0.62,
+      0.66,
+      0.7,
+      0.74,
+      0.78,
+      0.8200000000000001,
+      0.86
+    ],
+    "weights": "Fine shell volumes interpolated per time; normalize over scored radii separately per time, then equal mean over scoring times",
+    "interpolation": "Piecewise linear in physical time, no extrapolation or radial interpolation",
+    "definition": "RMSE=sqrt(mean_t(sum_r(w_tr*(coarse-fine)^2))); ratio=RMSE/sqrt(mean_t(sum_r(w_tr*fine^2))); max relative=max_tr(abs(coarse-fine)/abs(fine))",
+    "density_unit": "m^-3; divide density RMSE and bias by 1e19 for 1e19 m^-3 display",
+    "relative_values_are": "dimensionless fractions, not percentages"
+  },
+  "metrics": {
+    "T_i": {
+      "unit": "keV",
+      "sample_times": 1,
+      "radial_cells": 16,
+      "nonfinite_pair_count": 0,
+      "nonpositive_fine_count": 0,
+      "zero_fine_denominator_count": 0,
+      "rmse": 0.0,
+      "fine_rms": 1.9847154487191598,
+      "rmse_over_fine_rms": 0.0,
+      "volume_weighted_bias": 0.0,
+      "max_abs_deviation": 0.0,
+      "max_cell_relative_deviation": 0.0,
+      "max_cell_relative_location": {
+        "time_s": 2.0,
+        "rho": 0.26,
+        "coarse_value": 3.1669651598086643,
+        "fine_value": 3.1669651598086643
+      }
+    },
+    "T_e": {
+      "unit": "keV",
+      "sample_times": 1,
+      "radial_cells": 16,
+      "nonfinite_pair_count": 0,
+      "nonpositive_fine_count": 0,
+      "zero_fine_denominator_count": 0,
+      "rmse": 0.0,
+      "fine_rms": 4.8456098479056635,
+      "rmse_over_fine_rms": 0.0,
+      "volume_weighted_bias": 0.0,
+      "max_abs_deviation": 0.0,
+      "max_cell_relative_deviation": 0.0,
+      "max_cell_relative_location": {
+        "time_s": 2.0,
+        "rho": 0.26,
+        "coarse_value": 11.252732533761902,
+        "fine_value": 11.252732533761902
+      }
+    },
+    "n_e": {
+      "unit": "m^-3",
+      "sample_times": 1,
+      "radial_cells": 16,
+      "nonfinite_pair_count": 0,
+      "nonpositive_fine_count": 0,
+      "zero_fine_denominator_count": 0,
+      "rmse": 0.0,
+      "fine_rms": 9.98122764569077e+18,
+      "rmse_over_fine_rms": 0.0,
+      "volume_weighted_bias": 0.0,
+      "max_abs_deviation": 0.0,
+      "max_cell_relative_deviation": 0.0,
+      "max_cell_relative_location": {
+        "time_s": 2.0,
+        "rho": 0.26,
+        "coarse_value": 1.3184133081421783e+19,
+        "fine_value": 1.3184133081421783e+19
+      }
+    }
+  },
+  "final_state": {
+    "time_s": 2.0,
+    "metrics": {
+      "T_i": {
+        "unit": "keV",
+        "sample_times": 1,
+        "radial_cells": 16,
+        "nonfinite_pair_count": 0,
+        "nonpositive_fine_count": 0,
+        "zero_fine_denominator_count": 0,
+        "rmse": 0.0,
+        "fine_rms": 1.9847154487191598,
+        "rmse_over_fine_rms": 0.0,
+        "volume_weighted_bias": 0.0,
+        "max_abs_deviation": 0.0,
+        "max_cell_relative_deviation": 0.0,
+        "max_cell_relative_location": {
+          "time_s": 2.0,
+          "rho": 0.26,
+          "coarse_value": 3.1669651598086643,
+          "fine_value": 3.1669651598086643
+        }
+      },
+      "T_e": {
+        "unit": "keV",
+        "sample_times": 1,
+        "radial_cells": 16,
+        "nonfinite_pair_count": 0,
+        "nonpositive_fine_count": 0,
+        "zero_fine_denominator_count": 0,
+        "rmse": 0.0,
+        "fine_rms": 4.8456098479056635,
+        "rmse_over_fine_rms": 0.0,
+        "volume_weighted_bias": 0.0,
+        "max_abs_deviation": 0.0,
+        "max_cell_relative_deviation": 0.0,
+        "max_cell_relative_location": {
+          "time_s": 2.0,
+          "rho": 0.26,
+          "coarse_value": 11.252732533761902,
+          "fine_value": 11.252732533761902
+        }
+      },
+      "n_e": {
+        "unit": "m^-3",
+        "sample_times": 1,
+        "radial_cells": 16,
+        "nonfinite_pair_count": 0,
+        "nonpositive_fine_count": 0,
+        "zero_fine_denominator_count": 0,
+        "rmse": 0.0,
+        "fine_rms": 9.98122764569077e+18,
+        "rmse_over_fine_rms": 0.0,
+        "volume_weighted_bias": 0.0,
+        "max_abs_deviation": 0.0,
+        "max_cell_relative_deviation": 0.0,
+        "max_cell_relative_location": {
+          "time_s": 2.0,
+          "rho": 0.26,
+          "coarse_value": 1.3184133081421783e+19,
+          "fine_value": 1.3184133081421783e+19
+        }
+      }
+    }
+  },
+  "physical_checks": {
+    "common_interval_all_radial_cells": {
+      "coarse": {
+        "T_i": {
+          "nonfinite_count": 0,
+          "nonpositive_count": 0,
+          "all_finite": true,
+          "all_positive": true
+        },
+        "T_e": {
+          "nonfinite_count": 0,
+          "nonpositive_count": 0,
+          "all_finite": true,
+          "all_positive": true
+        },
+        "n_e": {
+          "nonfinite_count": 0,
+          "nonpositive_count": 0,
+          "all_finite": true,
+          "all_positive": true
+        }
+      },
+      "fine": {
+        "T_i": {
+          "nonfinite_count": 0,
+          "nonpositive_count": 0,
+          "all_finite": true,
+          "all_positive": true
+        },
+        "T_e": {
+          "nonfinite_count": 0,
+          "nonpositive_count": 0,
+          "all_finite": true,
+          "all_positive": true
+        },
+        "n_e": {
+          "nonfinite_count": 0,
+          "nonpositive_count": 0,
+          "all_finite": true,
+          "all_positive": true
+        }
+      }
+    },
+    "all_stored_states_all_radial_cells": {
+      "coarse": {
+        "T_i": {
+          "nonfinite_count": 0,
+          "nonpositive_count": 0,
+          "all_finite": true,
+          "all_positive": true
+        },
+        "T_e": {
+          "nonfinite_count": 0,
+          "nonpositive_count": 0,
+          "all_finite": true,
+          "all_positive": true
+        },
+        "n_e": {
+          "nonfinite_count": 0,
+          "nonpositive_count": 0,
+          "all_finite": true,
+          "all_positive": true
+        }
+      },
+      "fine": {
+        "T_i": {
+          "nonfinite_count": 0,
+          "nonpositive_count": 0,
+          "all_finite": true,
+          "all_positive": true
+        },
+        "T_e": {
+          "nonfinite_count": 0,
+          "nonpositive_count": 0,
+          "all_finite": true,
+          "all_positive": true
+        },
+        "n_e": {
+          "nonfinite_count": 0,
+          "nonpositive_count": 0,
+          "all_finite": true,
+          "all_positive": true
+        }
+      }
+    }
+  },
+  "limitations": [
+    "Differences estimate discretization sensitivity, not error against an exact solution.",
+    "No verified flag or pass/fail threshold is assigned.",
+    "Configuration hashes and source metadata require human consistency review.",
+    "The fine trajectory is user-selected; smaller nominal timestep does not prove greater accuracy.",
+    "Nonfinite scored pairs make aggregate metrics null; failures are not silently excluded."
+  ]
+}

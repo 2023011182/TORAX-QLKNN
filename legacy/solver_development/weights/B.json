@@ -1,0 +1,292 @@
+{
+  "protocol": {
+    "version": 1,
+    "seed": 20261210,
+    "dataset": "https://doi.org/10.5281/zenodo.3497066",
+    "public_grid_shape": [
+      5,
+      12,
+      12,
+      12,
+      10,
+      10,
+      8,
+      7,
+      6
+    ],
+    "group_features": [
+      "Zeff",
+      "q",
+      "smag",
+      "x",
+      "Ti_Te",
+      "logNustar"
+    ],
+    "gradient_features": [
+      "Ati",
+      "Ate",
+      "An"
+    ],
+    "group_split_fraction": [
+      0.7,
+      0.15,
+      0.15
+    ],
+    "candidate_k": 20,
+    "accepted_k": 5,
+    "distance_max": 1.5,
+    "per_feature_standardized_difference_max": 1.0,
+    "threshold_scan_supplement": "For each used background, add each full 12-point Ati and Ate axis line through a representative selected point, preserving group split.",
+    "quality_filters": {
+      "heat_nonnegative": true,
+      "cki_cke_abs_max": 50,
+      "sep_to_total_heat_factor": 1.5,
+      "absambi_range": [
+        0.6666666666666666,
+        1.5
+      ],
+      "exclude_nonzero_flux_abs_below": 0.0001
+    },
+    "architecture": "unchanged QLKNN10D, eight subnetworks, all layers trainable",
+    "loss": "mean of eight channel MSE normalized by training label standard deviations",
+    "optimizer": "Adam",
+    "learning_rates": [
+      1e-05,
+      3e-05
+    ],
+    "global_gradient_clip": 1.0,
+    "batch_size": 128,
+    "maximum_updates_per_candidate": 1000,
+    "validate_every_updates": 25,
+    "early_stop_patience_updates": 250,
+    "selection": "lowest point_val loss, test sealed",
+    "threshold_flux_GB": 0.0001,
+    "test_access": "No test losses until checkpoints and selection protocol are frozen.",
+    "quality_filter_provenance": "Criteria adapted from archived upstream qlknn/dataset/filtering.py filter10 settings, applied to selected seven flux channels and recorded checks only. This is not exact membership of the published filtered HDF5 dataset.",
+    "input_standardization": "Exact moments of finite-input raw Cartesian grid in training background partition, before label-quality exclusions. Validation/test background groups never fit feature scales."
+  },
+  "baseline": {
+    "train": 0.4640547732982049,
+    "val": 0.6829278600448371,
+    "train_channels": [
+      0.6468200782980471,
+      0.5215917610665118,
+      0.4357042694445369,
+      0.6813444650329854,
+      0.6287331058359971,
+      0.610834828750831,
+      0.13929839367145724,
+      0.04811128428527305
+    ],
+    "val_channels": [
+      0.8070305813863637,
+      0.8868801882777938,
+      0.6594358431642813,
+      0.9050170648179953,
+      0.8288034743060472,
+      0.9644191319021705,
+      0.27338860807587584,
+      0.13844798842816924
+    ]
+  },
+  "selected": {
+    "lr": 3e-05,
+    "best_update": 975,
+    "best_val_loss": 0.1398420245604695,
+    "updates_completed": 1000,
+    "wall_seconds": 9.281327530741692,
+    "gradient_norm_per_subnet": {
+      "net_etgleading": 0.19438167551845975,
+      "net_gamma_max": 0.08864682817113068,
+      "net_itgleading": 0.6304585478334281,
+      "net_itgpfediv": 0.800217332775007,
+      "net_itgqediv": 0.42371315315608327,
+      "net_temleading": 0.5161028785486986,
+      "net_tempfediv": 0.4977645507826524,
+      "net_temqidiv": 0.34117383931053724
+    }
+  },
+  "candidates": [
+    {
+      "lr": 1e-05,
+      "best_update": 1000,
+      "best_val_loss": 0.20632122502631128,
+      "updates_completed": 1000,
+      "wall_seconds": 20.18181360140443,
+      "gradient_norm_per_subnet": {
+        "net_etgleading": 0.20374556645582365,
+        "net_gamma_max": 0.1018848309403935,
+        "net_itgleading": 0.6501838674935063,
+        "net_itgpfediv": 0.834354284615532,
+        "net_itgqediv": 0.4346990651452555,
+        "net_temleading": 0.5217563428246361,
+        "net_tempfediv": 0.5021295321708936,
+        "net_temqidiv": 0.343136396356268
+      }
+    },
+    {
+      "lr": 3e-05,
+      "best_update": 975,
+      "best_val_loss": 0.1398420245604695,
+      "updates_completed": 1000,
+      "wall_seconds": 9.281327530741692,
+      "gradient_norm_per_subnet": {
+        "net_etgleading": 0.19438167551845975,
+        "net_gamma_max": 0.08864682817113068,
+        "net_itgleading": 0.6304585478334281,
+        "net_itgpfediv": 0.800217332775007,
+        "net_itgqediv": 0.42371315315608327,
+        "net_temleading": 0.5161028785486986,
+        "net_tempfediv": 0.4977645507826524,
+        "net_temqidiv": 0.34117383931053724
+      }
+    }
+  ],
+  "parameter_counts": {
+    "net_etgleading": 34433,
+    "net_gamma_max": 34433,
+    "net_itgleading": 34433,
+    "net_itgpfediv": 34433,
+    "net_itgqediv": 34433,
+    "net_temleading": 34433,
+    "net_tempfediv": 34433,
+    "net_temqidiv": 34433,
+    "total": 275464
+  },
+  "parameter_changes": {
+    "net_etgleading": {
+      "l2_delta": 0.7664780742225001,
+      "all_leaves_changed": true,
+      "leaf_l2_deltas": [
+        0.04799766547142844,
+        0.1514061021021329,
+        0.037847626313761526,
+        0.47944689355019726,
+        0.03850101207750088,
+        0.5713569147723766,
+        0.0030090183011558785,
+        0.054947082602317725
+      ]
+    },
+    "net_gamma_max": {
+      "l2_delta": 0.6047198609091485,
+      "all_leaves_changed": true,
+      "leaf_l2_deltas": [
+        0.03385213847966795,
+        0.13203377751087073,
+        0.035169762851962924,
+        0.45407498724214207,
+        0.02820123096927061,
+        0.37178622757185537,
+        0.001709769480513268,
+        0.025748523929699944
+      ]
+    },
+    "net_itgleading": {
+      "l2_delta": 1.2122605494925782,
+      "all_leaves_changed": true,
+      "leaf_l2_deltas": [
+        0.06468872642075726,
+        0.22213862108310267,
+        0.06735921930977576,
+        0.777677275374147,
+        0.0564714147406385,
+        0.8917603809830472,
+        0.002570257191888581,
+        0.09107155702059289
+      ]
+    },
+    "net_itgpfediv": {
+      "l2_delta": 0.45475318125540504,
+      "all_leaves_changed": true,
+      "leaf_l2_deltas": [
+        0.03497200162505189,
+        0.1276773024902376,
+        0.02497287714759566,
+        0.3722245200723138,
+        0.012613052567641673,
+        0.22333765627484645,
+        0.00029484425799153335,
+        0.007892953719599983
+      ]
+    },
+    "net_itgqediv": {
+      "l2_delta": 0.5703046588928726,
+      "all_leaves_changed": true,
+      "leaf_l2_deltas": [
+        0.0385891705489294,
+        0.1513140745309911,
+        0.029718203101468835,
+        0.46047842216561946,
+        0.014628273184726199,
+        0.2957931193342889,
+        0.0004875099288290108,
+        0.015198301107884933
+      ]
+    },
+    "net_temleading": {
+      "l2_delta": 1.3839168421499213,
+      "all_leaves_changed": true,
+      "leaf_l2_deltas": [
+        0.08144749394954325,
+        0.22951435000459422,
+        0.07926510885835104,
+        0.908107521409673,
+        0.08125312215047419,
+        1.0046066032913572,
+        0.0066936022838259834,
+        0.09535074927361312
+      ]
+    },
+    "net_tempfediv": {
+      "l2_delta": 0.5552779775601066,
+      "all_leaves_changed": true,
+      "leaf_l2_deltas": [
+        0.03524910426737622,
+        0.1345708380089049,
+        0.02713047302913333,
+        0.4359618713887125,
+        0.014955914725137324,
+        0.3123840801868874,
+        0.0009619864596388979,
+        0.01935428480250028
+      ]
+    },
+    "net_temqidiv": {
+      "l2_delta": 0.5806710351547107,
+      "all_leaves_changed": true,
+      "leaf_l2_deltas": [
+        0.044015706765871875,
+        0.14508559922292058,
+        0.035830400101090745,
+        0.46454177080757236,
+        0.016305846039552783,
+        0.31064747974261625,
+        0.00031342559102109924,
+        0.01846422503450583
+      ]
+    }
+  },
+  "elapsed_seconds": 29.913278106600046,
+  "train_rows": 6653,
+  "val_rows": 3247,
+  "test_labels_used_for_training_or_selection": false,
+  "B_checkpoint_sha256": "134f619c20dda91904735d308ee5f1d01a0124f4c3747a9a53bee8801c80ab12",
+  "devices": [
+    "cuda:0"
+  ],
+  "device_memory_stats": [
+    {
+      "num_allocs": 470248,
+      "bytes_in_use": 17656320,
+      "peak_bytes_in_use": 341826304,
+      "largest_alloc_size": 268435456,
+      "bytes_limit": 19040043008,
+      "bytes_reserved": 0,
+      "peak_bytes_reserved": 0,
+      "largest_free_block_bytes": 268435456,
+      "pool_bytes": 341835776,
+      "peak_pool_bytes": 341835776
+    }
+  ]
+}

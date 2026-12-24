@@ -1,0 +1,26 @@
+# 早期 TORAX 数值试验与逐点训练
+
+本目录保留了正式方案形成前的 20 MW 数值试验、第一次逐点拟合以及接口校验，用来解释如何选取最终的求解和训练流程。这里的 [参考轨迹状态](results/reference_provenance.json) 是 `incomplete_quality_not_accepted`。正式实验只使用 [七个验收工况](../../coursework/qlk_reference/deliverables)。
+
+## 核对旧记录
+
+从仓库根目录执行以下命令，只需要 Python 和 NumPy。
+
+```bash
+python tools/check_development.py
+```
+
+脚本先核对 [63 份原始文件](SHA256SUMS)，再从 [82 条验证记录](results/B_training_history.csv) 中重新选出学习率和更新步。两次逐点训练都选择学习率 3 × 10⁻⁵、第 975 步，验证损失为 0.1398420245604695。脚本直接读取二进制数组，按原始顺序比对每份检查点中的 64 个张量，无需执行 Pickle。两次选中权重间最大的绝对差约为 4.44 × 10⁻¹⁶。第一次的 [权重](weights) 和 [最终的权重](../../coursework/qlk_experiments/weights) 分开保留。
+
+## 如何读这些记录
+
+| 目的 | 代码和证据 |
+| --- | --- |
+| 检查逐点数据和梯度 | [数据检查](results/POINT_DATA_READY.json)、[可训练接口](results/trainable_interface_check.json)、[梯度检查](results/interface_gradient_check.json)、[验证集误差](results/B_validation_audit.json) |
+| 追溯求解器问题 | [20 MW 配置](configs/reference)、[初期收敛诊断](results/reference_failure_diagnosis.json)、[残差](results/reference_residual_diagnostic.json)、[重复求解](results/reference_full_contour_repeatability.json) |
+| 检查不同积分方案的实现 | [Picard 迭代](src/reference_solver_picard.py)、[预测校正](src/reference_pc.py)、[自适应步长](src/reference_adaptive_transport.py)、[成对步长](src/reference_paired_transport.py)、[耦合推进](src/integrated_transport_step.py)、[步长检查](src/reference_refinement_audit.py) |
+| 重做正式计算 | [从保存的输入和原始配置开始](../../REPRODUCING.md#reference)，[重新进行逐点微调和三对轨迹训练](../../REPRODUCING.md#train) |
+
+旧脚本中的 `src`、`vendor` 和 `configs` 指向当时的实验根目录。共用模块在 [coursework/src](../../coursework/src)，历史脚本中保留了机器路径。这里只提供实现、数值诊断及已保存的拟合结果，不能用旧日志恢复未收敛试算时的全部中间迭代。早期路径的中断、判据及实验范围应结合原始记录解读。用主目录里的可移植入口运行正式实验。
+
+The 20 MW development attempts did not produce the accepted reference. This archive supports inspection of the solver designs and numerical diagnostics plus a direct comparison of the two pointwise fits. For the accepted references, eight model paths and paper outputs, see the [reproduction guide](../../REPRODUCING.md).

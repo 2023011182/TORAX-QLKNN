@@ -1,0 +1,268 @@
+{
+  "17": {
+    "power_MW": 17,
+    "complete": true,
+    "verified": true,
+    "coarse_medium": {
+      "T_i": 1.6434268081012001e-09,
+      "T_e": 1.057905075202291e-09,
+      "n_e": 4.5842883708408705e-10
+    },
+    "medium_fine": {
+      "T_i": 1.08575838784526e-09,
+      "T_e": 2.4324466950426627e-09,
+      "n_e": 4.5690150900942935e-10
+    },
+    "terminal_medium_fine": {
+      "T_i": 7.629731258414623e-13,
+      "T_e": 1.904251733830524e-14,
+      "n_e": 1.4054112553781536e-14
+    },
+    "statistics": [
+      {
+        "steps": 286,
+        "max_accepted_step": 0.5,
+        "rhs_calls": 2302
+      },
+      {
+        "steps": 430,
+        "max_accepted_step": 0.25,
+        "rhs_calls": 3295
+      },
+      {
+        "steps": 734,
+        "max_accepted_step": 0.125,
+        "rhs_calls": 5417
+      }
+    ],
+    "artifact": "teacher_17MW.npz"
+  },
+  "18": {
+    "power_MW": 18,
+    "complete": true,
+    "verified": true,
+    "coarse_medium": {
+      "T_i": 2.9699686187193965e-09,
+      "T_e": 1.0971422817317744e-09,
+      "n_e": 4.576421659245264e-10
+    },
+    "medium_fine": {
+      "T_i": 9.22600430417238e-10,
+      "T_e": 2.7968780410125943e-09,
+      "n_e": 4.671490217619852e-10
+    },
+    "terminal_medium_fine": {
+      "T_i": 1.941995631116072e-11,
+      "T_e": 6.425526405866605e-13,
+      "n_e": 1.1427306775159884e-13
+    },
+    "statistics": [
+      {
+        "steps": 286,
+        "max_accepted_step": 0.5000000000000018,
+        "rhs_calls": 2296
+      },
+      {
+        "steps": 430,
+        "max_accepted_step": 0.25000000000000355,
+        "rhs_calls": 3286
+      },
+      {
+        "steps": 734,
+        "max_accepted_step": 0.125,
+        "rhs_calls": 5405
+      }
+    ],
+    "artifact": "teacher_18MW.npz"
+  },
+  "19": {
+    "power_MW": 19,
+    "complete": true,
+    "verified": true,
+    "coarse_medium": {
+      "T_i": 1.3304967169302858e-09,
+      "T_e": 1.1963654895989072e-09,
+      "n_e": 4.977465174476345e-10
+    },
+    "medium_fine": {
+      "T_i": 9.995867362219196e-10,
+      "T_e": 3.191072002812545e-09,
+      "n_e": 5.011345117180457e-10
+    },
+    "terminal_medium_fine": {
+      "T_i": 1.6828511159516555e-12,
+      "T_e": 1.8835372224108288e-14,
+      "n_e": 9.069699180867835e-15
+    },
+    "statistics": [
+      {
+        "steps": 294,
+        "max_accepted_step": 0.5,
+        "rhs_calls": 2415
+      },
+      {
+        "steps": 438,
+        "max_accepted_step": 0.25000000000000355,
+        "rhs_calls": 3420
+      },
+      {
+        "steps": 742,
+        "max_accepted_step": 0.12500000000000178,
+        "rhs_calls": 5527
+      }
+    ],
+    "artifact": "teacher_19MW.npz"
+  },
+  "20": {
+    "power_MW": 20,
+    "complete": true,
+    "verified": true,
+    "coarse_medium": {
+      "T_i": 1.597820456201897e-09,
+      "T_e": 7.779543542889578e-10,
+      "n_e": 3.16138709588445e-10
+    },
+    "medium_fine": {
+      "T_i": 9.820075175777068e-10,
+      "T_e": 3.3806215601355556e-09,
+      "n_e": 5.557095201541835e-10
+    },
+    "terminal_medium_fine": {
+      "T_i": 1.0697128070167351e-12,
+      "T_e": 4.5350297689089786e-14,
+      "n_e": 2.6249391912534035e-14
+    },
+    "statistics": [
+      {
+        "steps": 289,
+        "max_accepted_step": 0.5,
+        "rhs_calls": 2347
+      },
+      {
+        "steps": 433,
+        "max_accepted_step": 0.2500000000000071,
+        "rhs_calls": 3346
+      },
+      {
+        "steps": 737,
+        "max_accepted_step": 0.1250000000000009,
+        "rhs_calls": 5459
+      }
+    ],
+    "artifact": "teacher_20MW.npz"
+  },
+  "21": {
+    "power_MW": 21,
+    "complete": true,
+    "verified": true,
+    "coarse_medium": {
+      "T_i": 1.7179694631594183e-09,
+      "T_e": 8.139884580889459e-10,
+      "n_e": 3.599818976887018e-10
+    },
+    "medium_fine": {
+      "T_i": 9.098567693935221e-10,
+      "T_e": 3.581332715387119e-09,
+      "n_e": 5.528966900459974e-10
+    },
+    "terminal_medium_fine": {
+      "T_i": 8.172319503133708e-12,
+      "T_e": 1.5514676319934915e-13,
+      "n_e": 1.8945117415954803e-14
+    },
+    "statistics": [
+      {
+        "steps": 292,
+        "max_accepted_step": 0.5,
+        "rhs_calls": 2389
+      },
+      {
+        "steps": 436,
+        "max_accepted_step": 0.2500000000000009,
+        "rhs_calls": 3379
+      },
+      {
+        "steps": 740,
+        "max_accepted_step": 0.1250000000000009,
+        "rhs_calls": 5501
+      }
+    ],
+    "artifact": "teacher_21MW.npz"
+  },
+  "22": {
+    "power_MW": 22,
+    "complete": true,
+    "verified": true,
+    "coarse_medium": {
+      "T_i": 1.2911830334811804e-09,
+      "T_e": 1.0762970919224361e-09,
+      "n_e": 4.5266272015603437e-10
+    },
+    "medium_fine": {
+      "T_i": 9.025178462882781e-10,
+      "T_e": 3.862962966615887e-09,
+      "n_e": 5.35935056157857e-10
+    },
+    "terminal_medium_fine": {
+      "T_i": 1.1712988375140084e-12,
+      "T_e": 2.772323289356852e-13,
+      "n_e": 6.269332124440849e-15
+    },
+    "statistics": [
+      {
+        "steps": 289,
+        "max_accepted_step": 0.5,
+        "rhs_calls": 2326
+      },
+      {
+        "steps": 433,
+        "max_accepted_step": 0.2500000000000009,
+        "rhs_calls": 3307
+      },
+      {
+        "steps": 737,
+        "max_accepted_step": 0.12500000000000178,
+        "rhs_calls": 5444
+      }
+    ],
+    "artifact": "teacher_22MW.npz"
+  },
+  "23": {
+    "power_MW": 23,
+    "complete": true,
+    "verified": true,
+    "coarse_medium": {
+      "T_i": 1.7601406019020105e-09,
+      "T_e": 9.731216508756939e-10,
+      "n_e": 3.9509226798560434e-10
+    },
+    "medium_fine": {
+      "T_i": 9.797429754106045e-10,
+      "T_e": 4.508650162725935e-09,
+      "n_e": 5.581192878385451e-10
+    },
+    "terminal_medium_fine": {
+      "T_i": 2.342233920221656e-13,
+      "T_e": 2.6584361302334923e-13,
+      "n_e": 4.209866565943104e-15
+    },
+    "statistics": [
+      {
+        "steps": 288,
+        "max_accepted_step": 0.5000000000000018,
+        "rhs_calls": 2295
+      },
+      {
+        "steps": 433,
+        "max_accepted_step": 0.25000000000000355,
+        "rhs_calls": 3310
+      },
+      {
+        "steps": 737,
+        "max_accepted_step": 0.1250000000000009,
+        "rhs_calls": 5417
+      }
+    ],
+    "artifact": "teacher_23MW.npz"
+  }
+}

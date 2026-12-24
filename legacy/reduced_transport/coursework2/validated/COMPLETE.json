@@ -1,0 +1,10 @@
+{
+  "done": true,
+  "model": "standalone reduced radial transport",
+  "groups": [
+    "A",
+    "B",
+    "C",
+    "single"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "teacher_trajectories": 7,
+  "test_trajectories": 12,
+  "analytic_diagnostics": 3,
+  "rmse_recompute_max_difference": 5.551115123125783e-17,
+  "sha256": {
+    "A_17MW.npz": "9b9e8c021592883c596968c7e2460db865d699b955c262e60f2ce73b6c1fa2cf",
+    "B_17MW.npz": "51327fdda90236fb356e32031f1bab6362ef71381c6b77aac4d4207b0be64474",
+    "C_17MW.npz": "76cb1eb3056376c72c847729e9e2cc695d7a1ff4005f1884728a6e4deee81eef",
+    "single_17MW.npz": "7fe12f76c3d9931248671a86db30ed59d0ed216a20c291a0c2e45fef268e4a2a",
+    "analytic_discrete_17MW.npz": "3f5523a7f5583897ab9feb2b610a6d4d6cdb7b401f7dc1bc0a0519dc9600eba3",
+    "A_21MW.npz": "55935ee2ac672f51ae8768fd76354c4ec0eecce5512ee58b6b10ef014e0ae540",
+    "B_21MW.npz": "afa61399a0b4d67cbe554cb32018fe383c6468d99a8a726b0276d5afc1246bf7",
+    "C_21MW.npz": "9dbe804281e0bdb2cf88fd0b31a770ac87906558db8d9cc1d1f39f0ffe578fad",
+    "single_21MW.npz": "b0113cf4c8620e25facfd553afd416ab204e1084b7853ae4239b4b8b4d521ef7",
+    "analytic_discrete_21MW.npz": "5c0a12949dd81357aceb3426f0abe9eda596cc2545d7b3e610810adfee509bf6",
+    "A_23MW.npz": "814102be00fcf9be6b0975d741e58265f41f070d49af98bdc310b810ed718b8e",
+    "B_23MW.npz": "9ddeb555087b31d1994c5ebc4d7a9d8a96228473231a433b2ab96c9728ae831a",
+    "C_23MW.npz": "5f30f72fe9eb6d0ab931e2b245b9499827f4fc3dbc8260eefe20b9cc673ea3ba",
+    "single_23MW.npz": "514045ae3b5f352da2aebb161453520a998baa489b97e5e0ab025c8042cc8004",
+    "analytic_discrete_23MW.npz": "f0bf558072515d6fcb1d5501e69ca0a8d427eca15be2f68f9af43b06e1dae91a",
+    "A.pkl": "36929e3131e036da40bd6aebd7ae411ff194ec92d9375761110dccc78e072ec6",
+    "B.pkl": "ad767107b21d8bc4fef9de034d120f88a320283ffba29ea16b569b0a4d4e0477",
+    "C.pkl": "535cdbbce8e0c36413bed516c9f3d9ef54774badfec8b887eaa43db35847b206",
+    "single.pkl": "3d73c4c0431b6de23846659f35be20a76da910c75fdd3b7d90c05f23e329e821"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "time_s": 80.0,
+  "accepted_steps": 40,
+  "sim_error": "SimError.NO_ERROR",
+  "max_relative_final_profile_differences": {
+    "T_i": 7.789350782497606e-15,
+    "T_e": 6.040920452563294e-15,
+    "n_e": 2.802338979752798e-15
+  },
+  "wall_s": 50.66752569004893,
+  "purpose": "Validate final evaluation runtime on training-power A baseline, no held-out labels used"
+}

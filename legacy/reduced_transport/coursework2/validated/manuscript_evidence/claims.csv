@@ -1,0 +1,15 @@
+id,locator,evidence
+C01,methods: conservation and analytical closure,E01
+C02,methods: reference and student discretization,E01 E02 E03 E08
+C03,methods: four groups and fair matching,E03 E04 E10 E11 E12
+C04,results: time-refinement and analytic diagnostic,E05 E08
+C05,results: directional derivative,E07
+C06,"results, abstract, tables: test RMSE and reductions",E06 E09
+C07,results: validation-selected update and losses,E10 E11 E12
+C08,results: two report figures and local profile deviations,E06 E09 E13 E14 E17
+C09,discussion: B fixed-checkpoint short window comparison,E15 E16
+C10,discussion: gradient similarity on selected training windows,E15 E16
+C11,initialization methods and matched budget,E18 E20 E21
+C12,initialization test RMSE and plateau,E06 E19 E21 E22 E23
+C13,"two-panel validation curves, log axes, sampled display following full validation",E19 E21 E24 E25
+C14,"test plot divided by mean A to B to C error, each variable separately",E06 E19 E22

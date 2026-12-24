@@ -1,0 +1,10 @@
+{
+  "analytic_unequal_shell_volume_weights": true,
+  "partial_coverage_without_extrapolation": true,
+  "explicit_extrapolation_rejected": true,
+  "short_interval_reports_final_state_without_fake_anchors": true,
+  "nonfinite_not_silently_dropped": true,
+  "real_reference_pickle_identity_zero_error": "data/reference/ref_train_20_dt1_fp39_t2_fullcontour_jfnk.pkl",
+  "actual_pickle_common_end_s": 0.0,
+  "linear_time_interpolation_mismatched_sampling_and_dynamic_volumes": true
+}

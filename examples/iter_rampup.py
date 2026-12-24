@@ -65,10 +65,20 @@ def main():
             required.remove(key)
     if required:
         raise ValueError(f"Missing fields: {sorted(required)}")
+    # Some TORAX metadata is a NumPy Unicode scalar. h5py has no direct
+    # mapping for dtype '<U1'. Convert attribute strings, never the fields.
+    for node in tree.subtree:
+        for owner in (node, *node.variables.values()):
+            for name, value in list(owner.attrs.items()):
+                if isinstance(value, (np.str_, np.ndarray)) and value.dtype.kind == "U":
+                    owner.attrs[name] = value.tolist()
     target = dest / "iter_rampup_qlknn10d.nc"
-    tree.to_netcdf(target, engine="h5netcdf")
+    tree.to_netcdf(target, engine="netcdf4")
     with xr.open_datatree(target, engine="h5netcdf") as saved:
         np.testing.assert_array_equal(saved.coords["time"], times)
+        for node in tree.subtree:
+            for key in node.data_vars:
+                np.testing.assert_array_equal(saved[node.path][key].values, node[key].values, err_msg=key)
     print(f"Wrote {len(times)} times to {target}")
 
 

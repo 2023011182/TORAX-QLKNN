@@ -1,0 +1,343 @@
+{
+  "passed": true,
+  "physical_reference_evaluations": 0,
+  "default_preconditioning": "right",
+  "checks": {
+    "left": {
+      "linear_relative_equation_error": 2.6505304798203633e-11,
+      "nonlinear_relative_linearization_error": 1.3973800950659719e-06,
+      "nonlinear_full_step_residual_ratio": 0.13360163933923525,
+      "linear_diagnostics": {
+        "method": "true_residual_JFNK",
+        "restart": 6,
+        "max_cycles": 1,
+        "rtol": 1e-07,
+        "relative_step": 1e-05,
+        "evaluation_count": 7,
+        "probes": [
+          {
+            "vector_norm": 1.0,
+            "finite_difference_factor": 1e-05,
+            "perturbation_norm": 1.000000000008702e-05,
+            "residual_difference_norm": 0.00021755369916647525,
+            "jv_norm": 21.755369916647524,
+            "base_dot_jv": -428.0252614792234
+          },
+          {
+            "vector_norm": 0.9999999999999998,
+            "finite_difference_factor": 1.0000000000000003e-05,
+            "perturbation_norm": 1.0000000000010736e-05,
+            "residual_difference_norm": 0.00021995747908556506,
+            "jv_norm": 21.9957479085565,
+            "base_dot_jv": -187.61158721879232
+          },
+          {
+            "vector_norm": 0.9999999999999999,
+            "finite_difference_factor": 1.0000000000000003e-05,
+            "perturbation_norm": 1.0000000000004104e-05,
+            "residual_difference_norm": 9.629991833561938e-05,
+            "jv_norm": 9.629991833561936,
+            "base_dot_jv": 80.8708193295802
+          },
+          {
+            "vector_norm": 1.0,
+            "finite_difference_factor": 1e-05,
+            "perturbation_norm": 9.999999999972343e-06,
+            "residual_difference_norm": 9.679254398204424e-05,
+            "jv_norm": 9.679254398204423,
+            "base_dot_jv": -87.2000557098187
+          },
+          {
+            "vector_norm": 0.9999999999999999,
+            "finite_difference_factor": 1.0000000000000003e-05,
+            "perturbation_norm": 1.0000000000002737e-05,
+            "residual_difference_norm": 7.400104968627755e-05,
+            "jv_norm": 7.400104968627754,
+            "base_dot_jv": -9.090687045223207
+          },
+          {
+            "vector_norm": 1.0,
+            "finite_difference_factor": 1e-05,
+            "perturbation_norm": 1.0000000000025254e-05,
+            "residual_difference_norm": 8.527972800597275e-05,
+            "jv_norm": 8.527972800597274,
+            "base_dot_jv": -4.674944479998893
+          },
+          {
+            "vector_norm": 1.762384934062062,
+            "finite_difference_factor": 5.67412930440306e-06,
+            "perturbation_norm": 1.0000000000027053e-05,
+            "residual_difference_norm": 0.00012597345656627254,
+            "jv_norm": 22.201372194412023,
+            "base_dot_jv": -492.90092732037255
+          }
+        ],
+        "preconditioned_residual_history": [
+          0.035553887286897665,
+          0.008723630612801745,
+          0.0031261041330167736,
+          0.001011983916025804,
+          0.00011078603323086151,
+          1.4073323585071232e-17
+        ],
+        "base_residual_l2": 22.20137219466251,
+        "preconditioning": "left",
+        "acceptance": "external true-residual line search required",
+        "preconditioner_condition": 2.501759425495144,
+        "preconditioner": "LU solve",
+        "history_norm": "left_preconditioned_residual",
+        "gmres_info": 0,
+        "direction_norm": 1.762384934062062,
+        "direction_max_abs": 1.3930914913179075,
+        "finite_direction": true,
+        "estimated_linear_residual_l2": 3.0807097059858716e-10,
+        "estimated_merit_directional_derivative": -492.90092732037255
+      },
+      "nonlinear_diagnostics": {
+        "method": "true_residual_JFNK",
+        "restart": 6,
+        "max_cycles": 1,
+        "rtol": 1e-07,
+        "relative_step": 1e-05,
+        "evaluation_count": 6,
+        "probes": [
+          {
+            "vector_norm": 1.0,
+            "finite_difference_factor": 1e-05,
+            "perturbation_norm": 9.9999999999885e-06,
+            "residual_difference_norm": 4.046659421923069e-05,
+            "jv_norm": 4.046659421923068,
+            "base_dot_jv": -15.443894242972089
+          },
+          {
+            "vector_norm": 1.0,
+            "finite_difference_factor": 1e-05,
+            "perturbation_norm": 1.0000000000018292e-05,
+            "residual_difference_norm": 2.890674340725425e-05,
+            "jv_norm": 2.890674340725425,
+            "base_dot_jv": 2.6359599459198617
+          },
+          {
+            "vector_norm": 1.0,
+            "finite_difference_factor": 1e-05,
+            "perturbation_norm": 9.999999999999313e-06,
+            "residual_difference_norm": 3.643195663172612e-05,
+            "jv_norm": 3.6431956631726123,
+            "base_dot_jv": -0.9074055152470517
+          },
+          {
+            "vector_norm": 1.0,
+            "finite_difference_factor": 1e-05,
+            "perturbation_norm": 9.999999999971203e-06,
+            "residual_difference_norm": 3.0798711206745215e-05,
+            "jv_norm": 3.0798711206745213,
+            "base_dot_jv": 0.8731909975562057
+          },
+          {
+            "vector_norm": 1.0,
+            "finite_difference_factor": 1e-05,
+            "perturbation_norm": 9.999999999989421e-06,
+            "residual_difference_norm": 3.5994228468569965e-05,
+            "jv_norm": 3.5994228468569958,
+            "base_dot_jv": 0.37198810330329407
+          },
+          {
+            "vector_norm": 0.9398080219605711,
+            "finite_difference_factor": 1.0640470996553743e-05,
+            "perturbation_norm": 9.999999999947666e-06,
+            "residual_difference_norm": 4.0614362690379555e-05,
+            "jv_norm": 3.816970386323483,
+            "base_dot_jv": -14.56926323704158
+          }
+        ],
+        "preconditioned_residual_history": [
+          0.005740389587423718,
+          0.00015259747554027944,
+          3.266189077676884e-06,
+          4.55496325186394e-08,
+          8.034422520038275e-11
+        ],
+        "base_residual_l2": 3.8169704667462065,
+        "preconditioning": "left",
+        "acceptance": "external true-residual line search required",
+        "preconditioner_condition": 1.8259554566442149,
+        "preconditioner": "LU solve",
+        "history_norm": "left_preconditioned_residual",
+        "gmres_info": 0,
+        "direction_norm": 0.9398080219605711,
+        "direction_max_abs": 0.6498651687672633,
+        "finite_direction": true,
+        "estimated_linear_residual_l2": 1.7180206698634355e-07,
+        "estimated_merit_directional_derivative": -14.56926323704158
+      }
+    },
+    "right": {
+      "linear_relative_equation_error": 1.2229845516335338e-11,
+      "nonlinear_relative_linearization_error": 1.391811676115823e-06,
+      "nonlinear_full_step_residual_ratio": 0.1328343672712068,
+      "linear_diagnostics": {
+        "method": "true_residual_JFNK",
+        "restart": 6,
+        "max_cycles": 1,
+        "rtol": 1e-07,
+        "relative_step": 1e-05,
+        "evaluation_count": 7,
+        "probes": [
+          {
+            "vector_norm": 0.05482275522207425,
+            "finite_difference_factor": 0.00018240600932025987,
+            "perturbation_norm": 1.000000000008702e-05,
+            "residual_difference_norm": 0.00021755369916647525,
+            "jv_norm": 1.192689319706045,
+            "base_dot_jv": -23.465524138939788
+          },
+          {
+            "vector_norm": 0.09369925298491949,
+            "finite_difference_factor": 0.00010672443676375371,
+            "perturbation_norm": 9.999999999999276e-06,
+            "residual_difference_norm": 0.00022859583496270038,
+            "jv_norm": 2.141925897146897,
+            "base_dot_jv": -19.68099921711086
+          },
+          {
+            "vector_norm": 0.11215896677765896,
+            "finite_difference_factor": 8.915916655886946e-05,
+            "perturbation_norm": 9.999999999989311e-06,
+            "residual_difference_norm": 9.756444227526299e-05,
+            "jv_norm": 1.0942727039832045,
+            "base_dot_jv": -2.2154439192160966
+          },
+          {
+            "vector_norm": 0.11170872814813204,
+            "finite_difference_factor": 8.951851986658947e-05,
+            "perturbation_norm": 9.999999999979274e-06,
+            "residual_difference_norm": 8.395210655831772e-05,
+            "jv_norm": 0.9378183048986127,
+            "base_dot_jv": 4.09323388223795
+          },
+          {
+            "vector_norm": 0.09767217311474989,
+            "finite_difference_factor": 0.00010238330612600917,
+            "perturbation_norm": 1.0000000000002171e-05,
+            "residual_difference_norm": 6.076286747133799e-05,
+            "jv_norm": 0.5934841310609129,
+            "base_dot_jv": -1.4339336463693593
+          },
+          {
+            "vector_norm": 0.10032782993236727,
+            "finite_difference_factor": 9.96732412805218e-05,
+            "perturbation_norm": 1.0000000000005107e-05,
+            "residual_difference_norm": 7.366205220642611e-05,
+            "jv_norm": 0.7390353846235479,
+            "base_dot_jv": -2.6158311768827933
+          },
+          {
+            "vector_norm": 1.7623849340878244,
+            "finite_difference_factor": 5.674129304320117e-06,
+            "perturbation_norm": 1.000000000002277e-05,
+            "residual_difference_norm": 0.00012597345656629422,
+            "jv_norm": 22.20137219474038,
+            "base_dot_jv": -492.9009273276625
+          }
+        ],
+        "preconditioned_residual_history": [
+          0.4633365803215212,
+          0.07939222984877022,
+          0.03096490175789087,
+          0.009898484839241748,
+          0.0012066003732889602,
+          1.4494461132239697e-16
+        ],
+        "base_residual_l2": 22.20137219466251,
+        "preconditioning": "right",
+        "acceptance": "external true-residual line search required",
+        "preconditioner_condition": 2.501759425495144,
+        "preconditioner": "LU solve",
+        "history_norm": "true_residual",
+        "gmres_info": 0,
+        "direction_norm": 1.7623849340878244,
+        "direction_max_abs": 1.393091491346316,
+        "finite_direction": true,
+        "estimated_linear_residual_l2": 1.8746969908617587e-10,
+        "estimated_merit_directional_derivative": -492.9009273276625
+      },
+      "nonlinear_diagnostics": {
+        "method": "true_residual_JFNK",
+        "restart": 6,
+        "max_cycles": 1,
+        "rtol": 1e-07,
+        "relative_step": 1e-05,
+        "evaluation_count": 6,
+        "probes": [
+          {
+            "vector_norm": 0.24689023999281162,
+            "finite_difference_factor": 4.0503828747102995e-05,
+            "perturbation_norm": 1.0000000000009676e-05,
+            "residual_difference_norm": 4.0118619638220885e-05,
+            "jv_norm": 0.9904895630660678,
+            "base_dot_jv": -3.7210691555723097
+          },
+          {
+            "vector_norm": 0.3231265468294779,
+            "finite_difference_factor": 3.094762747945082e-05,
+            "perturbation_norm": 9.999999999997777e-06,
+            "residual_difference_norm": 3.100690589824892e-05,
+            "jv_norm": 1.0019154430767743,
+            "base_dot_jv": 0.03594054194337948
+          },
+          {
+            "vector_norm": 0.3248980952381511,
+            "finite_difference_factor": 3.077888158337763e-05,
+            "perturbation_norm": 9.999999999990955e-06,
+            "residual_difference_norm": 3.074013062839373e-05,
+            "jv_norm": 0.9987409888537072,
+            "base_dot_jv": 0.018120240405420894
+          },
+          {
+            "vector_norm": 0.334815792117346,
+            "finite_difference_factor": 2.986716945685527e-05,
+            "perturbation_norm": 1.0000000000012198e-05,
+            "residual_difference_norm": 3.0072255936608803e-05,
+            "jv_norm": 1.0068666192171238,
+            "base_dot_jv": 0.0925659278524479
+          },
+          {
+            "vector_norm": 0.2698160299961567,
+            "finite_difference_factor": 3.706229018395401e-05,
+            "perturbation_norm": 1.000000000003214e-05,
+            "residual_difference_norm": 3.678879415991131e-05,
+            "jv_norm": 0.9926206388573064,
+            "base_dot_jv": -0.07707061665107438
+          },
+          {
+            "vector_norm": 0.9362703392220598,
+            "finite_difference_factor": 1.0680675848717934e-05,
+            "perturbation_norm": 9.999999999938144e-06,
+            "residual_difference_norm": 4.0142298555564924e-05,
+            "jv_norm": 3.7584043485771965,
+            "base_dot_jv": -14.125603449407198
+          }
+        ],
+        "preconditioned_residual_history": [
+          0.029234882934485375,
+          0.0006996913305326799,
+          1.1964038297201217e-05,
+          2.609008930763325e-07,
+          4.6038260270682044e-09
+        ],
+        "base_residual_l2": 3.7584044023242718,
+        "preconditioning": "right",
+        "acceptance": "external true-residual line search required",
+        "preconditioner_condition": 1.800836167248422,
+        "preconditioner": "LU solve",
+        "history_norm": "true_residual",
+        "gmres_info": 0,
+        "direction_norm": 0.9362703392220598,
+        "direction_max_abs": 0.6379538436247923,
+        "finite_direction": true,
+        "estimated_linear_residual_l2": 2.310075067567248e-07,
+        "estimated_merit_directional_derivative": -14.125603449407198
+      }
+    }
+  }
+}

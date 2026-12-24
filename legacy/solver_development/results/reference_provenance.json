@@ -1,0 +1,177 @@
+{
+  "status": "incomplete_quality_not_accepted",
+  "source_repository": "https://github.com/QuaLiKiz-group/QuaLiKiz",
+  "qualikiz_version": "2.8.7",
+  "qualikiz_commit": "c4c85108fbc9a39695e29f74b179e209e6cd034d",
+  "torax_version": "2.0.0",
+  "build": {
+    "compiler": "gfortran via mpifort",
+    "NAG": false,
+    "MKL": false,
+    "MPI": true,
+    "threads_per_rank": 1,
+    "command": "make -j1 HOSTFULL=docker-debian TOOLCHAIN=gcc BUILD=release TUBSCFG_MPI=1 TUBSCFG_MKL=0 QLK_HAVE_NAG=0 QLK_LOCAL_NAG=0 FC=mpifort LINK=mpifort VERBOSE=1"
+  },
+  "initial_transient": {
+    "initial_current_MA": 3,
+    "initial_density_at_rho_0p9_fGW": 1.05,
+    "prescribed_pedestal_density_fGW_at_t0": 0.3,
+    "initial_temperature_at_rho_0p9_keV": 0.69,
+    "pedestal_temperature_keV": 1.0,
+    "explanation": "Initial linear density/temperature profile is inconsistent with the prescribed internal pedestal boundary. This is not an initial-current normalization error. The common initial state is retained in all experiments."
+  },
+  "numerical_configuration": {
+    "n_max_runs": 1,
+    "all_calls_full_contour": true,
+    "same_input_cache": true,
+    "MPI_processes": 12,
+    "residual_requested_tolerance": 0.0001,
+    "physical_time_final_s": 80,
+    "anchor_spacing_s": 2
+  },
+  "differences_from_A": [
+    "A is QLKNN10D trained on QuaLiKiz 2.4.0 data; teacher calls the actual QuaLiKiz 2.8.7 Fortran executable.",
+    "Direct QuaLiKiz receives current D/T/Ne composition and distinct physical profile/geometry inputs. QLKNN10D represents its original reduced parameterization.",
+    "Official TORAX QLKNN10D default collisionality_multiplier=0.25; direct QuaLiKiz uses its official default 1.0.",
+    "Official QLKNN ETG electron heat correction factor=1/3; direct QuaLiKiz total electron flux is used without that surrogate-specific factor.",
+    "A uses the differentiable Newton solver; the external Fortran teacher uses a separate residual-checked numerical root solver. The numerical studies tested A-Jacobian and real frozen-coefficient preconditioners. No neural prediction is used as a real QuaLiKiz teacher target.",
+    "Nominal dt=2 s with accepted numerical substeps if required; complete states retained and exact 2 s anchors available."
+  ],
+  "controlled_common_settings": [
+    "ITER geometry",
+    "initial and boundary profiles",
+    "D/T/Ne composition specification",
+    "current ramp",
+    "heat source power per condition",
+    "inner and outer prescribed transport patches",
+    "radial grid",
+    "transport clipping and spatial smoothing"
+  ],
+  "interpretation": "Differences include closure version/input physics and numerical integration. Scores cannot be attributed exclusively to neural approximation error.",
+  "splits": {
+    "train": [
+      18,
+      20,
+      22
+    ],
+    "validation": [
+      19
+    ],
+    "test": [
+      17,
+      21,
+      23
+    ]
+  },
+  "trajectories": [
+    {
+      "split": "train",
+      "power_MW": 18,
+      "path": "/root/shared-nvme/coursework/data/reference/ref_train_18.pkl",
+      "exists": false
+    },
+    {
+      "split": "train",
+      "power_MW": 20,
+      "path": "/root/shared-nvme/coursework/data/reference/ref_train_20.pkl",
+      "exists": true,
+      "complete": false,
+      "verified": false,
+      "state_count": 2,
+      "final_t": 0.0001,
+      "accepted_steps": 1,
+      "rejected_steps": 0,
+      "max_accepted_scaled_residual": 3.835876389267471e-05,
+      "total_step_wall_s": 67.36844602972269,
+      "metadata": {
+        "reference_model": "QuaLiKiz",
+        "version": "2.8.7",
+        "process_id": 50010,
+        "preconditioner": "physical",
+        "source_commit": "c4c85108fbc9a39695e29f74b179e209e6cd034d",
+        "torax_version": "2.0.0",
+        "solver": "surrogate_newton",
+        "fixed_point_iterations": 39,
+        "dt_nominal": 2.0,
+        "initial_dt": 0.0001,
+        "minimum_dt": 1e-06,
+        "source": "real_external_Fortran_QuaLiKiz",
+        "newton_residual_certified": true,
+        "residual_tolerance": 0.0001,
+        "caveat": "QuaLiKiz 2.8.7 physics/input species differ from original QLKNN10D v2.4.0 training data.",
+        "numerical_solver_sha256": "f04286412add74c0b4f060e7ba26483e4504fee0456bafd3ce5e2b5b55410e96",
+        "config_sha256": "e8a73211c87880aa1b900c2cb80b3085f1a85efdcca5d289cb8ddd19d5833900",
+        "split": "train"
+      }
+    },
+    {
+      "split": "train",
+      "power_MW": 22,
+      "path": "/root/shared-nvme/coursework/data/reference/ref_train_22.pkl",
+      "exists": false
+    },
+    {
+      "split": "val",
+      "power_MW": 19,
+      "path": "/root/shared-nvme/coursework/data/reference/ref_val_19.pkl",
+      "exists": false
+    },
+    {
+      "split": "test",
+      "power_MW": 17,
+      "path": "/root/shared-nvme/coursework/data/reference/ref_test_17.pkl",
+      "exists": false
+    },
+    {
+      "split": "test",
+      "power_MW": 21,
+      "path": "/root/shared-nvme/coursework/data/reference/ref_test_21.pkl",
+      "exists": false
+    },
+    {
+      "split": "test",
+      "power_MW": 23,
+      "path": "/root/shared-nvme/coursework/data/reference/ref_test_23.pkl",
+      "exists": false
+    }
+  ],
+  "code_sha256": {
+    "reference_generate.py": "70aa5044cbec0cb9a7081758b3dfb587fe666777d6da32f7c8fc4134c1b74e61",
+    "reference_solver.py": "aa01797479fbe302d7d62e170d68f0b71430c9ab47e9834cc594c23bdc0329fd",
+    "reference_solver_newton.py": "f04286412add74c0b4f060e7ba26483e4504fee0456bafd3ce5e2b5b55410e96",
+    "reference_surrogate_jacobian.py": "a0ae5b49cdb368d7dddfd7c3aacc20a2c14fc3063cd3964639518e339fecb74c",
+    "reference_jfnk.py": "91e8034691931a26bcd7ac6a2c3a45088d4134c7fba01c4d34a8d6fd8ad21532",
+    "reference_pc.py": "840b08befb0e3d6506309caa8dab29c45dbd147b07d3ebe5f00f5b640f8aec9c"
+  },
+  "repeatability_max_scaled_residual_difference": {
+    "T_i": 0.0,
+    "T_e": 0.0,
+    "psi": 0.0,
+    "n_e": 0.0
+  },
+  "pc_calibration": {
+    "acceptance": "pending empirical time-refinement audit; never a strict continuous-PDE-root claim",
+    "powers": [
+      20
+    ],
+    "horizon_s": 2,
+    "files": {
+      "coarse": {
+        "path": "/root/shared-nvme/coursework/data/reference/ref_pc_20_coarse.pkl",
+        "complete": true,
+        "verified": false,
+        "final_t": 2.0,
+        "steps": 13
+      },
+      "fine": {
+        "path": "/root/shared-nvme/coursework/data/reference/ref_pc_20_fine.pkl",
+        "complete": true,
+        "verified": false,
+        "final_t": 2.0,
+        "steps": 26
+      }
+    }
+  },
+  "final_pc_refinement_audit": "results/reference_pc_refinement_20_2s.json",
+  "production_80s_reference_count": 0
+}

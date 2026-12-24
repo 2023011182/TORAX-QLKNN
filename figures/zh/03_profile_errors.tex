@@ -1,0 +1,225 @@
+% 三工况的全程均方根误差。柱高和标注源自表中均方根误差。
+\begin{tikzpicture}[diagram]
+\path[use as bounding box] (0,0) rectangle (395,188);
+\path[fill=blue] (54,175.7) rectangle (68,182.3);
+\node[anchor=west] at (74,179) {预训练};
+\path[fill=amber] (222,175.7) rectangle (236,182.3);
+\begin{scope}
+\clip (222,175.7) rectangle (236,182.3);
+\draw[draw=white!74!amber,line width=.68bp] (222,161.9) -- (236,175.9);
+\draw[draw=white!74!amber,line width=.68bp] (222,167) -- (236,181);
+\draw[draw=white!74!amber,line width=.68bp] (222,172.1) -- (236,186.1);
+\draw[draw=white!74!amber,line width=.68bp] (222,177.2) -- (236,191.2);
+\draw[draw=white!74!amber,line width=.68bp] (222,182.3) -- (236,196.3);
+\end{scope}
+\node[anchor=west] at (242,179) {预训练 + 逐点};
+\path[fill=purple] (54,160.7) rectangle (68,167.3);
+\begin{scope}
+\clip (54,160.7) rectangle (68,167.3);
+\draw[draw=white!68!purple,line width=.65bp] (56.2,160.7) -- (56.2,167.3);
+\draw[draw=white!68!purple,line width=.65bp] (60.55,160.7) -- (60.55,167.3);
+\draw[draw=white!68!purple,line width=.65bp] (64.9,160.7) -- (64.9,167.3);
+\end{scope}
+\node[anchor=west] at (74,164) {预训练 + 逐点 + 单步};
+\path[fill=teal] (222,160.7) rectangle (236,167.3);
+\begin{scope}
+\clip (222,160.7) rectangle (236,167.3);
+\draw[draw=white!74!teal,line width=.68bp] (236,146.9) -- (222,160.9);
+\draw[draw=white!74!teal,line width=.68bp] (236,152) -- (222,166);
+\draw[draw=white!74!teal,line width=.68bp] (236,157.1) -- (222,171.1);
+\draw[draw=white!74!teal,line width=.68bp] (236,162.2) -- (222,176.2);
+\draw[draw=white!74!teal,line width=.68bp] (236,167.3) -- (222,181.3);
+\end{scope}
+\node[anchor=west] at (242,164) {预训练 + 逐点 + 多步};
+\path[fill=light,rounded corners=1bp] (1,134) rectangle (127,150);
+\node[subtitle] at (64,142) {离子温度误差};
+\node[tick] at (64,124) {keV};
+\node[tick,anchor=east] at (17,11) {0};
+\draw[guide] (21,11) -- (125,11);
+\node[tick,anchor=east] at (17,38.7143) {0.2};
+\draw[guide] (21,38.7143) -- (125,38.7143);
+\node[tick,anchor=east] at (17,66.4286) {0.4};
+\draw[guide] (21,66.4286) -- (125,66.4286);
+\node[tick,anchor=east] at (17,94.1429) {0.6};
+\draw[guide] (21,94.1429) -- (125,94.1429);
+\draw[axisline] (21,11) -- (21,108);
+\path[fill=blue] (25.2,11) rectangle (42.8,96.996);
+\node[font=\figsmall] at (34,103.196) {0.6206};
+\path[fill=amber] (51.2,11) rectangle (68.8,58.1032);
+\begin{scope}
+\clip (51.2,11) rectangle (68.8,58.1032);
+\draw[draw=white!74!amber,line width=.68bp] (51.2,-6.4) -- (68.8,11.2);
+\draw[draw=white!74!amber,line width=.68bp] (51.2,-1.3) -- (68.8,16.3);
+\draw[draw=white!74!amber,line width=.68bp] (51.2,3.8) -- (68.8,21.4);
+\draw[draw=white!74!amber,line width=.68bp] (51.2,8.9) -- (68.8,26.5);
+\draw[draw=white!74!amber,line width=.68bp] (51.2,14) -- (68.8,31.6);
+\draw[draw=white!74!amber,line width=.68bp] (51.2,19.1) -- (68.8,36.7);
+\draw[draw=white!74!amber,line width=.68bp] (51.2,24.2) -- (68.8,41.8);
+\draw[draw=white!74!amber,line width=.68bp] (51.2,29.3) -- (68.8,46.9);
+\draw[draw=white!74!amber,line width=.68bp] (51.2,34.4) -- (68.8,52);
+\draw[draw=white!74!amber,line width=.68bp] (51.2,39.5) -- (68.8,57.1);
+\draw[draw=white!74!amber,line width=.68bp] (51.2,44.6) -- (68.8,62.2);
+\draw[draw=white!74!amber,line width=.68bp] (51.2,49.7) -- (68.8,67.3);
+\draw[draw=white!74!amber,line width=.68bp] (51.2,54.8) -- (68.8,72.4);
+\end{scope}
+\node[font=\figsmall] at (60,64.3032) {0.3399};
+\path[fill=purple] (77.2,11) rectangle (94.8,51.4338);
+\begin{scope}
+\clip (77.2,11) rectangle (94.8,51.4338);
+\draw[draw=white!68!purple,line width=.65bp] (79.4,11) -- (79.4,51.4338);
+\draw[draw=white!68!purple,line width=.65bp] (83.75,11) -- (83.75,51.4338);
+\draw[draw=white!68!purple,line width=.65bp] (88.1,11) -- (88.1,51.4338);
+\draw[draw=white!68!purple,line width=.65bp] (92.45,11) -- (92.45,51.4338);
+\end{scope}
+\node[font=\figsmall] at (86,57.6338) {0.2918};
+\path[fill=teal] (103.2,11) rectangle (120.8,51.2328);
+\begin{scope}
+\clip (103.2,11) rectangle (120.8,51.2328);
+\draw[draw=white!74!teal,line width=.68bp] (120.8,-6.4) -- (103.2,11.2);
+\draw[draw=white!74!teal,line width=.68bp] (120.8,-1.3) -- (103.2,16.3);
+\draw[draw=white!74!teal,line width=.68bp] (120.8,3.8) -- (103.2,21.4);
+\draw[draw=white!74!teal,line width=.68bp] (120.8,8.9) -- (103.2,26.5);
+\draw[draw=white!74!teal,line width=.68bp] (120.8,14) -- (103.2,31.6);
+\draw[draw=white!74!teal,line width=.68bp] (120.8,19.1) -- (103.2,36.7);
+\draw[draw=white!74!teal,line width=.68bp] (120.8,24.2) -- (103.2,41.8);
+\draw[draw=white!74!teal,line width=.68bp] (120.8,29.3) -- (103.2,46.9);
+\draw[draw=white!74!teal,line width=.68bp] (120.8,34.4) -- (103.2,52);
+\draw[draw=white!74!teal,line width=.68bp] (120.8,39.5) -- (103.2,57.1);
+\draw[draw=white!74!teal,line width=.68bp] (120.8,44.6) -- (103.2,62.2);
+\draw[draw=white!74!teal,line width=.68bp] (120.8,49.7) -- (103.2,67.3);
+\end{scope}
+\node[font=\figsmall] at (112,57.4328) {0.2903};
+\draw[axisline] (21,11) -- (125,11);
+\path[fill=light,rounded corners=1bp] (134.7,134) rectangle (260.7,150);
+\node[subtitle] at (197.7,142) {电子温度误差};
+\node[tick] at (197.7,124) {keV};
+\node[tick,anchor=east] at (150.7,11) {0};
+\draw[guide] (154.7,11) -- (258.7,11);
+\node[tick,anchor=east] at (150.7,38.7143) {0.2};
+\draw[guide] (154.7,38.7143) -- (258.7,38.7143);
+\node[tick,anchor=east] at (150.7,66.4286) {0.4};
+\draw[guide] (154.7,66.4286) -- (258.7,66.4286);
+\node[tick,anchor=east] at (150.7,94.1429) {0.6};
+\draw[guide] (154.7,94.1429) -- (258.7,94.1429);
+\draw[axisline] (154.7,11) -- (154.7,108);
+\path[fill=blue] (158.9,11) rectangle (176.5,97.093);
+\node[font=\figsmall] at (167.7,103.293) {0.6213};
+\path[fill=amber] (184.9,11) rectangle (202.5,87.4152);
+\begin{scope}
+\clip (184.9,11) rectangle (202.5,87.4152);
+\draw[draw=white!74!amber,line width=.68bp] (184.9,-6.4) -- (202.5,11.2);
+\draw[draw=white!74!amber,line width=.68bp] (184.9,-1.3) -- (202.5,16.3);
+\draw[draw=white!74!amber,line width=.68bp] (184.9,3.8) -- (202.5,21.4);
+\draw[draw=white!74!amber,line width=.68bp] (184.9,8.9) -- (202.5,26.5);
+\draw[draw=white!74!amber,line width=.68bp] (184.9,14) -- (202.5,31.6);
+\draw[draw=white!74!amber,line width=.68bp] (184.9,19.1) -- (202.5,36.7);
+\draw[draw=white!74!amber,line width=.68bp] (184.9,24.2) -- (202.5,41.8);
+\draw[draw=white!74!amber,line width=.68bp] (184.9,29.3) -- (202.5,46.9);
+\draw[draw=white!74!amber,line width=.68bp] (184.9,34.4) -- (202.5,52);
+\draw[draw=white!74!amber,line width=.68bp] (184.9,39.5) -- (202.5,57.1);
+\draw[draw=white!74!amber,line width=.68bp] (184.9,44.6) -- (202.5,62.2);
+\draw[draw=white!74!amber,line width=.68bp] (184.9,49.7) -- (202.5,67.3);
+\draw[draw=white!74!amber,line width=.68bp] (184.9,54.8) -- (202.5,72.4);
+\draw[draw=white!74!amber,line width=.68bp] (184.9,59.9) -- (202.5,77.5);
+\draw[draw=white!74!amber,line width=.68bp] (184.9,65) -- (202.5,82.6);
+\draw[draw=white!74!amber,line width=.68bp] (184.9,70.1) -- (202.5,87.7);
+\draw[draw=white!74!amber,line width=.68bp] (184.9,75.2) -- (202.5,92.8);
+\draw[draw=white!74!amber,line width=.68bp] (184.9,80.3) -- (202.5,97.9);
+\draw[draw=white!74!amber,line width=.68bp] (184.9,85.4) -- (202.5,103);
+\end{scope}
+\node[font=\figsmall] at (193.7,93.6152) {0.5515};
+\path[fill=purple] (210.9,11) rectangle (228.5,74.0195);
+\begin{scope}
+\clip (210.9,11) rectangle (228.5,74.0195);
+\draw[draw=white!68!purple,line width=.65bp] (213.1,11) -- (213.1,74.0195);
+\draw[draw=white!68!purple,line width=.65bp] (217.45,11) -- (217.45,74.0195);
+\draw[draw=white!68!purple,line width=.65bp] (221.8,11) -- (221.8,74.0195);
+\draw[draw=white!68!purple,line width=.65bp] (226.15,11) -- (226.15,74.0195);
+\end{scope}
+\node[font=\figsmall] at (219.7,80.2195) {0.4548};
+\path[fill=teal] (236.9,11) rectangle (254.5,73.3585);
+\begin{scope}
+\clip (236.9,11) rectangle (254.5,73.3585);
+\draw[draw=white!74!teal,line width=.68bp] (254.5,-6.4) -- (236.9,11.2);
+\draw[draw=white!74!teal,line width=.68bp] (254.5,-1.3) -- (236.9,16.3);
+\draw[draw=white!74!teal,line width=.68bp] (254.5,3.8) -- (236.9,21.4);
+\draw[draw=white!74!teal,line width=.68bp] (254.5,8.9) -- (236.9,26.5);
+\draw[draw=white!74!teal,line width=.68bp] (254.5,14) -- (236.9,31.6);
+\draw[draw=white!74!teal,line width=.68bp] (254.5,19.1) -- (236.9,36.7);
+\draw[draw=white!74!teal,line width=.68bp] (254.5,24.2) -- (236.9,41.8);
+\draw[draw=white!74!teal,line width=.68bp] (254.5,29.3) -- (236.9,46.9);
+\draw[draw=white!74!teal,line width=.68bp] (254.5,34.4) -- (236.9,52);
+\draw[draw=white!74!teal,line width=.68bp] (254.5,39.5) -- (236.9,57.1);
+\draw[draw=white!74!teal,line width=.68bp] (254.5,44.6) -- (236.9,62.2);
+\draw[draw=white!74!teal,line width=.68bp] (254.5,49.7) -- (236.9,67.3);
+\draw[draw=white!74!teal,line width=.68bp] (254.5,54.8) -- (236.9,72.4);
+\draw[draw=white!74!teal,line width=.68bp] (254.5,59.9) -- (236.9,77.5);
+\draw[draw=white!74!teal,line width=.68bp] (254.5,65) -- (236.9,82.6);
+\draw[draw=white!74!teal,line width=.68bp] (254.5,70.1) -- (236.9,87.7);
+\end{scope}
+\node[font=\figsmall] at (245.7,79.5585) {0.4500};
+\draw[axisline] (154.7,11) -- (258.7,11);
+\path[fill=light,rounded corners=1bp] (268.4,134) rectangle (394.4,150);
+\node[subtitle] at (331.4,142) {电子密度误差};
+\node[tick] at (331.4,124) {$10^{19}\,\mathrm{m}^{-3}$};
+\node[tick,anchor=east] at (284.4,11) {0};
+\draw[guide] (288.4,11) -- (392.4,11);
+\node[tick,anchor=east] at (284.4,43.3333) {0.1};
+\draw[guide] (288.4,43.3333) -- (392.4,43.3333);
+\node[tick,anchor=east] at (284.4,75.6667) {0.2};
+\draw[guide] (288.4,75.6667) -- (392.4,75.6667);
+\node[tick,anchor=east] at (284.4,108) {0.3};
+\draw[guide] (288.4,108) -- (392.4,108);
+\draw[axisline] (288.4,11) -- (288.4,108);
+\path[fill=blue] (292.6,11) rectangle (310.2,89.9515);
+\node[font=\figsmall] at (301.4,96.1515) {0.2442};
+\path[fill=amber] (318.6,11) rectangle (336.2,62.549);
+\begin{scope}
+\clip (318.6,11) rectangle (336.2,62.549);
+\draw[draw=white!74!amber,line width=.68bp] (318.6,-6.4) -- (336.2,11.2);
+\draw[draw=white!74!amber,line width=.68bp] (318.6,-1.3) -- (336.2,16.3);
+\draw[draw=white!74!amber,line width=.68bp] (318.6,3.8) -- (336.2,21.4);
+\draw[draw=white!74!amber,line width=.68bp] (318.6,8.9) -- (336.2,26.5);
+\draw[draw=white!74!amber,line width=.68bp] (318.6,14) -- (336.2,31.6);
+\draw[draw=white!74!amber,line width=.68bp] (318.6,19.1) -- (336.2,36.7);
+\draw[draw=white!74!amber,line width=.68bp] (318.6,24.2) -- (336.2,41.8);
+\draw[draw=white!74!amber,line width=.68bp] (318.6,29.3) -- (336.2,46.9);
+\draw[draw=white!74!amber,line width=.68bp] (318.6,34.4) -- (336.2,52);
+\draw[draw=white!74!amber,line width=.68bp] (318.6,39.5) -- (336.2,57.1);
+\draw[draw=white!74!amber,line width=.68bp] (318.6,44.6) -- (336.2,62.2);
+\draw[draw=white!74!amber,line width=.68bp] (318.6,49.7) -- (336.2,67.3);
+\draw[draw=white!74!amber,line width=.68bp] (318.6,54.8) -- (336.2,72.4);
+\draw[draw=white!74!amber,line width=.68bp] (318.6,59.9) -- (336.2,77.5);
+\end{scope}
+\node[font=\figsmall] at (327.4,68.749) {0.1594};
+\path[fill=purple] (344.6,11) rectangle (362.2,68.1718);
+\begin{scope}
+\clip (344.6,11) rectangle (362.2,68.1718);
+\draw[draw=white!68!purple,line width=.65bp] (346.8,11) -- (346.8,68.1718);
+\draw[draw=white!68!purple,line width=.65bp] (351.15,11) -- (351.15,68.1718);
+\draw[draw=white!68!purple,line width=.65bp] (355.5,11) -- (355.5,68.1718);
+\draw[draw=white!68!purple,line width=.65bp] (359.85,11) -- (359.85,68.1718);
+\end{scope}
+\node[font=\figsmall] at (353.4,74.3718) {0.1768};
+\path[fill=teal] (370.6,11) rectangle (388.2,67.606);
+\begin{scope}
+\clip (370.6,11) rectangle (388.2,67.606);
+\draw[draw=white!74!teal,line width=.68bp] (388.2,-6.4) -- (370.6,11.2);
+\draw[draw=white!74!teal,line width=.68bp] (388.2,-1.3) -- (370.6,16.3);
+\draw[draw=white!74!teal,line width=.68bp] (388.2,3.8) -- (370.6,21.4);
+\draw[draw=white!74!teal,line width=.68bp] (388.2,8.9) -- (370.6,26.5);
+\draw[draw=white!74!teal,line width=.68bp] (388.2,14) -- (370.6,31.6);
+\draw[draw=white!74!teal,line width=.68bp] (388.2,19.1) -- (370.6,36.7);
+\draw[draw=white!74!teal,line width=.68bp] (388.2,24.2) -- (370.6,41.8);
+\draw[draw=white!74!teal,line width=.68bp] (388.2,29.3) -- (370.6,46.9);
+\draw[draw=white!74!teal,line width=.68bp] (388.2,34.4) -- (370.6,52);
+\draw[draw=white!74!teal,line width=.68bp] (388.2,39.5) -- (370.6,57.1);
+\draw[draw=white!74!teal,line width=.68bp] (388.2,44.6) -- (370.6,62.2);
+\draw[draw=white!74!teal,line width=.68bp] (388.2,49.7) -- (370.6,67.3);
+\draw[draw=white!74!teal,line width=.68bp] (388.2,54.8) -- (370.6,72.4);
+\draw[draw=white!74!teal,line width=.68bp] (388.2,59.9) -- (370.6,77.5);
+\draw[draw=white!74!teal,line width=.68bp] (388.2,65) -- (370.6,82.6);
+\end{scope}
+\node[font=\figsmall] at (379.4,73.806) {0.1751};
+\draw[axisline] (288.4,11) -- (392.4,11);
+\end{tikzpicture}

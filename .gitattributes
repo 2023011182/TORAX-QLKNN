@@ -1,6 +1,11 @@
 * text=auto eol=lf
 # The checksums refer to the original bytes, including any original line endings.
 inputs/** -text -diff
+legacy/** -text -diff -merge
+legacy/**/*.py -text diff -whitespace
+legacy/**/*.md text eol=lf diff
+upstream/** -text -whitespace
+figures/**/*.tex -text diff -whitespace
 inputs/**/LICENSE -text diff whitespace=cr-at-eol
 inputs/qlknn10d/README.txt -text diff whitespace=cr-at-eol,-blank-at-eol
 *.npz binary

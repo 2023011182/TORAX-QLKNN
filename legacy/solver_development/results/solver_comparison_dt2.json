@@ -1,0 +1,20 @@
+{
+  "complete": true,
+  "last_time_s": 80.0,
+  "accepted_steps": 40,
+  "backtracks": 0,
+  "nonzero_solver_errors": 0,
+  "nonfinite_values": 0,
+  "rmse": {
+    "T_i": 0.07290702740936396,
+    "T_e": 0.35980808237706907,
+    "n_e": 0.17769525917626583
+  },
+  "scored_times": 40,
+  "full_trajectory_score": true,
+  "relative_to_rms_profile": {
+    "T_i": 0.024659981746889745,
+    "T_e": 0.0657664209447697,
+    "n_e": 0.05062666060933409
+  }
+}

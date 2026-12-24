@@ -1,0 +1,74 @@
+[
+  {
+    "channel": "qi_itg",
+    "count": 3796,
+    "median_pred_label_ratio": 0.9048532726580334,
+    "least_squares_pred_per_label": 0.3373210400294431,
+    "correlation": 0.6877794344605159,
+    "max_label": 321.6356506347656,
+    "max_prediction": 45.284362093975616
+  },
+  {
+    "channel": "qe_itg",
+    "count": 3884,
+    "median_pred_label_ratio": 0.9124602314996287,
+    "least_squares_pred_per_label": 0.431977382791474,
+    "correlation": 0.7288927180997177,
+    "max_label": 130.07383728027344,
+    "max_prediction": 35.758662531304545
+  },
+  {
+    "channel": "pfe_itg",
+    "count": 3495,
+    "median_pred_label_ratio": 0.8883758162241963,
+    "least_squares_pred_per_label": 0.44886316205582205,
+    "correlation": 0.8179901973836763,
+    "max_label": 34.835567474365234,
+    "max_prediction": 12.429672459848767
+  },
+  {
+    "channel": "qe_tem",
+    "count": 1744,
+    "median_pred_label_ratio": 0.774581642916631,
+    "least_squares_pred_per_label": 0.24257097205645342,
+    "correlation": 0.6769681128535092,
+    "max_label": 353.5153503417969,
+    "max_prediction": 37.60597316950376
+  },
+  {
+    "channel": "qi_tem",
+    "count": 1344,
+    "median_pred_label_ratio": 0.6202942278528654,
+    "least_squares_pred_per_label": 0.2775385867025228,
+    "correlation": 0.6494965847304853,
+    "max_label": 216.65428161621094,
+    "max_prediction": 47.49591833047119
+  },
+  {
+    "channel": "pfe_tem",
+    "count": 1398,
+    "median_pred_label_ratio": 0.6678827921912794,
+    "least_squares_pred_per_label": 0.29041923759862764,
+    "correlation": 0.6378543657933713,
+    "max_label": 58.313880920410156,
+    "max_prediction": 18.387497046439346
+  },
+  {
+    "channel": "qe_etg",
+    "count": 2508,
+    "median_pred_label_ratio": 0.9547813357343764,
+    "least_squares_pred_per_label": 0.7233971657644986,
+    "correlation": 0.9432572774707122,
+    "max_label": 69.2313003540039,
+    "max_prediction": 33.37404218497651
+  },
+  {
+    "channel": "gamma_max",
+    "count": 5417,
+    "median_pred_label_ratio": 0.9821179331458001,
+    "least_squares_pred_per_label": 0.934870398309799,
+    "correlation": 0.983370861386388,
+    "max_label": 0.7104836106300354,
+    "max_prediction": 0.5231724065746411
+  }
+]

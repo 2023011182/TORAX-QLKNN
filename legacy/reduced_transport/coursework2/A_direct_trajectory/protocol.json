@@ -1,0 +1,27 @@
+{
+  "initial": "A pretrained checkpoint",
+  "skips_B_weight_training": true,
+  "A_weight_hash": "36929e3131e036da40bd6aebd7ae411ff194ec92d9375761110dccc78e072ec6",
+  "C_reference_hash": "535cdbbce8e0c36413bed516c9f3d9ef54774badfec8b887eaa43db35847b206",
+  "auxiliary_data_hash": "70b0fe4324981d8d8dfdecd42ec647956f2ba2c28a55534bc0b5b95aa3f89ea9",
+  "windows": 117,
+  "updates": 120,
+  "learning_rate": 3e-05,
+  "validation_interval": 20,
+  "initial_weight_is_candidate": true,
+  "second_interval_reset": false,
+  "training_MW": [
+    18,
+    20,
+    22
+  ],
+  "validation_MW": 19,
+  "test_MW": [
+    17,
+    21,
+    23
+  ],
+  "student_dt_s": 0.005,
+  "auxiliary_weight": 0.1,
+  "auxiliary_input": "same analytical labels and A-trajectory states used by C from B"
+}

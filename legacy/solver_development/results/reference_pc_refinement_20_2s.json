@@ -1,0 +1,310 @@
+{
+  "purpose": "Numerical refinement audit only; no solver run or acceptance decision",
+  "inputs": {
+    "coarse": {
+      "reference_model": "real_QuaLiKiz_2.8.7",
+      "version": null,
+      "source": null,
+      "source_commit": null,
+      "torax_version": null,
+      "solver": null,
+      "config_sha256": null,
+      "dt_nominal": null,
+      "residual_tolerance": null,
+      "path": "/root/shared-nvme/coursework/data/reference/ref_pc_20_coarse.pkl",
+      "sha256": "8da318cf2a0dcac4f55268bbe09f182aa5915d7295585ec12ab1fb9f38f72e84",
+      "power_MW": 20.0,
+      "stored_complete_flag": true,
+      "stored_verified_flag": false,
+      "t_first_s": 0.0,
+      "t_last_s": 2.0,
+      "stored_states": 14
+    },
+    "fine": {
+      "reference_model": "real_QuaLiKiz_2.8.7",
+      "version": null,
+      "source": null,
+      "source_commit": null,
+      "torax_version": null,
+      "solver": null,
+      "config_sha256": null,
+      "dt_nominal": null,
+      "residual_tolerance": null,
+      "path": "/root/shared-nvme/coursework/data/reference/ref_pc_20_fine.pkl",
+      "sha256": "5b2249caabc9bb02e26bdaa0e4bd58f740cab3f3798090b8804c6df3bfa30360",
+      "power_MW": 20.0,
+      "stored_complete_flag": true,
+      "stored_verified_flag": false,
+      "t_first_s": 0.0,
+      "t_last_s": 2.0,
+      "stored_states": 27
+    }
+  },
+  "common_coverage": {
+    "requested_start_s": 0.0,
+    "requested_end_s": 2.0,
+    "start_s": 0.0,
+    "end_s": 2.0,
+    "duration_s": 2.0,
+    "requested_end_covered_by_both": true,
+    "coarse_available_end_s": 2.0,
+    "fine_available_end_s": 2.0
+  },
+  "scoring": {
+    "sampling": "explicit_scoring_anchors",
+    "times_s": [
+      0.25,
+      0.5,
+      1.0,
+      1.5,
+      2.0
+    ],
+    "scored_time_count": 5,
+    "requested_anchor_count": 5,
+    "omitted_uncovered_anchor_count": 0,
+    "rho_interval": "0.25 <= rho < 0.9",
+    "rho_scored": [
+      0.26,
+      0.30000000000000004,
+      0.33999999999999997,
+      0.38,
+      0.42000000000000004,
+      0.45999999999999996,
+      0.5,
+      0.54,
+      0.5800000000000001,
+      0.62,
+      0.66,
+      0.7,
+      0.74,
+      0.78,
+      0.8200000000000001,
+      0.86
+    ],
+    "weights": "Fine shell volumes interpolated per time; normalize over scored radii separately per time, then equal mean over scoring times",
+    "interpolation": "Piecewise linear in physical time, no extrapolation or radial interpolation",
+    "definition": "RMSE=sqrt(mean_t(sum_r(w_tr*(coarse-fine)^2))); ratio=RMSE/sqrt(mean_t(sum_r(w_tr*fine^2))); max relative=max_tr(abs(coarse-fine)/abs(fine))",
+    "density_unit": "m^-3; divide density RMSE and bias by 1e19 for 1e19 m^-3 display",
+    "relative_values_are": "dimensionless fractions, not percentages"
+  },
+  "metrics": {
+    "T_i": {
+      "unit": "keV",
+      "sample_times": 5,
+      "radial_cells": 16,
+      "nonfinite_pair_count": 0,
+      "nonpositive_fine_count": 0,
+      "zero_fine_denominator_count": 0,
+      "rmse": 0.08965748369975438,
+      "fine_rms": 1.984045945547389,
+      "rmse_over_fine_rms": 0.045189217467954505,
+      "volume_weighted_bias": 0.049638296956794246,
+      "max_abs_deviation": 0.22612231677675831,
+      "max_cell_relative_deviation": 0.0815955441854108,
+      "max_cell_relative_location": {
+        "time_s": 1.0,
+        "rho": 0.26,
+        "coarse_value": 2.9973804661548313,
+        "fine_value": 2.771258149378073
+      }
+    },
+    "T_e": {
+      "unit": "keV",
+      "sample_times": 5,
+      "radial_cells": 16,
+      "nonfinite_pair_count": 0,
+      "nonpositive_fine_count": 0,
+      "zero_fine_denominator_count": 0,
+      "rmse": 0.7938771849216814,
+      "fine_rms": 5.007087790945716,
+      "rmse_over_fine_rms": 0.15855068216643697,
+      "volume_weighted_bias": -0.5506324930745676,
+      "max_abs_deviation": 3.137444416968627,
+      "max_cell_relative_deviation": 0.21588189740397146,
+      "max_cell_relative_location": {
+        "time_s": 1.5,
+        "rho": 0.26,
+        "coarse_value": 11.22175573378888,
+        "fine_value": 14.311308075449752
+      }
+    },
+    "n_e": {
+      "unit": "m^-3",
+      "sample_times": 5,
+      "radial_cells": 16,
+      "nonfinite_pair_count": 0,
+      "nonpositive_fine_count": 0,
+      "zero_fine_denominator_count": 0,
+      "rmse": 1.1503669795836797e+18,
+      "fine_rms": 1.0361453200051032e+19,
+      "rmse_over_fine_rms": 0.11102371041718491,
+      "volume_weighted_bias": 9.361400278524584e+17,
+      "max_abs_deviation": 2.547299772737536e+18,
+      "max_cell_relative_deviation": 0.17099774593620665,
+      "max_cell_relative_location": {
+        "time_s": 0.5,
+        "rho": 0.30000000000000004,
+        "coarse_value": 1.7076802655347278e+19,
+        "fine_value": 1.458312171360711e+19
+      }
+    }
+  },
+  "final_state": {
+    "time_s": 2.0,
+    "metrics": {
+      "T_i": {
+        "unit": "keV",
+        "sample_times": 1,
+        "radial_cells": 16,
+        "nonfinite_pair_count": 0,
+        "nonpositive_fine_count": 0,
+        "zero_fine_denominator_count": 0,
+        "rmse": 0.05953630857354162,
+        "fine_rms": 1.647727088783779,
+        "rmse_over_fine_rms": 0.036132384409293526,
+        "volume_weighted_bias": 0.05351822184188906,
+        "max_abs_deviation": 0.09176072082654518,
+        "max_cell_relative_deviation": 0.04828692264155532,
+        "max_cell_relative_location": {
+          "time_s": 2.0,
+          "rho": 0.45999999999999996,
+          "coarse_value": 1.992083122974755,
+          "fine_value": 1.90032240214821
+        }
+      },
+      "T_e": {
+        "unit": "keV",
+        "sample_times": 1,
+        "radial_cells": 16,
+        "nonfinite_pair_count": 0,
+        "nonpositive_fine_count": 0,
+        "zero_fine_denominator_count": 0,
+        "rmse": 1.0194886811258852,
+        "fine_rms": 6.491500238595718,
+        "rmse_over_fine_rms": 0.1570497795046569,
+        "volume_weighted_bias": -0.6700425549243457,
+        "max_abs_deviation": 3.137444416968627,
+        "max_cell_relative_deviation": 0.19030197991489436,
+        "max_cell_relative_location": {
+          "time_s": 2.0,
+          "rho": 0.26,
+          "coarse_value": 13.349217562963137,
+          "fine_value": 16.486661979931764
+        }
+      },
+      "n_e": {
+        "unit": "m^-3",
+        "sample_times": 1,
+        "radial_cells": 16,
+        "nonfinite_pair_count": 0,
+        "nonpositive_fine_count": 0,
+        "zero_fine_denominator_count": 0,
+        "rmse": 5.153787028740315e+17,
+        "fine_rms": 9.117249243772239e+18,
+        "rmse_over_fine_rms": 0.05652787250782615,
+        "volume_weighted_bias": 4.2723413690078195e+17,
+        "max_abs_deviation": 1.0713034700330967e+18,
+        "max_cell_relative_deviation": 0.10038607505953809,
+        "max_cell_relative_location": {
+          "time_s": 2.0,
+          "rho": 0.26,
+          "coarse_value": 1.1743136883160527e+19,
+          "fine_value": 1.067183341312743e+19
+        }
+      }
+    }
+  },
+  "physical_checks": {
+    "common_interval_all_radial_cells": {
+      "coarse": {
+        "T_i": {
+          "nonfinite_count": 0,
+          "nonpositive_count": 0,
+          "all_finite": true,
+          "all_positive": true
+        },
+        "T_e": {
+          "nonfinite_count": 0,
+          "nonpositive_count": 0,
+          "all_finite": true,
+          "all_positive": true
+        },
+        "n_e": {
+          "nonfinite_count": 0,
+          "nonpositive_count": 0,
+          "all_finite": true,
+          "all_positive": true
+        }
+      },
+      "fine": {
+        "T_i": {
+          "nonfinite_count": 0,
+          "nonpositive_count": 0,
+          "all_finite": true,
+          "all_positive": true
+        },
+        "T_e": {
+          "nonfinite_count": 0,
+          "nonpositive_count": 0,
+          "all_finite": true,
+          "all_positive": true
+        },
+        "n_e": {
+          "nonfinite_count": 0,
+          "nonpositive_count": 0,
+          "all_finite": true,
+          "all_positive": true
+        }
+      }
+    },
+    "all_stored_states_all_radial_cells": {
+      "coarse": {
+        "T_i": {
+          "nonfinite_count": 0,
+          "nonpositive_count": 0,
+          "all_finite": true,
+          "all_positive": true
+        },
+        "T_e": {
+          "nonfinite_count": 0,
+          "nonpositive_count": 0,
+          "all_finite": true,
+          "all_positive": true
+        },
+        "n_e": {
+          "nonfinite_count": 0,
+          "nonpositive_count": 0,
+          "all_finite": true,
+          "all_positive": true
+        }
+      },
+      "fine": {
+        "T_i": {
+          "nonfinite_count": 0,
+          "nonpositive_count": 0,
+          "all_finite": true,
+          "all_positive": true
+        },
+        "T_e": {
+          "nonfinite_count": 0,
+          "nonpositive_count": 0,
+          "all_finite": true,
+          "all_positive": true
+        },
+        "n_e": {
+          "nonfinite_count": 0,
+          "nonpositive_count": 0,
+          "all_finite": true,
+          "all_positive": true
+        }
+      }
+    }
+  },
+  "limitations": [
+    "Differences estimate discretization sensitivity, not error against an exact solution.",
+    "No verified flag or pass/fail threshold is assigned.",
+    "Configuration hashes and source metadata require human consistency review.",
+    "The fine trajectory is user-selected; smaller nominal timestep does not prove greater accuracy.",
+    "Nonfinite scored pairs make aggregate metrics null; failures are not silently excluded."
+  ]
+}
