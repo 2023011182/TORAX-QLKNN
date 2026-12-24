@@ -82,4 +82,9 @@ python "$RUN/qlk_experiments/src/recompute_metrics.py"
 - 预训练权重来自 [QLKNN-hyper](https://gitlab.com/qualikiz-group/qlknn-hyper/-/tree/de3c1cf04a6c3e7da3a9b752eda61b5c251ec9ff)，参见 [van de Plassche 等，2020](https://doi.org/10.1063/1.5134126)。[inputs/qlknn10d](inputs/qlknn10d) 提取了运行时使用的 8 个子网及原许可。
 - [TORAX 2.0.0](https://github.com/google-deepmind/torax/tree/v2.0.0) 的两份原始接口与修改版一同保存，见 [TORAX 许可](provenance/TORAX-LICENSE)。几何使用随附的 ITER hybrid CHEASE 数据。
 - 耦合参考采用 [QuaLiKiz 2.8.7](https://gitlab.com/qualikiz-group/QuaLiKiz/-/tree/c4c85108fbc9a39695e29f74b179e209e6cd034d)，Python 工具版本为 `0+untagged.1.g698a30b`。仓库保留实际使用的源码、构建配置、MPI 驱动和 Linux 二进制。全量重建请从对应上游版本取得完整依赖。原路径 `vendor/QuaLiKiz/QuaLiKiz` 指向 `bin/QuaLiKiz-gcc-release-default-mpi.exe`，重建时需在隔离环境中设置执行权限并恢复此链接。
-- [公开逐点数据库](https://zenodo.org/records/3497066)使用 QuaLiKiz 2.4.0 生成。已保留实际使用的 13,900 个样本和[原始下载校验信息](coursework/data/public/DOWNLOAD_COMPLETE.json)。只有从头筛选样本时才需要另取 12,584,525,386 字节的原始数据库。仓库省略了运行缓存、废弃试算和逐次求解的临时文件。
+- Karel Lucas van de Plassche 与 Jonathan Citrin 于 2019 年在 Zenodo 发布的 [QLKNN10D training set](https://doi.org/10.5281/zenodo.3497066)采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 许可，使用 QuaLiKiz 2.4.0 生成。这里保留经过近邻匹配、筛选和分组的 13,900 个样本、索引及[原始下载校验信息](coursework/data/public/DOWNLOAD_COMPLETE.json)。只有从头筛选样本时才需要另取 12,584,525,386 字节的原始数据库。
+- [筛选代码](coursework/vendor/qlknn_filtering.py)来自 [QLKNN-develop](https://gitlab.com/Karel-van-de-Plassche/QLKNN-develop)，随附[项目 MIT 许可](provenance/QLKNN-develop-LICENSE)。其他第三方源码和数据各自遵循所附许可。仓库省略了运行缓存、废弃试算和逐次求解的临时文件。
+
+## 提交修改
+
+欢迎通过 Fork 和 Pull Request 向 `main` 提交改动。请说明修改目的和核验方法。涉及实验结果时，请保留原始记录，另附新实验使用的配置与误差。所有路径的审核人均为 [@2023011182](https://github.com/2023011182)，提交新的代码改动后需要重新审核。

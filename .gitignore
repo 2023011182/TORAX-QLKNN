@@ -2,6 +2,9 @@
 /*
 !/.gitignore
 !/.gitattributes
+!/.github/
+/.github/*
+!/.github/CODEOWNERS
 !/README.md
 !/examples/
 /examples/*
@@ -40,6 +43,7 @@
 !/provenance/study.json
 !/provenance/coursework.sha256
 !/provenance/TORAX-LICENSE
+!/provenance/QLKNN-develop-LICENSE
 !/pytest.ini
 # Files in coursework are deliberately tracked from the reviewed SHA-256 list.
 # Never add a new training run or its credentials via a blanket git add.
