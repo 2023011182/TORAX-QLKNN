@@ -1,0 +1,173 @@
+"""Full-contour QuaLiKiz at every distinct state, coupled to TORAX by conservative SBDF2.
+Independent coarse/fine advancement. No reconstruction of any target state.
+"""
+import compare_verified as alg
+import pilot as p, sbdf as b, export_checked as ec
+from pilot import *
+from collections import defaultdict
+import math
+start=time.monotonic()
+env=os.environ
+power=float(env.get('MW','20'))
+cores=int(env.get('CORES','14'))
+limit=float(env.get('STOP','2'))
+root=outdir
+S0=[(.002,5),(.006,6),(.014,8),(.03,10),(.062,16),(.126,16),(.25,20),(.5,25),(1.,40),(1.5,25),(2.,20)]
+S1=[(float(i),int(env.get('NSTEP','40'))) for i in range(4,81,2)]
+schedule=S0
+if 'SCHEDULE' in env:schedule=json.loads(env['SCHEDULE'])
+coarsemult=int(env.get('SCALE','1'))
+rlimit=float(env.get('MAXR','2.1'))
+assert runs==1
+def jaxify(nt):
+    return jax.tree.map(jnp.asarray,nt)
+def record(rec):
+    with open(root/'step_data.jsonl','a') as f:f.write(json.dumps(rec,allow_nan=False,default=float)+'\n')
+def one(old,t,branch,tag):
+    state,post,H=old[:3]
+    b.H=H
+    b.metrics.clear()
+    h=t-float(state.t)
+    if h<=0:raise ValueError((t,state.t))
+    before=p.w.count
+    new,po=fn(state,post,jnp.asarray(h,dtype=jnp.float64))
+    jax.block_until_ready(new)
+    jax.effects_barrier()
+    stepcheck(new,po,step,t)
+    if len(b.metrics)!=1:raise RuntimeError('Missing step diagnostics')
+    r,delta,ratio=b.metrics[0]
+    x=profiles(new)
+    q=np.asarray(new.core_profiles.poloidal_flux.q_face)
+    dx=np.max(abs(x/profiles(state)-1.),axis=1)
+    hpos=bool(np.isfinite(q).all() and np.min(q)>0 and np.min(x)>0)
+    rec=dict(branch=branch,trial=tag,t=t,h=h,res=r,stabilization=delta,ratio=ratio,max_relative_increment=dx.tolist(),axis=(x[:,0]/[1.,1.,1.e19]).tolist(),qlk_begin=before,qlk_end=p.w.count,positive=hpos)
+    record(rec)
+    if (not hpos or max(r)>1.e-8 or not np.isfinite(r).all() or ratio>rlimit or np.max(dx)>.25):
+        raise ArithmeticError(('state check',rec))
+    return (new,po,b.new_history,rec)
+def evolve(initial,times,branch,tag):
+    y=initial
+    seq=[]
+    for j,t in enumerate(times):
+        y=one(y,float(t),branch,tag)
+        seq.append(jax.device_get(y))
+        if j==0 or j==len(times)-1 or j%10==9:
+            print(branch,tag,j+1,len(times),'t=%.7g'%t,'res=%.2g'%max(y[3]['res']),'axis',np.round(y[3]['axis'],4),
+                'spectra',p.w.count,'wall %.2f'%(time.monotonic()-start),flush=True)
+            rg.atomic_pickle(root/('active_'+branch+'.pkl'),seq)
+    return seq
+def setup():
+    global step,fn
+    root.mkdir(exist_ok=True)
+    from guard_cubature import CubatureChecked
+    p.w=CubatureChecked(cores)
+    pri=[int(f.stem[4:]) for f in root.glob('call*.npz')]
+    if pri:p.w.count=max(pri)
+    cfg=config(power)
+    cfg['transport']['core_transport_models']['qlknn'].update(n_processes=cores,n_max_runs=1)
+    cfg['solver'].update(use_fixed_point=False,n_fixed_point_iterations=1,theta_implicit=.5,
+           chi_pereverzev=float(env.get('CHI','30')),D_pereverzev=float(env.get('DE','15')))
+    cfg['pedestal']['explicit_pedestal']=False
+    assert int(power) in [17,18,19,20,21,22,23] and float(int(power))==power
+    assert root.name==('full%d'%power)
+    if (root/'cfg.json').exists():
+        assert json.dumps(json.loads((root/'cfg.json').read_text()),sort_keys=True)==json.dumps(cfg,sort_keys=True)
+    ec.save(root/'cfg.json',cfg)
+    meta=dict(source='TORAX 2.0.0 + official Fortran QuaLiKiz 2.8.7',driver='qlk_repeat',all_spectra_from_scratch=True,
+              scheme='variable-step stabilized IMEX BDF2 with implicit mass, step 1 stabilized IMEX Euler',
+              theta_note='theta=0.5 asks TORAX for the full old-time discrete coefficients. Actual integration is in sbdf.py.',
+              names=['T_i','T_e','psi','n_e'],tolerance_linearized_mass_solve=1.e-8,
+              time_validation='volume weighted relative RMS T_i, T_e, n_e vs independent half step',
+              contour_period=1,power_MW=power,cap_dt=env.get('CAP_DT'),hold_until=env.get('HOLD_UNTIL'),startup_schedule=schedule,adaptive='post-startup accepted-error controller, independently advanced paired branches, thresholds unchanged',physical_seconds=80,coarse_multiplier=coarsemult,cores=cores,
+              code={s:ec.sha(D/'src'/s) for s in ['base.py','sbdf.py','worker.py','compare_verified.py','advance_series.py','advance_guard.py','guard_cubature.py','qlk_repeat','qlk_repeat.f90']},
+              geometry=ec.sha(Path(cfg['geometry']['geometry_file'])),
+              qlk_library=ec.sha(QLK.parent/'lib/libQLK-gcc-release-default-mpi.a'))
+    ec.save(root/('protocol_%d.json'%p.w.count),meta)
+    if os.environ.get('DRIVER','qlk_repeat')!='qlk_repeat':raise ValueError('unexpected engine')
+    rg.qtm.QualikizTransportModel._run_qualikiz=alg.realflux
+    jax.config.update('jax_disable_jit',False)
+    init,post,step=rg.prepare_simulation(rg.torax.ToraxConfig.from_dict(cfg))
+    fn=jax.jit(lambda x,y,h:step(x,y,max_dt=h))
+    if (root/'resume.pkl').exists():
+        q=ec.read(root/'resume.pkl')
+        return q['coarse'],q['fine'],float(q['t'])
+    zero=jax.device_get((init,post,None,None))
+    rg.atomic_pickle(root/'initial.pkl',zero)
+    return zero,zero,0.
+def run(argv):
+    coarse,fine,last=setup()
+    print('START',power,last,limit,'runs',runs,'cores',cores,flush=True)
+    while last<limit-1.e-9:
+        if last<2.-1.e-9:
+            target,count=next((t,n) for t,n in schedule if t>last+1.e-9)
+            count*=coarsemult
+        else:
+            a=json.loads((root/f'check_{last:g}.json').read_text())
+            prev=a['dt']
+            err=max(a['maxdiff'])
+            end=max(a['endpoint'])
+            # Control the proposals using only the last two verified intervals
+            # of this run. Every proposed time is tested on paired physical solves.
+            old_ch=json.loads((root/f"check_{a['t0']:g}.json").read_text())
+            old_err=max(.00005,max(old_ch['endpoint']))
+            err_bar=max(.00005,.4*err+.6*end)
+            gain=min(1.33,max(.8,(.0062/err_bar)**.46*(old_err/err_bar)**.08))
+            if err<.00865 and end<=.008 and end<=1.025*old_err and prev<=.024:
+                gain=max(gain,1.)
+            if end>=.009:gain=min(gain,.75)
+            if .94<=gain<1.07:gain=1.
+            proposal=min(.20,prev*gain)
+            if 'FIRST_DT' in env and abs(last-float(env.get('FIRST_T','-1')))<1.e-9:
+                proposal=float(env['FIRST_DT'])
+            if last<float(env.get('HOLD_UNTIL','0'))-1.e-9:
+                proposal=min(proposal,float(env['CAP_DT']))
+            width=.25 if proposal<.021 else (.5 if proposal<.05 else (1. if proposal<.11 else 2.))
+            target=min(limit,round((math.floor((last+1.e-8)/width)+1)*width,8))
+            count=max(1,round((target-last)/proposal))
+        if target>limit+1.e-9:break
+        if coarse[2] is not None:
+            mincount=int(np.ceil((target-last)/(float(coarse[2][3])*1.5)-1.e-8))
+            count=max(count,mincount)
+        print('PLAN',last,target,count,'dt',float(target-last)/count,flush=True)
+        for attempt in range(int(env.get('TRIALS','3'))):
+            tag='%g_%d_%d'%(target,count,p.w.count)
+            tc=np.linspace(last,target,count+1)[1:]
+            tf=np.linspace(last,target,count*2+1)[1:]
+            try:
+                x,y=coarse,fine
+                xs,ys=[],[]
+                for m,t in enumerate(tc):
+                    x=one(x,float(t),'base',tag)
+                    xs.append(jax.device_get(x))
+                    for t2 in tf[2*m:2*m+2]:
+                        y=one(y,float(t2),'half',tag)
+                        ys.append(jax.device_get(y))
+                    err_now=alg.diff(x[0],y[0])
+                    if m==0 or m%5==4 or m==len(tc)-1 or np.max(err_now)>=.01:
+                        print('PAIR',tag,m+1,len(tc),'t=%.7g'%t,'err%',np.round(err_now*100,5),
+                            'axis',np.round(y[3]['axis'],4),'spectra',p.w.count,'wall %.2f'%(time.monotonic()-start),flush=True)
+                        rg.atomic_pickle(root/'active_pair.pkl',dict(base=xs,half=ys))
+                    if np.max(err_now)>=.01:break
+            except ArithmeticError as exc:
+                print('RETRY',str(exc)[:420],flush=True)
+                count*=2
+                continue
+            scores=np.stack([alg.diff(x[0],y[0]) for x,y in zip(xs,ys[1::2])])
+            st=dict(t0=last,t=target,dt=(target-last)/count,base=count,half=count*2,maxdiff=scores.max(axis=0).tolist(),endpoint=scores[-1].tolist(),
+                    checked_through_s=float(xs[-1][0].t),maxres=max(max(x[3]['res']) for x in xs+ys),passed=bool(len(xs)==count and np.max(scores)<.01),trial=tag)
+            print('AUDIT',st,flush=True)
+            ec.save(root/f'audit_trial_{tag}.json',st)
+            if st['passed']:break
+            rg.atomic_pickle(root/f'diagnostic_{tag}.pkl',dict(base=xs,half=ys))
+            count=int(math.ceil(count*(1.5 if np.max(scores)<.013 else 2.)))
+        else:
+            raise RuntimeError(('refinement required',last,target))
+        ec.save(root/f'check_{target:g}.json',st)
+        rg.atomic_pickle(root/f'interval_{target:g}.pkl',dict(base=xs,half=ys))
+        last=float(target)
+        coarse=xs[-1]
+        fine=ys[-1]
+        rg.atomic_pickle(root/'resume.pkl',dict(t=last,coarse=coarse,fine=fine))
+    print('FINISHED',last,flush=True)
+    p.w.close()
+if __name__=='__main__':app.run(run)

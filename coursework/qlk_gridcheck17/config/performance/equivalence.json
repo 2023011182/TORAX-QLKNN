@@ -1,0 +1,59 @@
+{
+ "all_equal": true,
+ "tests": [
+  {
+   "power": 20,
+   "spectrum": 1,
+   "input_sha256": "85cee0bcca9122a5adad87270325ad96f96f94c43a282038f85aba000017dcfa",
+   "max_abs_GB": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "seconds": 4.2315506230224855
+  },
+  {
+   "power": 20,
+   "spectrum": 545,
+   "input_sha256": "e4436d724d9ed50b45c63b265c83c4a2348e8b763b3e77464525276bad9aad25",
+   "max_abs_GB": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "seconds": 5.105002293013968
+  },
+  {
+   "power": 20,
+   "spectrum": 7273,
+   "input_sha256": "a9d67e12f7ce71c18cc0bcad0bb71674d8f5aa5b7ec1841c474dad7c0cf05317",
+   "max_abs_GB": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "seconds": 5.203697632998228
+  },
+  {
+   "power": 19,
+   "spectrum": 7350,
+   "input_sha256": "4497a48a67dc0dec69f852dab385a54b0af5744eda5913cff54c1ebc9bb1b3c5",
+   "max_abs_GB": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "seconds": 5.035164172004443
+  }
+ ],
+ "driver": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770",
+ "library": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+ "versions": {
+  "torax": "2.0.0",
+  "jax": "0.12.1",
+  "jaxlib": "0.12.1",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "qualikiz_tools": "0+untagged.1.g698a30b"
+ }
+}

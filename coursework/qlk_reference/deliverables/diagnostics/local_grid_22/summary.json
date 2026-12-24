@@ -1,0 +1,75 @@
+{
+  "method": "Conditional reruns from the original fine state and history at 18 s. Halve or quarter every fine step through 20 s. Compare at identical times only, using volume-weighted relative RMS and the finer reference in each pair. No states have been substituted into the original trajectory.",
+  "MW": 22,
+  "segment": [
+    18,
+    20
+  ],
+  "repeat_first60": true,
+  "max_residual": 2.4926830217738775e-14,
+  "results": [
+    {
+      "pair": "h2_h4",
+      "compared": 78,
+      "peak_pct": [
+        0.5541778198228766,
+        1.1887383383417942,
+        0.3072229655291865
+      ],
+      "worst_s": [
+        19.4375,
+        18.8,
+        18.566666666666666
+      ],
+      "n_over_limit": 6,
+      "at_20s_pct": [
+        0.07891442480400844,
+        0.5804419439368944,
+        0.11318598496130279
+      ]
+    },
+    {
+      "pair": "h2_h8",
+      "compared": 78,
+      "peak_pct": [
+        0.4876522920343561,
+        1.2441974705499907,
+        0.3180491401475901
+      ],
+      "worst_s": [
+        19.354166666666668,
+        18.766666666666666,
+        18.566666666666666
+      ],
+      "n_over_limit": 6,
+      "at_20s_pct": [
+        0.08302888956996005,
+        0.663847939177804,
+        0.14455473795306611
+      ]
+    },
+    {
+      "pair": "h4_h8",
+      "compared": 156,
+      "peak_pct": [
+        0.2455306824568758,
+        0.46434895997102693,
+        0.11907336798794481
+      ],
+      "worst_s": [
+        19.78125,
+        19.541666666666668,
+        19.541666666666668
+      ],
+      "n_over_limit": 0,
+      "at_20s_pct": [
+        0.0783150304057876,
+        0.1317095792380146,
+        0.04485339332719499
+      ]
+    }
+  ],
+  "runner": "de0df8ef8b2fc7cd69a37c1683a8bd68185e3e84ff8b8e73cdc555325fa25afc",
+  "verification": "baf2d1263e9c77abb43c26c21ee66179c573302f76e1a8ec4637fcec828876a0",
+  "proof": "fefa33b5406f14c0ede885f317db8324cefca7a92872a478a785cd531bdec231"
+}

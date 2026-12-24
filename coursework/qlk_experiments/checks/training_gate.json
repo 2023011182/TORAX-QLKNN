@@ -1,0 +1,28 @@
+{
+  "cases": {
+    "18": {
+      "manifest": "71ea9e56cb30596a960d36602b283361767155c76bf460229d13c897c8841446",
+      "split": "train",
+      "trajectory": "79cf29f333313499d55db4a4387481b461590663d69595c766d7a2fdd6ceccbe"
+    },
+    "19": {
+      "manifest": "ed501650251620c706a61e1da4bfc4389f4cb9558a76d87cd43fd22afb528709",
+      "split": "val",
+      "trajectory": "bbc487905b3d578af7ef32f1ab5c2a71b378a685b36e7ed81ff2108b5fb8f84b"
+    },
+    "20": {
+      "manifest": "ace2dc16132f3cad830c75a275efcb1aa0208ab4950093afde762f00cf57147f",
+      "split": "train",
+      "trajectory": "43c2e8920bb2d9f9c3d08297d1ea842ab6d79809c753e9f0d19233a8e6b34602"
+    },
+    "22": {
+      "manifest": "212cc45b647271ef4cb05578f0d28c2e9af93feb7c07743390e7215a3eac8029",
+      "split": "train",
+      "trajectory": "2d32e85a1dd4e2716c813d24e7b32902b2f565d5d6174542962a904635dc7954"
+    }
+  },
+  "final_gate": "checks/ready_for_training.json is retained for the separate seven-case final audit before testing.",
+  "inputs": "8627ecae83d4dcde412f17230f9fbc7386decba1bdbc8c92b53f0fae05cdbf30",
+  "policy": "User requested concurrent work. GPU train 18,20,22 and validation 19. CPU finishes 17 independently. Release 17,21,23 only after reference QC and checkpoint lock.",
+  "source": "a44a1ebdd4b46295442efe6ba26d0f98f382e6b8a6dbb341a7f2f728402b9b85"
+}

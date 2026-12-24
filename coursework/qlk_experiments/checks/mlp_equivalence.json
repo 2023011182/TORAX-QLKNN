@@ -1,0 +1,29 @@
+{
+  "max_abs": 0.0,
+  "max_channel": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "model": "qlknn10D",
+  "n": 6653,
+  "outputs": [
+    "qi_itg",
+    "qe_itg",
+    "pfe_itg",
+    "qe_tem",
+    "qi_tem",
+    "pfe_tem",
+    "qe_etg",
+    "gamma_max"
+  ],
+  "source": "9121b329ce823667b73fea65ae1b1877bf85708009735356d579e95af228f403",
+  "test_labels_used": false,
+  "torax_version": "2.0.0",
+  "weights": "685ef82e1f67ac5712470e200c1ef71cfedccbf3d80c76ba682c36e41123135f"
+}

@@ -65,10 +65,13 @@ def evidence(source):
             path = PurePosixPath(name)
             inferred = len(path.parts) == 1
             if inferred:
-                path = PurePosixPath(names[0]).parent / name
+                # Both driver hashes resolve to files at the validation root.
+                if (match[1], name) not in {("E043", "validate.py"), ("E043", "selection.sha256"), ("E044", "retest.py")}:
+                    raise ValueError(f"Unknown shorthand: {name}")
+                path = PurePosixPath("qlk_experiments/validation/reselect128_ADYL01") / name
             if path.is_absolute() or ".." in path.parts or not path.parts[0].startswith("qlk_"):
                 raise ValueError(f"Unexpected evidence path: {path}")
-            rows.append([match[1], str(path), "inferred_sibling" if inferred else "explicit"])
+            rows.append([match[1], str(path), "verified_shorthand" if inferred else "explicit"])
     if len({row[0] for row in rows}) != 35:
         raise ValueError("Incomplete evidence index")
     return rows

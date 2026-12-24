@@ -1,0 +1,1654 @@
+{
+  "url": "https://zenodo.org/records/3497066/files/Zeffcombo_prepared.nc.1?download=1",
+  "size": 12584525386,
+  "coordinates": {
+    "Zeff": [
+      1.0,
+      1.2999999523162842,
+      1.7000000476837158,
+      2.200000047683716,
+      3.0
+    ],
+    "Ati": [
+      9.9999998245167e-15,
+      2.0,
+      2.75,
+      3.5,
+      4.25,
+      5.0,
+      5.75,
+      6.5,
+      7.25,
+      8.0,
+      10.0,
+      14.0
+    ],
+    "Ate": [
+      9.9999998245167e-15,
+      2.0,
+      2.75,
+      3.5,
+      4.25,
+      5.0,
+      5.75,
+      6.5,
+      7.25,
+      8.0,
+      10.0,
+      14.0
+    ],
+    "An": [
+      -5.0,
+      -3.0,
+      -1.0,
+      9.9999998245167e-15,
+      0.5,
+      1.0,
+      1.5,
+      2.0,
+      2.5,
+      3.0,
+      4.0,
+      6.0
+    ],
+    "q": [
+      0.6600000262260437,
+      1.0,
+      1.5,
+      2.0,
+      2.5,
+      3.0,
+      4.0,
+      5.0,
+      10.0,
+      15.0
+    ],
+    "smag": [
+      -1.0,
+      0.10000000149011612,
+      0.4000000059604645,
+      0.699999988079071,
+      1.0,
+      1.5,
+      2.0,
+      2.75,
+      3.5,
+      5.0
+    ],
+    "x": [
+      0.09000000357627869,
+      0.20999999344348907,
+      0.33000001311302185,
+      0.44999998807907104,
+      0.5699999928474426,
+      0.6899999976158142,
+      0.8399999737739563,
+      0.9900000095367432
+    ],
+    "Ti_Te": [
+      0.25,
+      0.5,
+      0.75,
+      1.0,
+      1.3300000429153442,
+      1.659999966621399,
+      2.5
+    ],
+    "Nustar": [
+      9.993234925786965e-06,
+      0.000999323558062315,
+      0.009993234649300575,
+      0.06995265185832977,
+      0.3497632145881653,
+      0.9993234872817993
+    ]
+  },
+  "fields": {
+    "q": {
+      "shape": [
+        10
+      ],
+      "chunks": [
+        10
+      ],
+      "dtype": "float32",
+      "fillvalue": "nan",
+      "attrs": {
+        "CLASS": "b'DIMENSION_SCALE'",
+        "NAME": "b'q'",
+        "_Netcdf4Dimid": "0",
+        "_FillValue": "[nan]",
+        "REFERENCE_LIST": "[(<HDF5 object reference>, 4) (<HDF5 object reference>, 4)\n (<HDF5 object reference>, 4) (<HDF5 object reference>, 4)\n (<HDF5 object reference>, 4) (<HDF5 object reference>, 4)\n (<HDF5 object reference>, 4) (<HDF5 object reference>, 4)\n (<HDF5 object reference>, 4) (<HDF5 object reference>, 4)\n (<HDF5 object reference>, 4) (<HDF5 object reference>, 4)\n (<HDF5 object reference>, 4) (<HDF5 object reference>, 4)\n (<HDF5 object reference>, 4) (<HDF5 object reference>, 4)\n (<HDF5 object reference>, 4) (<HDF5 object reference>, 4)\n (<HDF5 object reference>, 4) (<HDF5 object reference>, 4)\n (<HDF5 object reference>, 4) (<HDF5 object reference>, 4)\n (<HDF5 object reference>, 4) (<HDF5 object reference>, 4)\n (<HDF5 object reference>, 4) (<HDF5 object reference>, 4)\n (<HDF5 object reference>, 4) (<HDF5 object reference>, 4)\n (<HDF5 object reference>, 4) (<HDF5 object reference>, 4)\n (<HDF5 object reference>, 4) (<HDF5 object reference>, 4)\n (<HDF5 object reference>, 4) (<HDF5 object reference>, 4)\n (<HDF5 object reference>, 4) (<HDF5 object reference>, 4)\n (<HDF5 object reference>, 4) (<HDF5 object reference>, 4)\n (<HDF5 object reference>, 4) (<HDF5 object reference>, 4)\n (<HDF5 object reference>, 4) (<HDF5 object reference>, 4)\n (<HDF5 object reference>, 4) (<HDF5 object reference>, 4)\n (<HDF5 object reference>, 4)]"
+      }
+    },
+    "Ate": {
+      "shape": [
+        12
+      ],
+      "chunks": [
+        12
+      ],
+      "dtype": "float32",
+      "fillvalue": "nan",
+      "attrs": {
+        "CLASS": "b'DIMENSION_SCALE'",
+        "NAME": "b'Ate'",
+        "_Netcdf4Dimid": "1",
+        "_FillValue": "[nan]",
+        "REFERENCE_LIST": "[(<HDF5 object reference>, 2) (<HDF5 object reference>, 2)\n (<HDF5 object reference>, 2) (<HDF5 object reference>, 2)\n (<HDF5 object reference>, 2) (<HDF5 object reference>, 2)\n (<HDF5 object reference>, 2) (<HDF5 object reference>, 2)\n (<HDF5 object reference>, 2) (<HDF5 object reference>, 2)\n (<HDF5 object reference>, 2) (<HDF5 object reference>, 2)\n (<HDF5 object reference>, 2) (<HDF5 object reference>, 2)\n (<HDF5 object reference>, 2) (<HDF5 object reference>, 2)\n (<HDF5 object reference>, 2) (<HDF5 object reference>, 2)\n (<HDF5 object reference>, 2) (<HDF5 object reference>, 2)\n (<HDF5 object reference>, 2) (<HDF5 object reference>, 2)\n (<HDF5 object reference>, 2) (<HDF5 object reference>, 2)\n (<HDF5 object reference>, 2) (<HDF5 object reference>, 2)\n (<HDF5 object reference>, 2) (<HDF5 object reference>, 2)\n (<HDF5 object reference>, 2) (<HDF5 object reference>, 2)\n (<HDF5 object reference>, 2) (<HDF5 object reference>, 2)\n (<HDF5 object reference>, 2) (<HDF5 object reference>, 2)\n (<HDF5 object reference>, 2) (<HDF5 object reference>, 2)\n (<HDF5 object reference>, 2) (<HDF5 object reference>, 2)\n (<HDF5 object reference>, 2) (<HDF5 object reference>, 2)\n (<HDF5 object reference>, 2) (<HDF5 object reference>, 2)\n (<HDF5 object reference>, 2) (<HDF5 object reference>, 2)\n (<HDF5 object reference>, 2)]"
+      }
+    },
+    "Ati": {
+      "shape": [
+        12
+      ],
+      "chunks": [
+        12
+      ],
+      "dtype": "float32",
+      "fillvalue": "nan",
+      "attrs": {
+        "CLASS": "b'DIMENSION_SCALE'",
+        "NAME": "b'Ati'",
+        "_Netcdf4Dimid": "2",
+        "_FillValue": "[nan]",
+        "REFERENCE_LIST": "[(<HDF5 object reference>, 1) (<HDF5 object reference>, 1)\n (<HDF5 object reference>, 1) (<HDF5 object reference>, 1)\n (<HDF5 object reference>, 1) (<HDF5 object reference>, 1)\n (<HDF5 object reference>, 1) (<HDF5 object reference>, 1)\n (<HDF5 object reference>, 1) (<HDF5 object reference>, 1)\n (<HDF5 object reference>, 1) (<HDF5 object reference>, 1)\n (<HDF5 object reference>, 1) (<HDF5 object reference>, 1)\n (<HDF5 object reference>, 1) (<HDF5 object reference>, 1)\n (<HDF5 object reference>, 1) (<HDF5 object reference>, 1)\n (<HDF5 object reference>, 1) (<HDF5 object reference>, 1)\n (<HDF5 object reference>, 1) (<HDF5 object reference>, 1)\n (<HDF5 object reference>, 1) (<HDF5 object reference>, 1)\n (<HDF5 object reference>, 1) (<HDF5 object reference>, 1)\n (<HDF5 object reference>, 1) (<HDF5 object reference>, 1)\n (<HDF5 object reference>, 1) (<HDF5 object reference>, 1)\n (<HDF5 object reference>, 1) (<HDF5 object reference>, 1)\n (<HDF5 object reference>, 1) (<HDF5 object reference>, 1)\n (<HDF5 object reference>, 1) (<HDF5 object reference>, 1)\n (<HDF5 object reference>, 1) (<HDF5 object reference>, 1)\n (<HDF5 object reference>, 1) (<HDF5 object reference>, 1)\n (<HDF5 object reference>, 1) (<HDF5 object reference>, 1)\n (<HDF5 object reference>, 1) (<HDF5 object reference>, 1)\n (<HDF5 object reference>, 1)]"
+      }
+    },
+    "An": {
+      "shape": [
+        12
+      ],
+      "chunks": [
+        12
+      ],
+      "dtype": "float32",
+      "fillvalue": "nan",
+      "attrs": {
+        "CLASS": "b'DIMENSION_SCALE'",
+        "NAME": "b'An'",
+        "_Netcdf4Dimid": "3",
+        "_FillValue": "[nan]",
+        "REFERENCE_LIST": "[(<HDF5 object reference>, 3) (<HDF5 object reference>, 3)\n (<HDF5 object reference>, 3) (<HDF5 object reference>, 3)\n (<HDF5 object reference>, 3) (<HDF5 object reference>, 3)\n (<HDF5 object reference>, 3) (<HDF5 object reference>, 3)\n (<HDF5 object reference>, 3) (<HDF5 object reference>, 3)\n (<HDF5 object reference>, 3) (<HDF5 object reference>, 3)\n (<HDF5 object reference>, 3) (<HDF5 object reference>, 3)\n (<HDF5 object reference>, 3) (<HDF5 object reference>, 3)\n (<HDF5 object reference>, 3) (<HDF5 object reference>, 3)\n (<HDF5 object reference>, 3) (<HDF5 object reference>, 3)\n (<HDF5 object reference>, 3) (<HDF5 object reference>, 3)\n (<HDF5 object reference>, 3) (<HDF5 object reference>, 3)\n (<HDF5 object reference>, 3) (<HDF5 object reference>, 3)\n (<HDF5 object reference>, 3) (<HDF5 object reference>, 3)\n (<HDF5 object reference>, 3) (<HDF5 object reference>, 3)\n (<HDF5 object reference>, 3) (<HDF5 object reference>, 3)\n (<HDF5 object reference>, 3) (<HDF5 object reference>, 3)\n (<HDF5 object reference>, 3) (<HDF5 object reference>, 3)\n (<HDF5 object reference>, 3) (<HDF5 object reference>, 3)\n (<HDF5 object reference>, 3) (<HDF5 object reference>, 3)\n (<HDF5 object reference>, 3) (<HDF5 object reference>, 3)\n (<HDF5 object reference>, 3) (<HDF5 object reference>, 3)\n (<HDF5 object reference>, 3)]"
+      }
+    },
+    "kthetarhos": {
+      "shape": [
+        18
+      ],
+      "chunks": [
+        18
+      ],
+      "dtype": "float32",
+      "fillvalue": "nan",
+      "attrs": {
+        "CLASS": "b'DIMENSION_SCALE'",
+        "NAME": "b'kthetarhos'",
+        "_Netcdf4Dimid": "4",
+        "_FillValue": "[nan]"
+      }
+    },
+    "numsols": {
+      "shape": [
+        2
+      ],
+      "chunks": [
+        2
+      ],
+      "dtype": "float32",
+      "fillvalue": "nan",
+      "attrs": {
+        "CLASS": "b'DIMENSION_SCALE'",
+        "NAME": "b'numsols'",
+        "_Netcdf4Dimid": "5",
+        "_FillValue": "[nan]"
+      }
+    },
+    "smag": {
+      "shape": [
+        10
+      ],
+      "chunks": [
+        10
+      ],
+      "dtype": "float32",
+      "fillvalue": "nan",
+      "attrs": {
+        "CLASS": "b'DIMENSION_SCALE'",
+        "NAME": "b'smag'",
+        "_Netcdf4Dimid": "6",
+        "_FillValue": "[nan]",
+        "REFERENCE_LIST": "[(<HDF5 object reference>, 5) (<HDF5 object reference>, 5)\n (<HDF5 object reference>, 5) (<HDF5 object reference>, 5)\n (<HDF5 object reference>, 5) (<HDF5 object reference>, 5)\n (<HDF5 object reference>, 5) (<HDF5 object reference>, 5)\n (<HDF5 object reference>, 5) (<HDF5 object reference>, 5)\n (<HDF5 object reference>, 5) (<HDF5 object reference>, 5)\n (<HDF5 object reference>, 5) (<HDF5 object reference>, 5)\n (<HDF5 object reference>, 5) (<HDF5 object reference>, 5)\n (<HDF5 object reference>, 5) (<HDF5 object reference>, 5)\n (<HDF5 object reference>, 5) (<HDF5 object reference>, 5)\n (<HDF5 object reference>, 5) (<HDF5 object reference>, 5)\n (<HDF5 object reference>, 5) (<HDF5 object reference>, 5)\n (<HDF5 object reference>, 5) (<HDF5 object reference>, 5)\n (<HDF5 object reference>, 5) (<HDF5 object reference>, 5)\n (<HDF5 object reference>, 5) (<HDF5 object reference>, 5)\n (<HDF5 object reference>, 5) (<HDF5 object reference>, 5)\n (<HDF5 object reference>, 5) (<HDF5 object reference>, 5)\n (<HDF5 object reference>, 5) (<HDF5 object reference>, 5)\n (<HDF5 object reference>, 5) (<HDF5 object reference>, 5)\n (<HDF5 object reference>, 5) (<HDF5 object reference>, 5)\n (<HDF5 object reference>, 5) (<HDF5 object reference>, 5)\n (<HDF5 object reference>, 5) (<HDF5 object reference>, 5)\n (<HDF5 object reference>, 5)]"
+      }
+    },
+    "x": {
+      "shape": [
+        8
+      ],
+      "chunks": [
+        8
+      ],
+      "dtype": "float32",
+      "fillvalue": "nan",
+      "attrs": {
+        "CLASS": "b'DIMENSION_SCALE'",
+        "NAME": "b'x'",
+        "_Netcdf4Dimid": "7",
+        "_FillValue": "[nan]",
+        "REFERENCE_LIST": "[(<HDF5 object reference>, 6) (<HDF5 object reference>, 6)\n (<HDF5 object reference>, 6) (<HDF5 object reference>, 6)\n (<HDF5 object reference>, 6) (<HDF5 object reference>, 6)\n (<HDF5 object reference>, 6) (<HDF5 object reference>, 6)\n (<HDF5 object reference>, 6) (<HDF5 object reference>, 6)\n (<HDF5 object reference>, 6) (<HDF5 object reference>, 6)\n (<HDF5 object reference>, 6) (<HDF5 object reference>, 6)\n (<HDF5 object reference>, 6) (<HDF5 object reference>, 6)\n (<HDF5 object reference>, 6) (<HDF5 object reference>, 6)\n (<HDF5 object reference>, 6) (<HDF5 object reference>, 6)\n (<HDF5 object reference>, 6) (<HDF5 object reference>, 6)\n (<HDF5 object reference>, 6) (<HDF5 object reference>, 6)\n (<HDF5 object reference>, 6) (<HDF5 object reference>, 6)\n (<HDF5 object reference>, 6) (<HDF5 object reference>, 6)\n (<HDF5 object reference>, 6) (<HDF5 object reference>, 6)\n (<HDF5 object reference>, 6) (<HDF5 object reference>, 6)\n (<HDF5 object reference>, 6) (<HDF5 object reference>, 6)\n (<HDF5 object reference>, 6) (<HDF5 object reference>, 6)\n (<HDF5 object reference>, 6) (<HDF5 object reference>, 6)\n (<HDF5 object reference>, 6) (<HDF5 object reference>, 6)\n (<HDF5 object reference>, 6) (<HDF5 object reference>, 6)\n (<HDF5 object reference>, 6) (<HDF5 object reference>, 6)\n (<HDF5 object reference>, 6)]"
+      }
+    },
+    "Ti_Te": {
+      "shape": [
+        7
+      ],
+      "chunks": [
+        7
+      ],
+      "dtype": "float32",
+      "fillvalue": "nan",
+      "attrs": {
+        "CLASS": "b'DIMENSION_SCALE'",
+        "NAME": "b'Ti_Te'",
+        "_Netcdf4Dimid": "8",
+        "_FillValue": "[nan]",
+        "REFERENCE_LIST": "[(<HDF5 object reference>, 7) (<HDF5 object reference>, 7)\n (<HDF5 object reference>, 7) (<HDF5 object reference>, 7)\n (<HDF5 object reference>, 7) (<HDF5 object reference>, 7)\n (<HDF5 object reference>, 7) (<HDF5 object reference>, 7)\n (<HDF5 object reference>, 7) (<HDF5 object reference>, 7)\n (<HDF5 object reference>, 7) (<HDF5 object reference>, 7)\n (<HDF5 object reference>, 7) (<HDF5 object reference>, 7)\n (<HDF5 object reference>, 7) (<HDF5 object reference>, 7)\n (<HDF5 object reference>, 7) (<HDF5 object reference>, 7)\n (<HDF5 object reference>, 7) (<HDF5 object reference>, 7)\n (<HDF5 object reference>, 7) (<HDF5 object reference>, 7)\n (<HDF5 object reference>, 7) (<HDF5 object reference>, 7)\n (<HDF5 object reference>, 7) (<HDF5 object reference>, 7)\n (<HDF5 object reference>, 7) (<HDF5 object reference>, 7)\n (<HDF5 object reference>, 7) (<HDF5 object reference>, 7)\n (<HDF5 object reference>, 7) (<HDF5 object reference>, 7)\n (<HDF5 object reference>, 7) (<HDF5 object reference>, 7)\n (<HDF5 object reference>, 7) (<HDF5 object reference>, 7)\n (<HDF5 object reference>, 7) (<HDF5 object reference>, 7)\n (<HDF5 object reference>, 7) (<HDF5 object reference>, 7)\n (<HDF5 object reference>, 7) (<HDF5 object reference>, 7)\n (<HDF5 object reference>, 7) (<HDF5 object reference>, 7)\n (<HDF5 object reference>, 7)]"
+      }
+    },
+    "Nustar": {
+      "shape": [
+        6
+      ],
+      "chunks": [
+        6
+      ],
+      "dtype": "float32",
+      "fillvalue": "nan",
+      "attrs": {
+        "CLASS": "b'DIMENSION_SCALE'",
+        "NAME": "b'Nustar'",
+        "_Netcdf4Dimid": "9",
+        "_FillValue": "[nan]",
+        "REFERENCE_LIST": "[(<HDF5 object reference>, 8) (<HDF5 object reference>, 8)\n (<HDF5 object reference>, 8) (<HDF5 object reference>, 8)\n (<HDF5 object reference>, 8) (<HDF5 object reference>, 8)\n (<HDF5 object reference>, 8) (<HDF5 object reference>, 8)\n (<HDF5 object reference>, 8) (<HDF5 object reference>, 8)\n (<HDF5 object reference>, 8) (<HDF5 object reference>, 8)\n (<HDF5 object reference>, 8) (<HDF5 object reference>, 8)\n (<HDF5 object reference>, 8) (<HDF5 object reference>, 8)\n (<HDF5 object reference>, 8) (<HDF5 object reference>, 8)\n (<HDF5 object reference>, 8) (<HDF5 object reference>, 8)\n (<HDF5 object reference>, 8) (<HDF5 object reference>, 8)\n (<HDF5 object reference>, 8) (<HDF5 object reference>, 8)\n (<HDF5 object reference>, 8) (<HDF5 object reference>, 8)\n (<HDF5 object reference>, 8) (<HDF5 object reference>, 8)\n (<HDF5 object reference>, 8) (<HDF5 object reference>, 8)\n (<HDF5 object reference>, 8) (<HDF5 object reference>, 8)\n (<HDF5 object reference>, 8) (<HDF5 object reference>, 8)\n (<HDF5 object reference>, 8) (<HDF5 object reference>, 8)\n (<HDF5 object reference>, 8) (<HDF5 object reference>, 8)\n (<HDF5 object reference>, 8) (<HDF5 object reference>, 8)\n (<HDF5 object reference>, 8) (<HDF5 object reference>, 8)\n (<HDF5 object reference>, 8) (<HDF5 object reference>, 8)\n (<HDF5 object reference>, 8)]"
+      }
+    },
+    "Zeff": {
+      "shape": [
+        5
+      ],
+      "chunks": null,
+      "dtype": "float32",
+      "fillvalue": "nan",
+      "attrs": {
+        "CLASS": "b'DIMENSION_SCALE'",
+        "NAME": "b'Zeff'",
+        "_Netcdf4Dimid": "10",
+        "_FillValue": "[nan]",
+        "REFERENCE_LIST": "[(<HDF5 object reference>, 0) (<HDF5 object reference>, 0)\n (<HDF5 object reference>, 0) (<HDF5 object reference>, 0)\n (<HDF5 object reference>, 0) (<HDF5 object reference>, 0)\n (<HDF5 object reference>, 0) (<HDF5 object reference>, 0)\n (<HDF5 object reference>, 0) (<HDF5 object reference>, 0)\n (<HDF5 object reference>, 0) (<HDF5 object reference>, 0)\n (<HDF5 object reference>, 0) (<HDF5 object reference>, 0)\n (<HDF5 object reference>, 0) (<HDF5 object reference>, 0)\n (<HDF5 object reference>, 0) (<HDF5 object reference>, 0)\n (<HDF5 object reference>, 0) (<HDF5 object reference>, 0)\n (<HDF5 object reference>, 0) (<HDF5 object reference>, 0)\n (<HDF5 object reference>, 0) (<HDF5 object reference>, 0)\n (<HDF5 object reference>, 0) (<HDF5 object reference>, 0)\n (<HDF5 object reference>, 0) (<HDF5 object reference>, 0)\n (<HDF5 object reference>, 0) (<HDF5 object reference>, 0)\n (<HDF5 object reference>, 0) (<HDF5 object reference>, 0)\n (<HDF5 object reference>, 0) (<HDF5 object reference>, 0)\n (<HDF5 object reference>, 0) (<HDF5 object reference>, 0)\n (<HDF5 object reference>, 0) (<HDF5 object reference>, 0)\n (<HDF5 object reference>, 0) (<HDF5 object reference>, 0)\n (<HDF5 object reference>, 0) (<HDF5 object reference>, 0)\n (<HDF5 object reference>, 0) (<HDF5 object reference>, 0)\n (<HDF5 object reference>, 0) (<HDF5 object reference>, 0)]"
+      }
+    },
+    "gam_leq_GB": {
+      "shape": [
+        5,
+        12,
+        12,
+        12,
+        10,
+        10,
+        8,
+        7,
+        6
+      ],
+      "chunks": [
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        2
+      ],
+      "dtype": "float32",
+      "fillvalue": "nan",
+      "attrs": {
+        "_Netcdf4Coordinates": "[10  2  1  3  0  6  7  8  9]",
+        "_FillValue": "[nan]"
+      }
+    },
+    "gam_great_GB": {
+      "shape": [
+        5,
+        12,
+        12,
+        12,
+        10,
+        10,
+        8,
+        7,
+        6
+      ],
+      "chunks": [
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        2
+      ],
+      "dtype": "float32",
+      "fillvalue": "nan",
+      "attrs": {
+        "_Netcdf4Coordinates": "[10  2  1  3  0  6  7  8  9]",
+        "_FillValue": "[nan]"
+      }
+    },
+    "TEM": {
+      "shape": [
+        5,
+        12,
+        12,
+        12,
+        10,
+        10,
+        8,
+        7,
+        6
+      ],
+      "chunks": [
+        2,
+        6,
+        6,
+        6,
+        5,
+        5,
+        4,
+        3,
+        3
+      ],
+      "dtype": "int8",
+      "fillvalue": "-127",
+      "attrs": {
+        "_Netcdf4Coordinates": "[10  2  1  3  0  6  7  8  9]",
+        "dtype": "b'bool'"
+      }
+    },
+    "ITG": {
+      "shape": [
+        5,
+        12,
+        12,
+        12,
+        10,
+        10,
+        8,
+        7,
+        6
+      ],
+      "chunks": [
+        2,
+        6,
+        6,
+        6,
+        5,
+        5,
+        4,
+        3,
+        3
+      ],
+      "dtype": "int8",
+      "fillvalue": "-127",
+      "attrs": {
+        "_Netcdf4Coordinates": "[10  2  1  3  0  6  7  8  9]",
+        "dtype": "b'bool'"
+      }
+    },
+    "ETG": {
+      "shape": [
+        5,
+        12,
+        12,
+        12,
+        10,
+        10,
+        8,
+        7,
+        6
+      ],
+      "chunks": [
+        2,
+        6,
+        6,
+        6,
+        5,
+        5,
+        4,
+        3,
+        3
+      ],
+      "dtype": "int8",
+      "fillvalue": "-127",
+      "attrs": {
+        "_Netcdf4Coordinates": "[10  2  1  3  0  6  7  8  9]",
+        "dtype": "b'bool'"
+      }
+    },
+    "absambi": {
+      "shape": [
+        5,
+        12,
+        12,
+        12,
+        10,
+        10,
+        8,
+        7,
+        6
+      ],
+      "chunks": [
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        2
+      ],
+      "dtype": "float32",
+      "fillvalue": "nan",
+      "attrs": {
+        "_Netcdf4Coordinates": "[10  2  1  3  0  6  7  8  9]",
+        "_FillValue": "[nan]"
+      }
+    },
+    "pfeITG_GB": {
+      "shape": [
+        5,
+        12,
+        12,
+        12,
+        10,
+        10,
+        8,
+        7,
+        6
+      ],
+      "chunks": [
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        2
+      ],
+      "dtype": "float32",
+      "fillvalue": "nan",
+      "attrs": {
+        "_Netcdf4Coordinates": "[10  2  1  3  0  6  7  8  9]",
+        "_FillValue": "[nan]"
+      }
+    },
+    "pfeTEM_GB": {
+      "shape": [
+        5,
+        12,
+        12,
+        12,
+        10,
+        10,
+        8,
+        7,
+        6
+      ],
+      "chunks": [
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        2
+      ],
+      "dtype": "float32",
+      "fillvalue": "nan",
+      "attrs": {
+        "_Netcdf4Coordinates": "[10  2  1  3  0  6  7  8  9]",
+        "_FillValue": "[nan]"
+      }
+    },
+    "pfiITG_GB": {
+      "shape": [
+        5,
+        12,
+        12,
+        12,
+        10,
+        10,
+        8,
+        7,
+        6
+      ],
+      "chunks": [
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        2
+      ],
+      "dtype": "float32",
+      "fillvalue": "nan",
+      "attrs": {
+        "_Netcdf4Coordinates": "[10  2  1  3  0  6  7  8  9]",
+        "_FillValue": "[nan]"
+      }
+    },
+    "pfiTEM_GB": {
+      "shape": [
+        5,
+        12,
+        12,
+        12,
+        10,
+        10,
+        8,
+        7,
+        6
+      ],
+      "chunks": [
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        2
+      ],
+      "dtype": "float32",
+      "fillvalue": "nan",
+      "attrs": {
+        "_Netcdf4Coordinates": "[10  2  1  3  0  6  7  8  9]",
+        "_FillValue": "[nan]"
+      }
+    },
+    "vti_GB": {
+      "shape": [
+        5,
+        12,
+        12,
+        12,
+        10,
+        10,
+        8,
+        7,
+        6
+      ],
+      "chunks": [
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        2
+      ],
+      "dtype": "float32",
+      "fillvalue": "nan",
+      "attrs": {
+        "_Netcdf4Coordinates": "[10  2  1  3  0  6  7  8  9]",
+        "_FillValue": "[nan]"
+      }
+    },
+    "dfi_GB": {
+      "shape": [
+        5,
+        12,
+        12,
+        12,
+        10,
+        10,
+        8,
+        7,
+        6
+      ],
+      "chunks": [
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        2
+      ],
+      "dtype": "float32",
+      "fillvalue": "nan",
+      "attrs": {
+        "_Netcdf4Coordinates": "[10  2  1  3  0  6  7  8  9]",
+        "_FillValue": "[nan]"
+      }
+    },
+    "vci_GB": {
+      "shape": [
+        5,
+        12,
+        12,
+        12,
+        10,
+        10,
+        8,
+        7,
+        6
+      ],
+      "chunks": [
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        2
+      ],
+      "dtype": "float32",
+      "fillvalue": "nan",
+      "attrs": {
+        "_Netcdf4Coordinates": "[10  2  1  3  0  6  7  8  9]",
+        "_FillValue": "[nan]"
+      }
+    },
+    "efe_GB": {
+      "shape": [
+        5,
+        12,
+        12,
+        12,
+        10,
+        10,
+        8,
+        7,
+        6
+      ],
+      "chunks": [
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        2
+      ],
+      "dtype": "float32",
+      "fillvalue": "nan",
+      "attrs": {
+        "_Netcdf4Coordinates": "[10  2  1  3  0  6  7  8  9]",
+        "_FillValue": "[nan]"
+      }
+    },
+    "cki": {
+      "shape": [
+        5,
+        12,
+        12,
+        12,
+        10,
+        10,
+        8,
+        7,
+        6
+      ],
+      "chunks": [
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        2
+      ],
+      "dtype": "float32",
+      "fillvalue": "nan",
+      "attrs": {
+        "_Netcdf4Coordinates": "[10  2  1  3  0  6  7  8  9]",
+        "_FillValue": "[nan]"
+      }
+    },
+    "cke": {
+      "shape": [
+        5,
+        12,
+        12,
+        12,
+        10,
+        10,
+        8,
+        7,
+        6
+      ],
+      "chunks": [
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        2
+      ],
+      "dtype": "float32",
+      "fillvalue": "nan",
+      "attrs": {
+        "_Netcdf4Coordinates": "[10  2  1  3  0  6  7  8  9]",
+        "_FillValue": "[nan]"
+      }
+    },
+    "pfi_GB": {
+      "shape": [
+        5,
+        12,
+        12,
+        12,
+        10,
+        10,
+        8,
+        7,
+        6
+      ],
+      "chunks": [
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        2
+      ],
+      "dtype": "float32",
+      "fillvalue": "nan",
+      "attrs": {
+        "_Netcdf4Coordinates": "[10  2  1  3  0  6  7  8  9]",
+        "_FillValue": "[nan]"
+      }
+    },
+    "efi_GB": {
+      "shape": [
+        5,
+        12,
+        12,
+        12,
+        10,
+        10,
+        8,
+        7,
+        6
+      ],
+      "chunks": [
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        2
+      ],
+      "dtype": "float32",
+      "fillvalue": "nan",
+      "attrs": {
+        "_Netcdf4Coordinates": "[10  2  1  3  0  6  7  8  9]",
+        "_FillValue": "[nan]"
+      }
+    },
+    "vce_GB": {
+      "shape": [
+        5,
+        12,
+        12,
+        12,
+        10,
+        10,
+        8,
+        7,
+        6
+      ],
+      "chunks": [
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        2
+      ],
+      "dtype": "float32",
+      "fillvalue": "nan",
+      "attrs": {
+        "_Netcdf4Coordinates": "[10  2  1  3  0  6  7  8  9]",
+        "_FillValue": "[nan]"
+      }
+    },
+    "pfe_GB": {
+      "shape": [
+        5,
+        12,
+        12,
+        12,
+        10,
+        10,
+        8,
+        7,
+        6
+      ],
+      "chunks": [
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        2
+      ],
+      "dtype": "float32",
+      "fillvalue": "nan",
+      "attrs": {
+        "_Netcdf4Coordinates": "[10  2  1  3  0  6  7  8  9]",
+        "_FillValue": "[nan]"
+      }
+    },
+    "vte_GB": {
+      "shape": [
+        5,
+        12,
+        12,
+        12,
+        10,
+        10,
+        8,
+        7,
+        6
+      ],
+      "chunks": [
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        2
+      ],
+      "dtype": "float32",
+      "fillvalue": "nan",
+      "attrs": {
+        "_Netcdf4Coordinates": "[10  2  1  3  0  6  7  8  9]",
+        "_FillValue": "[nan]"
+      }
+    },
+    "dfe_GB": {
+      "shape": [
+        5,
+        12,
+        12,
+        12,
+        10,
+        10,
+        8,
+        7,
+        6
+      ],
+      "chunks": [
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        2
+      ],
+      "dtype": "float32",
+      "fillvalue": "nan",
+      "attrs": {
+        "_Netcdf4Coordinates": "[10  2  1  3  0  6  7  8  9]",
+        "_FillValue": "[nan]"
+      }
+    },
+    "vtiITG_GB": {
+      "shape": [
+        5,
+        12,
+        12,
+        12,
+        10,
+        10,
+        8,
+        7,
+        6
+      ],
+      "chunks": [
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        2
+      ],
+      "dtype": "float32",
+      "fillvalue": "nan",
+      "attrs": {
+        "_Netcdf4Coordinates": "[10  2  1  3  0  6  7  8  9]",
+        "_FillValue": "[nan]"
+      }
+    },
+    "efeTEM_GB": {
+      "shape": [
+        5,
+        12,
+        12,
+        12,
+        10,
+        10,
+        8,
+        7,
+        6
+      ],
+      "chunks": [
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        2
+      ],
+      "dtype": "float32",
+      "fillvalue": "nan",
+      "attrs": {
+        "_Netcdf4Coordinates": "[10  2  1  3  0  6  7  8  9]",
+        "_FillValue": "[nan]"
+      }
+    },
+    "dfeITG_GB": {
+      "shape": [
+        5,
+        12,
+        12,
+        12,
+        10,
+        10,
+        8,
+        7,
+        6
+      ],
+      "chunks": [
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        2
+      ],
+      "dtype": "float32",
+      "fillvalue": "nan",
+      "attrs": {
+        "_Netcdf4Coordinates": "[10  2  1  3  0  6  7  8  9]",
+        "_FillValue": "[nan]"
+      }
+    },
+    "efeETG_GB": {
+      "shape": [
+        5,
+        12,
+        12,
+        12,
+        10,
+        10,
+        8,
+        7,
+        6
+      ],
+      "chunks": [
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        2
+      ],
+      "dtype": "float32",
+      "fillvalue": "nan",
+      "attrs": {
+        "_Netcdf4Coordinates": "[10  2  1  3  0  6  7  8  9]",
+        "_FillValue": "[nan]"
+      }
+    },
+    "dfeTEM_GB": {
+      "shape": [
+        5,
+        12,
+        12,
+        12,
+        10,
+        10,
+        8,
+        7,
+        6
+      ],
+      "chunks": [
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        2
+      ],
+      "dtype": "float32",
+      "fillvalue": "nan",
+      "attrs": {
+        "_Netcdf4Coordinates": "[10  2  1  3  0  6  7  8  9]",
+        "_FillValue": "[nan]"
+      }
+    },
+    "vtiTEM_GB": {
+      "shape": [
+        5,
+        12,
+        12,
+        12,
+        10,
+        10,
+        8,
+        7,
+        6
+      ],
+      "chunks": [
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        2
+      ],
+      "dtype": "float32",
+      "fillvalue": "nan",
+      "attrs": {
+        "_Netcdf4Coordinates": "[10  2  1  3  0  6  7  8  9]",
+        "_FillValue": "[nan]"
+      }
+    },
+    "vceTEM_GB": {
+      "shape": [
+        5,
+        12,
+        12,
+        12,
+        10,
+        10,
+        8,
+        7,
+        6
+      ],
+      "chunks": [
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        2
+      ],
+      "dtype": "float32",
+      "fillvalue": "nan",
+      "attrs": {
+        "_Netcdf4Coordinates": "[10  2  1  3  0  6  7  8  9]",
+        "_FillValue": "[nan]"
+      }
+    },
+    "vteTEM_GB": {
+      "shape": [
+        5,
+        12,
+        12,
+        12,
+        10,
+        10,
+        8,
+        7,
+        6
+      ],
+      "chunks": [
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        2
+      ],
+      "dtype": "float32",
+      "fillvalue": "nan",
+      "attrs": {
+        "_Netcdf4Coordinates": "[10  2  1  3  0  6  7  8  9]",
+        "_FillValue": "[nan]"
+      }
+    },
+    "vciITG_GB": {
+      "shape": [
+        5,
+        12,
+        12,
+        12,
+        10,
+        10,
+        8,
+        7,
+        6
+      ],
+      "chunks": [
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        2
+      ],
+      "dtype": "float32",
+      "fillvalue": "nan",
+      "attrs": {
+        "_Netcdf4Coordinates": "[10  2  1  3  0  6  7  8  9]",
+        "_FillValue": "[nan]"
+      }
+    },
+    "efiTEM_GB": {
+      "shape": [
+        5,
+        12,
+        12,
+        12,
+        10,
+        10,
+        8,
+        7,
+        6
+      ],
+      "chunks": [
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        2
+      ],
+      "dtype": "float32",
+      "fillvalue": "nan",
+      "attrs": {
+        "_Netcdf4Coordinates": "[10  2  1  3  0  6  7  8  9]",
+        "_FillValue": "[nan]"
+      }
+    },
+    "vteITG_GB": {
+      "shape": [
+        5,
+        12,
+        12,
+        12,
+        10,
+        10,
+        8,
+        7,
+        6
+      ],
+      "chunks": [
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        2
+      ],
+      "dtype": "float32",
+      "fillvalue": "nan",
+      "attrs": {
+        "_Netcdf4Coordinates": "[10  2  1  3  0  6  7  8  9]",
+        "_FillValue": "[nan]"
+      }
+    },
+    "dfiITG_GB": {
+      "shape": [
+        5,
+        12,
+        12,
+        12,
+        10,
+        10,
+        8,
+        7,
+        6
+      ],
+      "chunks": [
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        2
+      ],
+      "dtype": "float32",
+      "fillvalue": "nan",
+      "attrs": {
+        "_Netcdf4Coordinates": "[10  2  1  3  0  6  7  8  9]",
+        "_FillValue": "[nan]"
+      }
+    },
+    "vceITG_GB": {
+      "shape": [
+        5,
+        12,
+        12,
+        12,
+        10,
+        10,
+        8,
+        7,
+        6
+      ],
+      "chunks": [
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        2
+      ],
+      "dtype": "float32",
+      "fillvalue": "nan",
+      "attrs": {
+        "_Netcdf4Coordinates": "[10  2  1  3  0  6  7  8  9]",
+        "_FillValue": "[nan]"
+      }
+    },
+    "efeITG_GB": {
+      "shape": [
+        5,
+        12,
+        12,
+        12,
+        10,
+        10,
+        8,
+        7,
+        6
+      ],
+      "chunks": [
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        2
+      ],
+      "dtype": "float32",
+      "fillvalue": "nan",
+      "attrs": {
+        "_Netcdf4Coordinates": "[10  2  1  3  0  6  7  8  9]",
+        "_FillValue": "[nan]"
+      }
+    },
+    "vciTEM_GB": {
+      "shape": [
+        5,
+        12,
+        12,
+        12,
+        10,
+        10,
+        8,
+        7,
+        6
+      ],
+      "chunks": [
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        2
+      ],
+      "dtype": "float32",
+      "fillvalue": "nan",
+      "attrs": {
+        "_Netcdf4Coordinates": "[10  2  1  3  0  6  7  8  9]",
+        "_FillValue": "[nan]"
+      }
+    },
+    "dfiTEM_GB": {
+      "shape": [
+        5,
+        12,
+        12,
+        12,
+        10,
+        10,
+        8,
+        7,
+        6
+      ],
+      "chunks": [
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        2
+      ],
+      "dtype": "float32",
+      "fillvalue": "nan",
+      "attrs": {
+        "_Netcdf4Coordinates": "[10  2  1  3  0  6  7  8  9]",
+        "_FillValue": "[nan]"
+      }
+    },
+    "efiITG_GB": {
+      "shape": [
+        5,
+        12,
+        12,
+        12,
+        10,
+        10,
+        8,
+        7,
+        6
+      ],
+      "chunks": [
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        2
+      ],
+      "dtype": "float32",
+      "fillvalue": "nan",
+      "attrs": {
+        "_Netcdf4Coordinates": "[10  2  1  3  0  6  7  8  9]",
+        "_FillValue": "[nan]"
+      }
+    },
+    "normni": {
+      "shape": [
+        5
+      ],
+      "chunks": [
+        5
+      ],
+      "dtype": "float32",
+      "fillvalue": "nan",
+      "attrs": {
+        "_FillValue": "[nan]"
+      }
+    },
+    "vae_GB": {
+      "shape": [
+        5,
+        12,
+        12,
+        12,
+        10,
+        10,
+        8,
+        7,
+        6
+      ],
+      "chunks": [
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        2
+      ],
+      "dtype": "float32",
+      "fillvalue": "nan",
+      "attrs": {
+        "_Netcdf4Coordinates": "[10  2  1  3  0  6  7  8  9]",
+        "_FillValue": "[nan]"
+      }
+    },
+    "vai_GB": {
+      "shape": [
+        5,
+        12,
+        12,
+        12,
+        10,
+        10,
+        8,
+        7,
+        6
+      ],
+      "chunks": [
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        2
+      ],
+      "dtype": "float32",
+      "fillvalue": "nan",
+      "attrs": {
+        "_Netcdf4Coordinates": "[10  2  1  3  0  6  7  8  9]",
+        "_FillValue": "[nan]"
+      }
+    },
+    "vaeITG_GB": {
+      "shape": [
+        5,
+        12,
+        12,
+        12,
+        10,
+        10,
+        8,
+        7,
+        6
+      ],
+      "chunks": [
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        2
+      ],
+      "dtype": "float32",
+      "fillvalue": "nan",
+      "attrs": {
+        "_Netcdf4Coordinates": "[10  2  1  3  0  6  7  8  9]",
+        "_FillValue": "[nan]"
+      }
+    },
+    "vaiITG_GB": {
+      "shape": [
+        5,
+        12,
+        12,
+        12,
+        10,
+        10,
+        8,
+        7,
+        6
+      ],
+      "chunks": [
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        2
+      ],
+      "dtype": "float32",
+      "fillvalue": "nan",
+      "attrs": {
+        "_Netcdf4Coordinates": "[10  2  1  3  0  6  7  8  9]",
+        "_FillValue": "[nan]"
+      }
+    },
+    "vaeTEM_GB": {
+      "shape": [
+        5,
+        12,
+        12,
+        12,
+        10,
+        10,
+        8,
+        7,
+        6
+      ],
+      "chunks": [
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        2
+      ],
+      "dtype": "float32",
+      "fillvalue": "nan",
+      "attrs": {
+        "_Netcdf4Coordinates": "[10  2  1  3  0  6  7  8  9]",
+        "_FillValue": "[nan]"
+      }
+    },
+    "vaiTEM_GB": {
+      "shape": [
+        5,
+        12,
+        12,
+        12,
+        10,
+        10,
+        8,
+        7,
+        6
+      ],
+      "chunks": [
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        2
+      ],
+      "dtype": "float32",
+      "fillvalue": "nan",
+      "attrs": {
+        "_Netcdf4Coordinates": "[10  2  1  3  0  6  7  8  9]",
+        "_FillValue": "[nan]"
+      }
+    }
+  }
+}

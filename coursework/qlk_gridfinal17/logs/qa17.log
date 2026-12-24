@@ -1,0 +1,16 @@
+VALIDATION_STAGE ['standalone_audit.py', 'full17', '0', '0.25', '1.5', '6', '12', '20', '40', '60', '80']
+COLD_STANDALONE 0.0 1 {'efi_GB': 0.0, 'efe_GB': 0.0, 'pfe_GB': 0.0}
+COLD_STANDALONE 0.25 238 {'efi_GB': 0.0, 'efe_GB': 0.0, 'pfe_GB': 0.0}
+COLD_STANDALONE 1.5 532 {'efi_GB': 0.0, 'efe_GB': 0.0, 'pfe_GB': 0.0}
+COLD_STANDALONE 6.0 901 {'efi_GB': 0.0, 'efe_GB': 0.0036000000000058208, 'pfe_GB': 0.0}
+Traceback (most recent call last):
+  File "/root/shared-nvme/coursework/qlk_gridfinal17/src/standalone_audit.py", line 49, in <module>
+    if not record['all_identical']:raise ArithmeticError(record)
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: {'time_s': 6.0, 'source_input': 901, 'standalone_binary_sha256': '9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727', 'max_absolute_difference_GB': {'efi_GB': 0.0, 'efe_GB': 0.0036000000000058208, 'pfe_GB': 0.0}, 'all_identical': False}
+Traceback (most recent call last):
+  File "/root/shared-nvme/coursework/qlk_gridfinal17/src/finish_case.py", line 14, in <module>
+    subprocess.run([sys.executable,'-u',str(D/'src'/job[0]),*job[1:]],check=True)
+  File "/usr/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/root/shared-nvme/coursework/.venv/bin/python', '-u', '/root/shared-nvme/coursework/qlk_gridfinal17/src/standalone_audit.py', 'full17', '0', '0.25', '1.5', '6', '12', '20', '40', '60', '80']' returned non-zero exit status 1.

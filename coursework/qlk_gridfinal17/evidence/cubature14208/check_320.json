@@ -1,0 +1,33 @@
+{
+  "case_id": 14208,
+  "channels": {
+    "efe_GB": {
+      "sha": "b99f1a5af3ba3fc295c789a0fd8c5910f9265cadabcbf942ddd013af5586967b",
+      "shape": [
+        17
+      ]
+    },
+    "efi_GB": {
+      "sha": "ca7f61b5023ad2e2c7b41694c9e18c408b928676e1fc172f6ad7ef0f06e64cd8",
+      "shape": [
+        17,
+        2
+      ]
+    },
+    "pfe_GB": {
+      "sha": "624a5e73c05838d40c78e845992d2982d0907307e7b95436bcd4a82f0b4d1cf2",
+      "shape": [
+        17
+      ]
+    }
+  },
+  "code": "a2666710a5a6e06e0c7a111c533dcab561b7b5169ff79b8d585c4e935450c54c",
+  "exe": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+  "input": "49dd4bdab3254b245392d71fd6aa5c6dd0ad0ffd090dde989e863d13f81fa826",
+  "log": "05164570ff236d84681a4584e5c1bdfda8344285becf2cc45aa727ec134d3b6a",
+  "maxpts": 320000000,
+  "ok": true,
+  "original": "7cd12595ada10d837d2625223e960cef8f311954123905d051511866e1723f86",
+  "returncode": 0,
+  "warnings": []
+}

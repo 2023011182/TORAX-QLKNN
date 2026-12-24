@@ -1,0 +1,10 @@
+{
+  "abs_diff": {
+    "efe_GB": 0.0,
+    "efi_GB": 0.0,
+    "pfe_GB": 0.0
+  },
+  "first": 160,
+  "identical": true,
+  "second": 320
+}

@@ -1,0 +1,105 @@
+{
+  "key": {
+    "driver": "428931ce56eed716ca8f60d3d8c53c36cfc6477384ae8278c1d364b19a8ee580",
+    "initial": "81b4bc67546095a9974b55dc011f40458982f5dac3fd727d8d603b294b133083",
+    "schedule": "5d000004eca6c301fbb06a85d20eb5d956249ec7f81d91b282838d3e75574592",
+    "src": "point",
+    "support": "795930bb57b65472de33bb759dc8553ee8973f8dd39a2cbb05756cdc2b0ee7d2",
+    "training": "6f74522681eb987e6a94f9ee2907dc492e9730940ee1a7ee960174fd7398a302"
+  },
+  "last": [
+    {
+      "index": 72,
+      "multi": {
+        "accepted": [
+          1,
+          1
+        ],
+        "aux": 0.009975524163372147,
+        "dt": [
+          [
+            2.0
+          ],
+          [
+            2.0
+          ]
+        ],
+        "flux": 0.11283205119650022,
+        "gamma": 0.008217574694270362,
+        "grad": 0.7676289122992536,
+        "loss": 0.025230766705615096,
+        "seconds": 0.6081224232912064,
+        "success": true,
+        "total_grads": {
+          "net_etgleading": 0.05005923216678641,
+          "net_gamma_max": 0.003874597048223951,
+          "net_itgleading": 0.702219291463219,
+          "net_itgpfediv": 0.29780241615444086,
+          "net_itgqediv": 0.06126602936446248,
+          "net_temleading": 0.020762628184893026,
+          "net_tempfediv": 0.01115956081866212,
+          "net_temqidiv": 0.025016924649045532
+        },
+        "trajectory_grads": {
+          "net_etgleading": 0.05518852436163337,
+          "net_gamma_max": 0.0,
+          "net_itgleading": 0.7089516756659053,
+          "net_itgpfediv": 0.2775818438824508,
+          "net_itgqediv": 0.08521948522646902,
+          "net_temleading": 0.0,
+          "net_tempfediv": 0.0,
+          "net_temqidiv": 0.0
+        }
+      },
+      "power": 20,
+      "single": {
+        "accepted": [
+          2,
+          2
+        ],
+        "aux": 0.009990291892720658,
+        "dt": [
+          [
+            0.2222222222222222,
+            1.7777777777777715
+          ],
+          [
+            0.6666666666666667,
+            1.3333333333333286
+          ]
+        ],
+        "flux": 0.11300052414957291,
+        "gamma": 0.008219682370642266,
+        "grad": 0.7457136412461667,
+        "loss": 0.025903179736872964,
+        "seconds": 0.8019740283489227,
+        "success": true,
+        "total_grads": {
+          "net_etgleading": 0.048788748642904514,
+          "net_gamma_max": 0.0038889110232787605,
+          "net_itgleading": 0.7193290096215457,
+          "net_itgpfediv": 0.17789162569584538,
+          "net_itgqediv": 0.05793313241839588,
+          "net_temleading": 0.021113922597578393,
+          "net_tempfediv": 0.013416785473146453,
+          "net_temqidiv": 0.025132824155045808
+        },
+        "trajectory_grads": {
+          "net_etgleading": 0.053874940539598966,
+          "net_gamma_max": 0.0,
+          "net_itgleading": 0.7261059203643287,
+          "net_itgpfediv": 0.1796415945233278,
+          "net_itgqediv": 0.08177102395019792,
+          "net_temleading": 0.0,
+          "net_tempfediv": 0.0,
+          "net_temqidiv": 0.0
+        }
+      },
+      "start_s": 66,
+      "timestamp": "2026-12-19T19:22:35.023634+00:00",
+      "update": 120
+    }
+  ],
+  "updated": "2026-12-19T19:22:41.070432+00:00",
+  "updates": 120
+}

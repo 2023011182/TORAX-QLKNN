@@ -1,0 +1,332 @@
+{
+  "accepted": 44,
+  "peak_in_interval": 3,
+  "same_prefix": true,
+  "score": 0.16865949404581007,
+  "standard": "2d4f36dd4a3dadc95d992dfd060ed5a28346b0f6e79a2435ec13d4b7d3cdaa45",
+  "standard_score": 0.16865949404580904,
+  "standard_valid_to": 80,
+  "steps": [
+    {
+      "accepted": 2,
+      "code": 0,
+      "converged": true,
+      "goal": 2,
+      "matches_earlier_steps": true,
+      "stop": 2.0
+    },
+    {
+      "accepted": 1,
+      "code": 0,
+      "converged": true,
+      "goal": 4,
+      "matches_earlier_steps": true,
+      "stop": 4.0
+    },
+    {
+      "accepted": 1,
+      "code": 0,
+      "converged": true,
+      "goal": 6,
+      "matches_earlier_steps": true,
+      "stop": 6.0
+    },
+    {
+      "accepted": 1,
+      "code": 0,
+      "converged": true,
+      "goal": 8,
+      "matches_earlier_steps": true,
+      "stop": 8.0
+    },
+    {
+      "accepted": 1,
+      "code": 0,
+      "converged": true,
+      "goal": 10,
+      "matches_earlier_steps": true,
+      "stop": 10.0
+    },
+    {
+      "accepted": 1,
+      "code": 0,
+      "converged": true,
+      "goal": 12,
+      "matches_earlier_steps": true,
+      "stop": 12.0
+    },
+    {
+      "accepted": 1,
+      "code": 0,
+      "converged": true,
+      "goal": 14,
+      "matches_earlier_steps": true,
+      "stop": 14.0
+    },
+    {
+      "accepted": 1,
+      "code": 0,
+      "converged": true,
+      "goal": 16,
+      "matches_earlier_steps": true,
+      "stop": 16.0
+    },
+    {
+      "accepted": 1,
+      "code": 0,
+      "converged": true,
+      "goal": 18,
+      "matches_earlier_steps": true,
+      "stop": 18.0
+    },
+    {
+      "accepted": 1,
+      "code": 0,
+      "converged": true,
+      "goal": 20,
+      "matches_earlier_steps": true,
+      "stop": 20.0
+    },
+    {
+      "accepted": 1,
+      "code": 0,
+      "converged": true,
+      "goal": 22,
+      "matches_earlier_steps": true,
+      "stop": 22.0
+    },
+    {
+      "accepted": 1,
+      "code": 0,
+      "converged": true,
+      "goal": 24,
+      "matches_earlier_steps": true,
+      "stop": 24.0
+    },
+    {
+      "accepted": 1,
+      "code": 0,
+      "converged": true,
+      "goal": 26,
+      "matches_earlier_steps": true,
+      "stop": 26.0
+    },
+    {
+      "accepted": 1,
+      "code": 0,
+      "converged": true,
+      "goal": 28,
+      "matches_earlier_steps": true,
+      "stop": 28.0
+    },
+    {
+      "accepted": 1,
+      "code": 0,
+      "converged": true,
+      "goal": 30,
+      "matches_earlier_steps": true,
+      "stop": 30.0
+    },
+    {
+      "accepted": 1,
+      "code": 0,
+      "converged": true,
+      "goal": 32,
+      "matches_earlier_steps": true,
+      "stop": 32.0
+    },
+    {
+      "accepted": 1,
+      "code": 0,
+      "converged": true,
+      "goal": 34,
+      "matches_earlier_steps": true,
+      "stop": 34.0
+    },
+    {
+      "accepted": 1,
+      "code": 0,
+      "converged": true,
+      "goal": 36,
+      "matches_earlier_steps": true,
+      "stop": 36.0
+    },
+    {
+      "accepted": 1,
+      "code": 0,
+      "converged": true,
+      "goal": 38,
+      "matches_earlier_steps": true,
+      "stop": 38.0
+    },
+    {
+      "accepted": 1,
+      "code": 0,
+      "converged": true,
+      "goal": 40,
+      "matches_earlier_steps": true,
+      "stop": 40.0
+    },
+    {
+      "accepted": 1,
+      "code": 0,
+      "converged": true,
+      "goal": 42,
+      "matches_earlier_steps": true,
+      "stop": 42.0
+    },
+    {
+      "accepted": 1,
+      "code": 0,
+      "converged": true,
+      "goal": 44,
+      "matches_earlier_steps": true,
+      "stop": 44.0
+    },
+    {
+      "accepted": 1,
+      "code": 0,
+      "converged": true,
+      "goal": 46,
+      "matches_earlier_steps": true,
+      "stop": 46.0
+    },
+    {
+      "accepted": 1,
+      "code": 0,
+      "converged": true,
+      "goal": 48,
+      "matches_earlier_steps": true,
+      "stop": 48.0
+    },
+    {
+      "accepted": 1,
+      "code": 0,
+      "converged": true,
+      "goal": 50,
+      "matches_earlier_steps": true,
+      "stop": 50.0
+    },
+    {
+      "accepted": 1,
+      "code": 0,
+      "converged": true,
+      "goal": 52,
+      "matches_earlier_steps": true,
+      "stop": 52.0
+    },
+    {
+      "accepted": 1,
+      "code": 0,
+      "converged": true,
+      "goal": 54,
+      "matches_earlier_steps": true,
+      "stop": 54.0
+    },
+    {
+      "accepted": 1,
+      "code": 0,
+      "converged": true,
+      "goal": 56,
+      "matches_earlier_steps": true,
+      "stop": 56.0
+    },
+    {
+      "accepted": 1,
+      "code": 0,
+      "converged": true,
+      "goal": 58,
+      "matches_earlier_steps": true,
+      "stop": 58.0
+    },
+    {
+      "accepted": 1,
+      "code": 0,
+      "converged": true,
+      "goal": 60,
+      "matches_earlier_steps": true,
+      "stop": 60.0
+    },
+    {
+      "accepted": 1,
+      "code": 0,
+      "converged": true,
+      "goal": 62,
+      "matches_earlier_steps": true,
+      "stop": 62.0
+    },
+    {
+      "accepted": 1,
+      "code": 0,
+      "converged": true,
+      "goal": 64,
+      "matches_earlier_steps": true,
+      "stop": 64.0
+    },
+    {
+      "accepted": 1,
+      "code": 0,
+      "converged": true,
+      "goal": 66,
+      "matches_earlier_steps": true,
+      "stop": 66.0
+    },
+    {
+      "accepted": 1,
+      "code": 0,
+      "converged": true,
+      "goal": 68,
+      "matches_earlier_steps": true,
+      "stop": 68.0
+    },
+    {
+      "accepted": 1,
+      "code": 0,
+      "converged": true,
+      "goal": 70,
+      "matches_earlier_steps": true,
+      "stop": 70.0
+    },
+    {
+      "accepted": 1,
+      "code": 0,
+      "converged": true,
+      "goal": 72,
+      "matches_earlier_steps": true,
+      "stop": 72.0
+    },
+    {
+      "accepted": 1,
+      "code": 0,
+      "converged": true,
+      "goal": 74,
+      "matches_earlier_steps": true,
+      "stop": 74.0
+    },
+    {
+      "accepted": 1,
+      "code": 0,
+      "converged": true,
+      "goal": 76,
+      "matches_earlier_steps": true,
+      "stop": 76.0
+    },
+    {
+      "accepted": 2,
+      "code": 0,
+      "converged": true,
+      "goal": 78,
+      "matches_earlier_steps": true,
+      "stop": 78.0
+    },
+    {
+      "accepted": 3,
+      "code": 0,
+      "converged": true,
+      "goal": 80,
+      "matches_earlier_steps": true,
+      "stop": 80.0
+    }
+  ],
+  "valid_to": 80
+}

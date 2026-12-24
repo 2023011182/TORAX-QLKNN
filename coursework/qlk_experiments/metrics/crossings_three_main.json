@@ -1,0 +1,36 @@
+{
+  "paths": [
+    "official",
+    "point",
+    "point_multi"
+  ],
+  "source": "a22910716a012c4c1699826a391aac562fe1ca37581a38b826d928ed4f63e8b2",
+  "script": "747d1b422cecd9736d01e2f4038a91221f9d325cf52d35c47f680e127c2a9d0a",
+  "summary": [
+    [
+      "qi_itg",
+      87,
+      79,
+      0.8384687871940246,
+      0.6739145604995022,
+      0.6075572643263463
+    ],
+    [
+      "qe_tem",
+      91,
+      18,
+      0.7632802906918076,
+      1.2915368957917144,
+      1.2529181387715587
+    ],
+    [
+      "qe_etg",
+      91,
+      76,
+      0.44394816731281467,
+      0.40796428787898764,
+      0.31258381451366574
+    ]
+  ],
+  "scope": "Post-test diagnostic restricted to common predicted and reference crossings on main paths."
+}

@@ -1,0 +1,211 @@
+{
+  "runs": {
+    "point_single": {
+      "chosen": 120,
+      "converged_validations": 7,
+      "gradient_nonzero": {
+        "net_etgleading": 120,
+        "net_gamma_max": 0,
+        "net_itgleading": 120,
+        "net_itgpfediv": 120,
+        "net_itgqediv": 120,
+        "net_temleading": 53,
+        "net_tempfediv": 53,
+        "net_temqidiv": 53
+      },
+      "fully_unsplit": 100,
+      "time": [
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80
+      ],
+      "score": [
+        0.06710218498389575,
+        0.06389138623953038,
+        0.060432129952456594,
+        0.057347892155641116,
+        0.05459341578534726,
+        0.05241007449964797,
+        0.050051502080638285
+      ],
+      "pair_unsplit_both": 95
+    },
+    "point_multi": {
+      "chosen": 120,
+      "converged_validations": 7,
+      "gradient_nonzero": {
+        "net_etgleading": 120,
+        "net_gamma_max": 0,
+        "net_itgleading": 120,
+        "net_itgpfediv": 120,
+        "net_itgqediv": 120,
+        "net_temleading": 53,
+        "net_tempfediv": 53,
+        "net_temqidiv": 53
+      },
+      "fully_unsplit": 103,
+      "time": [
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80
+      ],
+      "score": [
+        0.06710218498389575,
+        0.06386052867123694,
+        0.060349520612181996,
+        0.057102583555529836,
+        0.054210523535358775,
+        0.05193047409476629,
+        0.04940785273919333
+      ],
+      "pair_unsplit_both": 95
+    },
+    "official_single": {
+      "chosen": 120,
+      "converged_validations": 7,
+      "gradient_nonzero": {
+        "net_etgleading": 120,
+        "net_gamma_max": 0,
+        "net_itgleading": 120,
+        "net_itgpfediv": 120,
+        "net_itgqediv": 120,
+        "net_temleading": 75,
+        "net_tempfediv": 75,
+        "net_temqidiv": 75
+      },
+      "fully_unsplit": 66,
+      "time": [
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80
+      ],
+      "score": [
+        0.20179000894572188,
+        0.1936039157611037,
+        0.18625899790916203,
+        0.18003062601212536,
+        0.1736549802598059,
+        0.16865949404580904,
+        0.16317192332967506
+      ],
+      "pair_unsplit_both": 61
+    },
+    "official_multi": {
+      "chosen": 120,
+      "converged_validations": 7,
+      "gradient_nonzero": {
+        "net_etgleading": 120,
+        "net_gamma_max": 0,
+        "net_itgleading": 120,
+        "net_itgpfediv": 120,
+        "net_itgqediv": 120,
+        "net_temleading": 77,
+        "net_tempfediv": 77,
+        "net_temqidiv": 77
+      },
+      "fully_unsplit": 80,
+      "time": [
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80
+      ],
+      "score": [
+        0.20179000894572188,
+        0.19360815308541182,
+        0.18600704562395748,
+        0.17955559552232978,
+        0.17309790305585057,
+        0.1679949058588736,
+        0.16227361176480434
+      ],
+      "pair_unsplit_both": 61
+    },
+    "random_single": {
+      "chosen": 120,
+      "converged_validations": 0,
+      "gradient_nonzero": {
+        "net_etgleading": 120,
+        "net_gamma_max": 0,
+        "net_itgleading": 120,
+        "net_itgpfediv": 120,
+        "net_itgqediv": 120,
+        "net_temleading": 120,
+        "net_tempfediv": 120,
+        "net_temqidiv": 120
+      },
+      "fully_unsplit": 8,
+      "time": [
+        10,
+        30,
+        34,
+        34,
+        60,
+        12,
+        38
+      ],
+      "score": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "pair_unsplit_both": 1
+    },
+    "random_multi": {
+      "chosen": 120,
+      "converged_validations": 1,
+      "gradient_nonzero": {
+        "net_etgleading": 120,
+        "net_gamma_max": 0,
+        "net_itgleading": 120,
+        "net_itgpfediv": 120,
+        "net_itgqediv": 120,
+        "net_temleading": 120,
+        "net_tempfediv": 120,
+        "net_temqidiv": 120
+      },
+      "fully_unsplit": 18,
+      "time": [
+        10,
+        32,
+        34,
+        60,
+        38,
+        38,
+        80
+      ],
+      "score": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        1.9633597023547993
+      ],
+      "pair_unsplit_both": 1
+    }
+  },
+  "audit": "049b586cc66d55441b45b459cc6928e5c1232ff2ef5046146160baea3af468c0",
+  "manifest": "9074721757a3b6bd5e355074b5515417b1d525b74f8e0a99c30bd1b4e09bf0ca",
+  "resource": 1674.993793828413
+}

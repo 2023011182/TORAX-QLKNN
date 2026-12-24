@@ -1,0 +1,73 @@
+{
+  "groups": [
+    "C",
+    "single"
+  ],
+  "initial_checkpoint": "final selected B, hash verified against B_DONE and copied to B_locked.pkl",
+  "architecture": "Original eight QLKNN10D MLPs, each 9-128-128-128-1, all kernels and biases trainable",
+  "train_powers_MW": [
+    18,
+    20,
+    22
+  ],
+  "validation_power_MW": 19,
+  "test_powers_MW": [
+    17,
+    21,
+    23
+  ],
+  "reference_duration_s": 80,
+  "scoring_interval_s": 2,
+  "window_scoring_intervals": 2,
+  "window_duration_s": 4,
+  "windows_per_training_case": 39,
+  "total_training_windows": 117,
+  "max_internal_accepted_steps_per_interval": 16,
+  "updates_per_group": 120,
+  "labels_per_update": 2,
+  "auxiliary_batch_size": 256,
+  "seed": 20261210,
+  "optimizer": "Adam",
+  "learning_rate": 1e-06,
+  "adam_beta1": 0.9,
+  "adam_beta2": 0.999,
+  "adam_eps": 1e-08,
+  "gradient_global_norm_clip": 1.0,
+  "optimizer_state": "Fresh zero moments independently for each group",
+  "trajectory_variable_weights": {
+    "T_i": 0.3333333333333333,
+    "T_e": 0.3333333333333333,
+    "n_e": 0.3333333333333333
+  },
+  "trajectory_scale": "STD of training reference profiles at 0,2,...80s in common radial mask",
+  "radial_mask": "0.25 <= rho_norm < 0.9",
+  "radial_weight": "delta volume normalized within mask",
+  "lambda_flux": 0.0875,
+  "lambda_gamma": 0.0125,
+  "auxiliary_definition": "0.0875*mean(normalized seven reconstructed flux MSE)+0.0125*normalized gamma MSE = 0.1*mean eight channels",
+  "auxiliary_scales": "point_train.npz scales, inherited from B training partition only",
+  "matched_budgets": "Same pre-generated shuffled window indices and auxiliary row indices for both groups",
+  "C": "Initialize at reference t, freely advance predictions to t+2 then t+4 with cross-interval gradients",
+  "single": "Reset to reference at both t and t+2, predict same two labels independently, combine losses into one update",
+  "validation_updates": [
+    0,
+    20,
+    40,
+    60,
+    80,
+    100,
+    120
+  ],
+  "validation_metric": "Full 80s free-run trajectory normalized volume-weighted MSE on 2,4,...80s",
+  "checkpoint_selection": "Lowest finite validation trajectory loss, including update 0 B; tied scores retain earlier checkpoint",
+  "point_validation": "Log auxiliary validation errors at every full validation, separately from selection metric",
+  "parameter_audit": "All layers of last trained weights must change; selected checkpoint may equal B and is reported separately",
+  "solver_residual_tol": 1e-05,
+  "solver_residual_coarse_tol": 1e-05,
+  "solver_n_max_iterations": 50,
+  "failures": "Reject nonfinite gradients, unconverged intervals, official TORAX errors; failed stage exits queue with logs",
+  "before_training": "Pass actual B/QuaLiKiz window derivative checks and native-JSON versus dynamic-weight equality",
+  "data_gate": "All reference files complete=true, verified=true, final state t>=80; B_DONE completed and hash matching",
+  "version_lock": "Cloud copies of four references and B, SHA256 for config/source/point train/point validation",
+  "test_use": "No test labels or trajectories used for training or checkpoint selection"
+}

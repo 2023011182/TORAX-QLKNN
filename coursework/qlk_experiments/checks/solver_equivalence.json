@@ -1,0 +1,74 @@
+{
+  "attempted": 5,
+  "code": "a899f92a2136aa1df3c0ae429bfb645f6bfd2ec18ab1058c34f9fb826f975351",
+  "comparisons": [
+    {
+      "dt": [
+        0.6666666666666667,
+        1.3333333333333333
+      ],
+      "max_relative": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n": 2,
+      "start": 0
+    },
+    {
+      "dt": [
+        2.0
+      ],
+      "max_relative": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n": 1,
+      "start": 20
+    },
+    {
+      "dt": [
+        2.0
+      ],
+      "max_relative": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n": 1,
+      "start": 40
+    },
+    {
+      "dt": [
+        2.0
+      ],
+      "max_relative": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n": 1,
+      "start": 60
+    },
+    {
+      "dt": [
+        0.6666666666666667,
+        1.3333333333333286
+      ],
+      "max_relative": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n": 2,
+      "start": 76
+    }
+  ],
+  "interface": "f78ca2c55d1dd656381f8a12b9205cc37dac573d67d621af1fd160f4c05fa622",
+  "jit": "07668f78a70b4ebf3d1a0bb41d9eebe17a38cff9b4a7f0a92d68077e08d62b6c",
+  "method": "20 MW, native parameter provider vs trainable provider at the same released weights. Actual reference start states, accepted dt and three profiles compared.",
+  "solver": "NewtonRaphsonThetaMethod",
+  "training_case": 20,
+  "weights": "685ef82e1f67ac5712470e200c1ef71cfedccbf3d80c76ba682c36e41123135f"
+}

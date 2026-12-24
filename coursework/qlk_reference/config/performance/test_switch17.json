@@ -1,0 +1,177 @@
+{
+ "ok": true,
+ "source": "3b656ae38db4929a3c6cd433b9e0c0ce2ce22be7c6edc9acac009c95613aaebf",
+ "tests": [
+  {
+   "event": "complete_local",
+   "utc": 1797594622.1223044,
+   "i": 211,
+   "seconds": 12.831136874854565,
+   "reason": "standard",
+   "outputs": "e4b017a1f527e92561fbdf89dc5dc2c272c2090c93dd3f4746454e9076ccab5a"
+  },
+  {
+   "event": "begin",
+   "utc": 1797594629.4296498,
+   "after": 211,
+   "sha": {
+    "spectrum_driver": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770",
+    "qlk": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+    "library": "64c877d2230759fce97978ab51aa9dfbb8b806bbe6d591b4643aa454d9ab2219",
+    "parameters": "107c9e8eb28e4c7d4f56a0c30beab9eb5986a29e4aefa9a58cf26cf9def4fac7",
+    "script": "24489cc55272f2600e17bad77fb2117b29d29815b332ea8dac4cba20d948ec38"
+   },
+   "peer_cases": [
+    23,
+    21
+   ]
+  },
+  {
+   "event": "complete_local",
+   "utc": 1797594649.4037035,
+   "i": 212,
+   "seconds": 13.639061903581023,
+   "reason": "unpartitioned_control",
+   "outputs": "5f497e3c8989972bc50838bb3a5fbe28f4560cb8c926f53be57159f0a8f77c4c"
+  },
+  {
+   "event": "control",
+   "utc": 1797594649.5199082,
+   "comparison": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "i": 212,
+   "peer_cases": [
+    23,
+    21
+   ],
+   "seconds": [
+    5.475793521851301,
+    6.229592807008885,
+    5.7419261139584705
+   ],
+   "wall": 6.266107784584165,
+   "flags": [
+    [],
+    [],
+    []
+   ],
+   "input_all": "7546f2bfeebbc4cb1f7fb42745ee9c8df9f989d58447900376fb1b6b43dcf2ad",
+   "outputs": "5f497e3c8989972bc50838bb3a5fbe28f4560cb8c926f53be57159f0a8f77c4c",
+   "input_parts": [
+    "0b1146aacd99b7a91b649454cfdf328ce9e755d1e9e49a4396a8b36ee27b2abe",
+    "cef71fe43f21f0dc847131c85f324aab205a3eddd513852e87d2399a7f172407",
+    "9dc479171f737f59d9dbba5086fb185e027e61182a9d3fc821d06bb68483b17a"
+   ],
+   "output_parts": [
+    "6beea57e14d517d630e32fa1a854ec9873ed3962d9fff9fa21bebca40c37b502",
+    "f9529b4ceef8bdb76d786128ffc3883e5f148c4c7597418957d9674f279af70a",
+    "fa0c2905d2c2f622cdcf1643bdb962298878397a75b9385860d4c8e4375fdfea"
+   ]
+  },
+  {
+   "event": "split",
+   "utc": 1797594655.0939763,
+   "i": 213,
+   "peer_cases": [
+    23,
+    21
+   ],
+   "seconds": [
+    5.56146770529449,
+    4.009253942000214,
+    3.7602177119697444
+   ],
+   "wall": 5.563594460487366,
+   "flags": [
+    [],
+    [],
+    []
+   ],
+   "input_all": "539202038e0770e4b25f899954ccd4430f03ac811807cd58a82b5656d3e1b934",
+   "outputs": "de6c3cb7754fb9fed243b1299bbe8658add69a9389866f50ef0d761aa2d18f0a",
+   "input_parts": [
+    "d93f8bf283753f7d4992e8cb139caa124e73bd66691dc7d06916ff8b961b8f64",
+    "c189930874a7d6fe8805a2338188bcc469c95914beca1c53f29a76c69fc670f3",
+    "680cc6e33eb2dfc92660f4801d33da398f31547404dd7cc96ab29c36c2af81d8"
+   ],
+   "output_parts": [
+    "1533dc4f09a12518fd3b2793f8d5523c4f3f8ca8c4fb92aaab825d159eadff98",
+    "3c36577bc87a516e8b6162cb9fbbe1f40772dfc94e0b65a4aac2915cfbd37067",
+    "bcfb773411850d32d75442bdf4e8ed50b2f16d53ecb1c190b6fbaa850ffba8b9"
+   ]
+  },
+  {
+   "event": "begin",
+   "utc": 1797594659.4706895,
+   "after": 213,
+   "sha": {
+    "spectrum_driver": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770",
+    "qlk": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+    "library": "64c877d2230759fce97978ab51aa9dfbb8b806bbe6d591b4643aa454d9ab2219",
+    "parameters": "107c9e8eb28e4c7d4f56a0c30beab9eb5986a29e4aefa9a58cf26cf9def4fac7",
+    "script": "24489cc55272f2600e17bad77fb2117b29d29815b332ea8dac4cba20d948ec38"
+   },
+   "peer_cases": [
+    23
+   ]
+  },
+  {
+   "event": "complete_local",
+   "utc": 1797594680.0979915,
+   "i": 214,
+   "seconds": 12.662217130884528,
+   "reason": "unpartitioned_control",
+   "outputs": "23f752393df550f46607d978c2bb9fa24bc586ae8a54a4998cb1f7a76490d5c2"
+  },
+  {
+   "event": "control",
+   "utc": 1797594680.2637005,
+   "comparison": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "i": 214,
+   "peer_cases": [
+    23
+   ],
+   "seconds": [
+    7.845211770385504,
+    6.79023031500401
+   ],
+   "wall": 7.8467761389911175,
+   "flags": [
+    [],
+    []
+   ],
+   "input_all": "7febd08fb5c4c89c9fda1ea4fb62b4fd599f3467919100ebb6109e48d0c7cdb8",
+   "outputs": "23f752393df550f46607d978c2bb9fa24bc586ae8a54a4998cb1f7a76490d5c2",
+   "input_parts": [
+    "3a9ccb6d075147e5537c271fe4f19c284473a9a6de7910e7671b9727a396ce01",
+    "e6057496191d1036734d39d5e3617d7c842cb7d051e63e364f031d242be1e926"
+   ],
+   "output_parts": [
+    "4f759c87a79fa5e7374bbc5aa9de876ee11cb4f38bf949341a5766977b3a8e5f",
+    "5f9616fc1fb1a73cd5bf75161dd074d344e65b4d5a6f98309149905a18b2e72a"
+   ]
+  },
+  {
+   "event": "link_error",
+   "utc": 1797594680.7872655,
+   "i": 215,
+   "kind": "AssertionError",
+   "detail": ""
+  },
+  {
+   "event": "complete_local",
+   "utc": 1797594694.7201447,
+   "i": 215,
+   "seconds": 13.932150857523084,
+   "reason": "communication_or_input_check",
+   "outputs": "e4b017a1f527e92561fbdf89dc5dc2c272c2090c93dd3f4746454e9076ccab5a"
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+  "method": "Every CSV value equals its NPZ field. All sample arrays match fine states at exact times, without interpolation. Numerical reproducibility is assessed separately.",
+  "sample_dt_s": 2,
+  "solver_dt": "variable",
+  "profile_count": 287,
+  "cell_records": 7175,
+  "split": {
+    "train": [
+      18,
+      20,
+      22
+    ],
+    "validation": [
+      19
+    ],
+    "test": [
+      17,
+      21,
+      23
+    ]
+  },
+  "records": [
+    {
+      "MW": 17,
+      "split": "test",
+      "frames": 41,
+      "cells": 1025,
+      "fine_steps": 8168,
+      "W_end_MJ": 54.28797250529943,
+      "reference_sha256": "efabd2c7560585cdea4b5e49494b285223cc83663d02ceb734d23b83bb58549e",
+      "archive_manifest": "0ed2b2e2f4407bdc46b9712ef155ff8915ca1a70947b90d865ba2055d1b5d178"
+    },
+    {
+      "MW": 18,
+      "split": "train",
+      "frames": 41,
+      "cells": 1025,
+      "fine_steps": 5820,
+      "W_end_MJ": 55.19158790272229,
+      "reference_sha256": "51d823432478a2b5072032b8a0990422ca8f35e323f07f5e629dd5175d8d6003",
+      "archive_manifest": "71ea9e56cb30596a960d36602b283361767155c76bf460229d13c897c8841446"
+    },
+    {
+      "MW": 19,
+      "split": "validation",
+      "frames": 41,
+      "cells": 1025,
+      "fine_steps": 6056,
+      "W_end_MJ": 56.1883788280465,
+      "reference_sha256": "279779e5bcc229416b870650063d57e6eeb0db678f323c0e8dd1e356b8c54d69",
+      "archive_manifest": "ed501650251620c706a61e1da4bfc4389f4cb9558a76d87cd43fd22afb528709"
+    },
+    {
+      "MW": 20,
+      "split": "train",
+      "frames": 41,
+      "cells": 1025,
+      "fine_steps": 6194,
+      "W_end_MJ": 56.926409623432015,
+      "reference_sha256": "fdbd8e84e287aa277e65c2366ef4f6d63597fed545d22ffed5e74b9cc346a19d",
+      "archive_manifest": "ace2dc16132f3cad830c75a275efcb1aa0208ab4950093afde762f00cf57147f"
+    },
+    {
+      "MW": 21,
+      "split": "test",
+      "frames": 41,
+      "cells": 1025,
+      "fine_steps": 7142,
+      "W_end_MJ": 57.952040209972914,
+      "reference_sha256": "f09cc9ef6af20c1d92ab18729e194f13a99cdbe2f97de7ff6a1c064221ff741f",
+      "archive_manifest": "4c46f55f9f515dc1f0f6f4bce5bc08e0cb17ac1ae2127780893bdbbd705e744e"
+    },
+    {
+      "MW": 22,
+      "split": "train",
+      "frames": 41,
+      "cells": 1025,
+      "fine_steps": 5760,
+      "W_end_MJ": 58.62309076521073,
+      "reference_sha256": "715921fca598164eb32c0cbe1d89e810dbd92463ebbb053c0c359ade24d10145",
+      "archive_manifest": "212cc45b647271ef4cb05578f0d28c2e9af93feb7c07743390e7215a3eac8029"
+    },
+    {
+      "MW": 23,
+      "split": "test",
+      "frames": 41,
+      "cells": 1025,
+      "fine_steps": 8114,
+      "W_end_MJ": 59.494678620117675,
+      "reference_sha256": "fa380a55d7cf3ffec1309c37f6d933164101f9768f826fe8ba992aaff3641769",
+      "archive_manifest": "45aba0a98dae0ea7247170cccb8f15715eb237b7952ae555da90af662fc3fa74"
+    }
+  ],
+  "code": "1d81e52fcdb26237f22de9ea355512dfd797ac76fa99d67988c412b03ca757ba",
+  "experiment_manifest": "225ddc567fcb011e17ee20ae1ffd70ff28993a494255016a28a27dc752ccde94"
+}

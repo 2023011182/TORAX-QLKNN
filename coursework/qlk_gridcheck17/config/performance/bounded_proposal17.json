@@ -1,0 +1,16 @@
+{
+  "compiled": {
+    "advance_bounded17.py": "2e78922ff1edf707a5047a5afe553d54ea251c429888b1c4ca91745010350b8e",
+    "power_sweep_bounded17.py": "adef8bf8382951460261af22ab5623054b1d3b91738bb75b8f1669814a69ee6c",
+    "single_bounded17.py": "8c14407e9a6773ff5ade288d14e0874cf9613dc1d837c31ac94eaee8ce17c555"
+  },
+  "proposal_only": true,
+  "residual": 1e-08,
+  "sources": {
+    "advance_fresh17": "494adc214b202b79194e0492b2a9f1dd9f0bc2501cd477735e641360a4f05c4d",
+    "power_sweep_fresh17": "5fe8cf0998ac945558f7180146bb7e217181787da4c927bdbbdc41c1df1170e3",
+    "single_fresh17": "e88d08e553e2baf2c47753fca747c005905a93a012cdc1d0646b045c2eb81dff"
+  },
+  "time_acceptance": 0.01,
+  "update": "2c76901b2137634f2394897f5e481d2a030ababe5c4976763150d0f277b79972"
+}

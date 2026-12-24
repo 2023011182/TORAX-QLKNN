@@ -1,0 +1,10 @@
+{
+ "power": 17,
+ "peers": [
+  {
+   "site": 21,
+   "socket": "/tmp/qlkbridge.2iUjVc/sd2"
+  }
+ ],
+ "epoch": 1797667464.8035727
+}

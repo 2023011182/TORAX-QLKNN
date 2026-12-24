@@ -1,0 +1,81 @@
+{
+  "audit": "e1d6a4056dc765f4bce128cadd5ba0cca40879fabed67ab2da4c02383a75681f",
+  "numerics": {
+    "17": {
+      "manifest": "0ed2b2e2f4407bdc46b9712ef155ff8915ca1a70947b90d865ba2055d1b5d178",
+      "peak": [
+        0.007905284136968765,
+        0.00996095237812579,
+        0.009273137112164386
+      ],
+      "reported_pass": true,
+      "standalone_mismatches": [
+        6.0
+      ]
+    },
+    "18": {
+      "manifest": "71ea9e56cb30596a960d36602b283361767155c76bf460229d13c897c8841446",
+      "peak": [
+        0.005918827241172754,
+        0.009905592883756175,
+        0.009203950029490052
+      ],
+      "reported_pass": true,
+      "standalone_mismatches": []
+    },
+    "19": {
+      "manifest": "ed501650251620c706a61e1da4bfc4389f4cb9558a76d87cd43fd22afb528709",
+      "peak": [
+        0.007027711433276922,
+        0.009802589578222106,
+        0.009399059672254987
+      ],
+      "reported_pass": true,
+      "standalone_mismatches": []
+    },
+    "20": {
+      "manifest": "ace2dc16132f3cad830c75a275efcb1aa0208ab4950093afde762f00cf57147f",
+      "peak": [
+        0.008085375762203154,
+        0.009965431285322124,
+        0.009527303985300436
+      ],
+      "reported_pass": true,
+      "standalone_mismatches": []
+    },
+    "21": {
+      "manifest": "4c46f55f9f515dc1f0f6f4bce5bc08e0cb17ac1ae2127780893bdbbd705e744e",
+      "peak": [
+        0.009204714439644091,
+        0.009951231592196654,
+        0.009600660412992545
+      ],
+      "reported_pass": true,
+      "standalone_mismatches": []
+    },
+    "22": {
+      "manifest": "212cc45b647271ef4cb05578f0d28c2e9af93feb7c07743390e7215a3eac8029",
+      "peak": [
+        0.008836289541887766,
+        0.00991121646133101,
+        0.00912119544480665
+      ],
+      "reported_pass": true,
+      "standalone_mismatches": []
+    },
+    "23": {
+      "manifest": "45aba0a98dae0ea7247170cccb8f15715eb237b7952ae555da90af662fc3fa74",
+      "peak": [
+        0.006928188699895308,
+        0.009950563632925657,
+        0.009884867280736159
+      ],
+      "reported_pass": true,
+      "standalone_mismatches": []
+    }
+  },
+  "point_and_profile_hashes": "8627ecae83d4dcde412f17230f9fbc7386decba1bdbc8c92b53f0fae05cdbf30",
+  "records": "8f8990848ee187c1388531f573fe4f3dc336391cde3ea9137b02eb3c0cb7070e",
+  "replay": "a675e8ce940df5d7c3be2e4f60c2902ed5f9e2c600659069a24b397cd4095016",
+  "scope": "Verified resolution in time on a fixed spatial mesh. Flux replay differences remain in the record. No statement of experimental accuracy."
+}

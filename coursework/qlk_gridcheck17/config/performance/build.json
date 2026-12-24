@@ -1,0 +1,36 @@
+{
+ "compile": [
+  "mpifort",
+  "-O2",
+  "-fopenmp",
+  "-fno-lto",
+  "-c",
+  "/root/shared-nvme/coursework/qlk_reference/config/performance/yield_idle.f90",
+  "-o",
+  "/root/shared-nvme/coursework/qlk_reference/config/performance/yield_idle.o"
+ ],
+ "link": [
+  "mpifort",
+  "-O3",
+  "-fopenmp",
+  "-fdefault-real-8",
+  "-fdefault-double-8",
+  "-ffree-line-length-none",
+  "-cpp",
+  "-I/root/shared-nvme/coursework/vendor/QuaLiKiz/src",
+  "-I/root/shared-nvme/coursework/vendor/QuaLiKiz/include/gcc-release-default-mpi",
+  "/root/shared-nvme/coursework/qlk_reference/src/qlk_repeat.f90",
+  "/root/shared-nvme/coursework/vendor/QuaLiKiz/lib/libQLK-gcc-release-default-mpi.a",
+  "/root/shared-nvme/coursework/qlk_reference/config/performance/yield_idle.o",
+  "-o",
+  "/root/shared-nvme/coursework/qlk_reference/config/performance/qlk_yield"
+ ],
+ "sha256": {
+  "/root/shared-nvme/coursework/vendor/QuaLiKiz/lib/libQLK-gcc-release-default-mpi.a": "64c877d2230759fce97978ab51aa9dfbb8b806bbe6d591b4643aa454d9ab2219",
+  "/root/shared-nvme/coursework/qlk_reference/src/qlk_repeat.f90": "b31933b07b351f4f18b7490cc27e39c3f5b1a031c211045003a1a5e91a3ee46a",
+  "/root/shared-nvme/coursework/qlk_reference/src/qlk_repeat": "6bdc0725f80bd0296feffcd543a037047cbb3643ecb7ce516c5be93730591f5b",
+  "/root/shared-nvme/coursework/qlk_reference/config/performance/yield_idle.f90": "62643a3505c5c519e9db8af578e810d5a48ca74d7a3ed120bdb26f7325ffb9a3",
+  "/root/shared-nvme/coursework/qlk_reference/config/performance/yield_idle.o": "bfb42ffefcb4071a61a58934e04662522064a811fcc7a4a8b091acf7784f7359",
+  "/root/shared-nvme/coursework/qlk_reference/config/performance/qlk_yield": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770"
+ }
+}

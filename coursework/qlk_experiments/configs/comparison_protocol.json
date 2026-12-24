@@ -1,0 +1,90 @@
+{
+  "common_mask": [
+    0.25,
+    0.9
+  ],
+  "controls": "Published QLKNN10D and all-layer point tuning, then three paired initializations. All eight subnets, same train-only auxiliary labels and paired budgets.",
+  "notes22": "8204dd5dcb4f9442fc99e5f1b5913061e3af9c7317fa9352515f975742c4b518",
+  "paths": [
+    "official",
+    "point",
+    "point_single",
+    "point_multi",
+    "official_single",
+    "official_multi",
+    "random_single",
+    "random_multi"
+  ],
+  "phase": "Inputs only. A separate release is required before optimization.",
+  "point_selection": "Re-use archived public nearest-neighbour partitions, determined before the new reference run. No target from the three held-out powers in fitting.",
+  "points": {
+    "test": {
+      "groups": 170,
+      "hash": "ffdaff0f130c3fee142cbd5f7f88e83ca3c7dd89717b12ad263f67313e8cc48e",
+      "rows": 4000
+    },
+    "train": {
+      "groups": 298,
+      "hash": "9121b329ce823667b73fea65ae1b1877bf85708009735356d579e95af228f403",
+      "rows": 6653
+    },
+    "val": {
+      "groups": 141,
+      "hash": "8cde6bd0af9aed7b1a6f41d0c23b7e63f84d387fbf64854f3190d73e980f0dd1",
+      "rows": 3247
+    }
+  },
+  "random": "Glorot uniform kernels, zero biases, shared initial tree",
+  "reference": {
+    "18": {
+      "group": "train",
+      "manifest": "71ea9e56cb30596a960d36602b283361767155c76bf460229d13c897c8841446",
+      "sha": "79cf29f333313499d55db4a4387481b461590663d69595c766d7a2fdd6ceccbe"
+    },
+    "19": {
+      "group": "val",
+      "manifest": "ed501650251620c706a61e1da4bfc4389f4cb9558a76d87cd43fd22afb528709",
+      "sha": "bbc487905b3d578af7ef32f1ab5c2a71b378a685b36e7ed81ff2108b5fb8f84b"
+    },
+    "20": {
+      "group": "train",
+      "manifest": "ace2dc16132f3cad830c75a275efcb1aa0208ab4950093afde762f00cf57147f",
+      "sha": "43c2e8920bb2d9f9c3d08297d1ea842ab6d79809c753e9f0d19233a8e6b34602"
+    },
+    "22": {
+      "group": "train",
+      "manifest": "212cc45b647271ef4cb05578f0d28c2e9af93feb7c07743390e7215a3eac8029",
+      "sha": "2d32e85a1dd4e2716c813d24e7b32902b2f565d5d6174542962a904635dc7954"
+    }
+  },
+  "resolved_solver": {
+    "D_pereverzev": 15,
+    "chi_pereverzev": 30,
+    "initial_guess_mode": "x_old",
+    "n_fixed_point_iterations": 5,
+    "n_max_iterations": 50,
+    "residual_coarse_tol": 1e-05,
+    "residual_tol": 1e-05,
+    "solver_type": "newton_raphson",
+    "use_fixed_point": true,
+    "use_pereverzev": true,
+    "vmap_linesearch": true
+  },
+  "seed": 20261210,
+  "test": [
+    17,
+    21,
+    23
+  ],
+  "threshold": 0.01,
+  "train": [
+    18,
+    20,
+    22
+  ],
+  "updates": 120,
+  "val": [
+    19
+  ],
+  "validation_interval": 20
+}

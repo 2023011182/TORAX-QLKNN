@@ -1,0 +1,176 @@
+{
+  "01_time_refinement_22MW": {
+    "alt": "22 MW 在 18 至 20 秒的电子温度剖面时间加密比较，三条线仅连接实际共同时间点。",
+    "sha": "26d70ad4d2dde35459c7c572c2b6f34611b251db328d6c497702887ce12f699f",
+    "sources": {
+      "qlk_reference/deliverables/diagnostics/local_grid_22/matched.csv": "ad7f9102fd4b9e895ae3fa45212359e787f6a06d0182226f7f32028d07b253ae"
+    },
+    "producer": "87b2e694e65e2e0afa5dcaf1c48ba3843c1df4ce0f4beef11c92389c9935592d",
+    "format": "Vector PDF, raw points, markers and dashes, no fitted data.",
+    "creator": "Codex-assisted numerical rendering",
+    "reviewer": null
+  },
+  "07_alignment_checks": {
+    "alt": "17、20、22 MW 各已接受区间的最大剖面相对差异，横轴为区间结束时刻。",
+    "sha": "46bbc9e1421f9fdae25290440995879399697e0044fb1ba6fe669d028cd1d60e",
+    "sources": {
+      "qlk_reference/deliverables/17MW/accepted_timesteps.json": "b1b8667e8a8ab4d51798bb401c5944bfe4ea0ec11d3e3a018a7d97fe64ebbfd4",
+      "qlk_reference/deliverables/20MW/accepted_timesteps.json": "bc58b53c74264b7480b829ca062497018ba50524bd77e42401eb08df990a1d99",
+      "qlk_reference/deliverables/22MW/accepted_timesteps.json": "81421eda348918348827125ca6041d021c64a6ec301724db3ab576391b243c36"
+    },
+    "producer": "87b2e694e65e2e0afa5dcaf1c48ba3843c1df4ce0f4beef11c92389c9935592d",
+    "format": "Vector PDF, raw points, markers and dashes, no fitted data.",
+    "creator": "Codex-assisted numerical rendering",
+    "reviewer": null
+  },
+  "02_primary_rmse": {
+    "alt": "预训练及三种微调路径在共同完成的测试工况上的等权平均全程剖面误差。",
+    "sha": "6edfabd82b45529f9308d422a9dbbd0fa4f6fb71fa3c2d94f385ce80570963c1",
+    "sources": {
+      "qlk_experiments/metrics/trajectory_metrics.json": "40b2a19b2ae1af7e846bb7d760880aefddaf90660dfbb58fc168d7fb4686db68"
+    },
+    "producer": "87b2e694e65e2e0afa5dcaf1c48ba3843c1df4ce0f4beef11c92389c9935592d",
+    "format": "Vector PDF, raw points, markers and dashes, no fitted data.",
+    "creator": "Codex-assisted numerical rendering",
+    "reviewer": null
+  },
+  "03_initialization_pairs": {
+    "alt": "三种起始权重下的单步与多步误差。各组限定在配对成功的测试功率。",
+    "sha": "88cc4477549696a64986d9c505769997b07b9349f3db1811caed5cbdcfe9f1b6",
+    "sources": {
+      "qlk_experiments/metrics/trajectory_metrics.json": "40b2a19b2ae1af7e846bb7d760880aefddaf90660dfbb58fc168d7fb4686db68"
+    },
+    "producer": "87b2e694e65e2e0afa5dcaf1c48ba3843c1df4ce0f4beef11c92389c9935592d",
+    "format": "Vector PDF, raw points, markers and dashes, no fitted data.",
+    "creator": "Codex-assisted numerical rendering",
+    "reviewer": null
+  },
+  "06_validation": {
+    "alt": "19 MW 验证。前两列为归一化均方误差，下方差值为单步减去多步，右列为随机初始化运行到的最后完整评分时刻。",
+    "sha": "d86fd77be2d1426c1727d53bf64e56426ee0ae8a18f6801d1ff79d22dfdc1264",
+    "sources": {
+      "qlk_experiments/runs/point/val_single_000.json": "f1d996b55bdce673423fcf7d3808b9bbe468acfb451a40cebf9f90e8a434b983",
+      "qlk_experiments/runs/point/val_single_020.json": "0771cfe2634f7859df416984a90352a82a57e2032be598402c34c0fe799ea11d",
+      "qlk_experiments/runs/point/val_single_040.json": "fd8654154b00034e5f939f16256248193e7f2bd046bf8d0fd503cce46a60678c",
+      "qlk_experiments/runs/point/val_single_060.json": "d8ef6c29975c180abba66562740a9c350f15201d1ed8e040d2f875866e3baf71",
+      "qlk_experiments/runs/point/val_single_080.json": "1a2fb174eee82ac2638398bfb1c46dd6804f8df6921425e78ec1bf10ba5a5ef6",
+      "qlk_experiments/runs/point/val_single_100.json": "df4104ce5ef9e9035b7181097222ccf46c0b4f4bbd344e6c2c20421876151892",
+      "qlk_experiments/runs/point/val_single_120.json": "06acd227994d4cf3f72603170223d2973c062b4dd2256288d45044f0c2508c30",
+      "qlk_experiments/runs/point/val_multi_000.json": "e6276576095c7fcac7e5e0a54e487248b7c93a76094bf89b9be1da2d19f5eb63",
+      "qlk_experiments/runs/point/val_multi_020.json": "b5a2273cc65537b316cb3862bf3837abec7f07b672ddc28193ca3a57e0dc7b31",
+      "qlk_experiments/runs/point/val_multi_040.json": "9d2c6ebeab19564944e93944d4a9c3e82a2da8afd079fddffef1a154c841ff36",
+      "qlk_experiments/runs/point/val_multi_060.json": "12471c79db6b99415694657d604723e1bd317ab4aaefdb6637baa7237a7015c6",
+      "qlk_experiments/runs/point/val_multi_080.json": "ef9eccda3776d2b9947e42417026091f554cdbd33826dc3393a4684c1ca4a105",
+      "qlk_experiments/runs/point/val_multi_100.json": "fe9318aeb7a64f8dc36d6cc0f2bd3226ffc8b9b128622cff5dcaac32d7f82076",
+      "qlk_experiments/runs/point/val_multi_120.json": "989fa5968b159898ae386913f7b4232f3f353bea357dd999cb684f6930292594",
+      "qlk_experiments/runs/official/val_single_000.json": "85161bbfb83de6684cf73bb29691e65bb6b7bc636f3724d9328543ed8bd4fdf9",
+      "qlk_experiments/runs/official/val_single_020.json": "87e3f2b6b04e37b365c7cb6c08b29479d0f42e5aec2fd11d4e9590de4069bcbe",
+      "qlk_experiments/runs/official/val_single_040.json": "2465646ad0fa23c89f208c253709d9f1e6372f06ece081af4f15f733261633e5",
+      "qlk_experiments/runs/official/val_single_060.json": "94d00d577f17c7197d2367dfb697060c96b3d3e4db05c7ab3bd218732433ac3a",
+      "qlk_experiments/runs/official/val_single_080.json": "a24c7a7b8f1211e59ae00bca521c449be94e2fd52e8f7884aa4ecf9669fe46ec",
+      "qlk_experiments/runs/official/val_single_100.json": "2d4f36dd4a3dadc95d992dfd060ed5a28346b0f6e79a2435ec13d4b7d3cdaa45",
+      "qlk_experiments/runs/official/val_single_120.json": "cc648653a9fca9ac857bea6c9c57798109dd1ad9c02d351293cb74f0989679f4",
+      "qlk_experiments/runs/official/val_multi_000.json": "dd280b9338aa0d069299cadbb4e648411bcf82ad8f2cae7b4c91052ed6f03c08",
+      "qlk_experiments/runs/official/val_multi_020.json": "a70c87068a7e3b4355794bcdfb2e3f928fa605171b38100415488ca94853eef0",
+      "qlk_experiments/runs/official/val_multi_040.json": "3915afa5e2892a40397ef852b05838e1343e59a19d54d4bb9d8e2a0cdeebb966",
+      "qlk_experiments/runs/official/val_multi_060.json": "ddc90add0fd0e33fba95b94475fbf9e6e81188aa79767755be1c68135dcb2391",
+      "qlk_experiments/runs/official/val_multi_080.json": "7ef8e67f1f3d3475b188b888329072557d3fcf14687491c40c3b4255f4caf278",
+      "qlk_experiments/runs/official/val_multi_100.json": "038fc49f80aaaaacaf0011387a3c4d691f89952f5998942050321426bfde55e2",
+      "qlk_experiments/runs/official/val_multi_120.json": "006785831ad150c28c2b820427076cb6ecdf0a1ccc8c5c40c3409a2852b8db24",
+      "qlk_experiments/runs/random/val_single_000.json": "0c330d878366a00497e1ab27e6541912626910dc9dbeed1ce68751990ed2bcb8",
+      "qlk_experiments/runs/random/val_single_020.json": "5681fead6b09b7507fec94ddf41aaf840c48141f507dfb42c4cbdfe95608a747",
+      "qlk_experiments/runs/random/val_single_040.json": "b36a362da81fd378b871c033fde9fb8a76786f17975afd79e461b016d4b2f955",
+      "qlk_experiments/runs/random/val_single_060.json": "c4ffaafe8248f86e03f3dc7f8780649066daa7724f0d9f22400e522f2cb22680",
+      "qlk_experiments/runs/random/val_single_080.json": "402ffd889b94db18f7903cbf37ecfc9ef7d1b88c4eb14bf20c3cedda7ffbe2fa",
+      "qlk_experiments/runs/random/val_single_100.json": "c692558df2ee4dcbd536deddf0dab9a41907752958ffde1dffffaafe302a29e3",
+      "qlk_experiments/runs/random/val_single_120.json": "d67a0af1dcc8b2201c3b618f408d60532505fb8ab05839411113a7e23825c74e",
+      "qlk_experiments/runs/random/val_multi_000.json": "c6baad196d21d6f6c93d84a9e482ef633c2519b71c39c8aaf4bbc7523895f057",
+      "qlk_experiments/runs/random/val_multi_020.json": "53e24f156a0ea8779190103046e7add73080e1b1ccca95d4fb241042ed188728",
+      "qlk_experiments/runs/random/val_multi_040.json": "a42db2c81389be5fb52afc5c834818c348a78751d5b764bd78695f6e42a1219f",
+      "qlk_experiments/runs/random/val_multi_060.json": "a6b1b3d5264549e2afb111e5b61c10806ee1bc1c40421ea6990db03241b130f7",
+      "qlk_experiments/runs/random/val_multi_080.json": "004f4d97ff2839af362fc79a16b5eb9520dde20306046b6ed58d0a6a322d8be9",
+      "qlk_experiments/runs/random/val_multi_100.json": "7de37b2b4d1331c9f896c67364d0436ba5de32040e6daccc86c52a5ad8c9c943",
+      "qlk_experiments/runs/random/val_multi_120.json": "cbc130d2075b5cee6291b0b139589ef21bff84ef1222b0bd4f286710655433eb"
+    },
+    "producer": "87b2e694e65e2e0afa5dcaf1c48ba3843c1df4ce0f4beef11c92389c9935592d",
+    "format": "Vector PDF, raw points, markers and dashes, no fitted data.",
+    "creator": "Codex-assisted numerical rendering",
+    "reviewer": null
+  },
+  "08_gradient_signal": {
+    "alt": "固定各起始权重后，逐窗口比较单步与多步的轨迹梯度。左图为一减余弦相似度，对数纵轴，右图为多步与单步的梯度范数比。各行均为三个训练工况的 117 个窗口。",
+    "sha": "6fec2bb478f40a65016fa1ede42c1e99007d57f0a1b163550323f97177ba0590",
+    "sources": {
+      "qlk_experiments/checks/fixed_gradient_diagnostic/all_windows.csv": "b5c63ecef49306189ce557e60aba2afae08642252f100046dcb366561bfe3c4a",
+      "qlk_experiments/checks/fixed_gradient_diagnostic/summary.json": "f246c404ab1820e93bf21adde08f5b8d358cdf45430bbb6fafa3e3fc7f6b4901"
+    },
+    "producer": "87b2e694e65e2e0afa5dcaf1c48ba3843c1df4ce0f4beef11c92389c9935592d",
+    "format": "Vector PDF, raw points, markers and dashes, no fitted data.",
+    "creator": "Codex-assisted numerical rendering",
+    "reviewer": null
+  },
+  "04_rmse_time": {
+    "alt": "各测试工况三个剖面的逐时刻误差。颜色、符号和虚线共同标识训练路径。",
+    "sha": "479499db13c8428f2b8937c6d2b79463f8b074808366a0ad34eaa31c3da12a76",
+    "sources": {
+      "qlk_experiments/metrics/time_traces.csv": "18f85ed7933145896783dddfd4b5a2ea1d60cbc69a760dc895a98b1de612f6d0"
+    },
+    "producer": "87b2e694e65e2e0afa5dcaf1c48ba3843c1df4ce0f4beef11c92389c9935592d",
+    "format": "Vector PDF, raw points, markers and dashes, no fitted data.",
+    "creator": "Codex-assisted numerical rendering",
+    "reviewer": null
+  },
+  "05_stepwise_contrast": {
+    "alt": "预训练加逐点微调起点下单步误差减去多步误差。正数表示多步更准。",
+    "sha": "0cc4f74b9e5e0c052fea6552be6977e5d27b9227b247430a81e713a6f1491a95",
+    "sources": {
+      "qlk_experiments/metrics/time_traces.csv": "18f85ed7933145896783dddfd4b5a2ea1d60cbc69a760dc895a98b1de612f6d0"
+    },
+    "producer": "87b2e694e65e2e0afa5dcaf1c48ba3843c1df4ce0f4beef11c92389c9935592d",
+    "format": "Vector PDF, raw points, markers and dashes, no fitted data.",
+    "creator": "Codex-assisted numerical rendering",
+    "reviewer": null
+  },
+  "profiles_17MW": {
+    "alt": "17 MW 在 20、40、80 秒的全径向剖面。阴影表示计分区间。",
+    "sha": "87950969193d2c3aff6344611e3f05940574b3da212f9a1de0c8fde15d6f0f96",
+    "sources": {
+      "qlk_experiments/metrics/profiles_official_17.npz": "70a24e581ea7c7f37b88624e39097cbd6ee5f6c8b8bda36075d0fa0195a3e209",
+      "qlk_experiments/metrics/profiles_point_17.npz": "2d3390a8710f1b989cacf519a67495160e4bce421d237f2ea1985886b609677b",
+      "qlk_experiments/metrics/profiles_point_single_17.npz": "31341fea6c501ac3e87e4eeac739719a1bd6f1f8999962cabc2f484aebb35be8",
+      "qlk_experiments/metrics/profiles_point_multi_17.npz": "796abe172d2c556c4027ff3048ada8fc27aad07f8bbbab8ab156ce721ea5ec12"
+    },
+    "producer": "87b2e694e65e2e0afa5dcaf1c48ba3843c1df4ce0f4beef11c92389c9935592d",
+    "format": "Vector PDF, raw points, markers and dashes, no fitted data.",
+    "creator": "Codex-assisted numerical rendering",
+    "reviewer": null
+  },
+  "profiles_21MW": {
+    "alt": "21 MW 在 20、40、80 秒的全径向剖面。阴影表示计分区间。",
+    "sha": "bf742f491c55961140a8e91c67362321bc4cca2b7490c96f2d8517c0fa196a5d",
+    "sources": {
+      "qlk_experiments/metrics/profiles_official_21.npz": "dd702bb52f893472a8e19ca49ebd13a8d3e482b2c43cec4f2c3cac3f8ef53cda",
+      "qlk_experiments/metrics/profiles_point_21.npz": "069812f0598d69ceb7283920c9b646f8b9eb8ffd9c090f9af00987c5b0db238f",
+      "qlk_experiments/metrics/profiles_point_single_21.npz": "c3a580608a4c801a85067bf0e8cdc72ea6176d995b826bac01ace46231ca5718",
+      "qlk_experiments/metrics/profiles_point_multi_21.npz": "23f146b857863302402e2285aa0ddaafb7809e4cb755ff5476ba4482509f3de9"
+    },
+    "producer": "87b2e694e65e2e0afa5dcaf1c48ba3843c1df4ce0f4beef11c92389c9935592d",
+    "format": "Vector PDF, raw points, markers and dashes, no fitted data.",
+    "creator": "Codex-assisted numerical rendering",
+    "reviewer": null
+  },
+  "profiles_23MW": {
+    "alt": "23 MW 在 20、40、80 秒的全径向剖面。阴影表示计分区间。",
+    "sha": "cc307e11022f357397f56ae82e9a23f9a05f4ef1adc15caa89984d146df8a702",
+    "sources": {
+      "qlk_experiments/metrics/profiles_official_23.npz": "2ecbc9973c401c33d14f859a15ec2ed21be45bf161abe300edf3ebcd176edf41",
+      "qlk_experiments/metrics/profiles_point_23.npz": "cf8ac596ac55475573c9197d83fd11669449f7e5a8fcf351e6d5612577feefcd",
+      "qlk_experiments/metrics/profiles_point_single_23.npz": "86cd97d89de4a086e4a0323bc0ea39f8bc3544c4c46991287459fc32a99f63e2",
+      "qlk_experiments/metrics/profiles_point_multi_23.npz": "f2b1b55ee0a0cc484f45b0465e2d3e9e95b3d99d726776a67eea7ffe5115b1c1"
+    },
+    "producer": "87b2e694e65e2e0afa5dcaf1c48ba3843c1df4ce0f4beef11c92389c9935592d",
+    "format": "Vector PDF, raw points, markers and dashes, no fitted data.",
+    "creator": "Codex-assisted numerical rendering",
+    "reviewer": null
+  }
+}

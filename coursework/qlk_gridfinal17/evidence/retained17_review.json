@@ -1,0 +1,1438 @@
+{
+  "MW": 17,
+  "additional_unpaired_s": [
+    68
+  ],
+  "bitwise_stock_passed": false,
+  "cold6": {
+    "repeats_full17/17_901_5M": {
+      "evidence": "eacfe3f69b14de45784341e6042eeaf36698374843187f32095c0bf67cd2f690",
+      "recalculated": 122.8066,
+      "relative_percent": 0.0029314385383243415,
+      "retained": 122.803
+    },
+    "standalone_repeats/17_901_20M": {
+      "evidence": "89977a2862af1526a61bd1dfba4596f9830cdbd51a52d6f869b38096aff4011e",
+      "recalculated": 122.8066,
+      "relative_percent": 0.0029314385383243415,
+      "retained": 122.803
+    }
+  },
+  "frame_replay": [
+    {
+      "at": 1797668766.8226237,
+      "changed_face": [],
+      "cold26": "05a2c651869ddf06a74ae20b362136fe519cffbdfeea56bb6076c49b8b225689",
+      "diff": {
+        "efe_GB": 0.0,
+        "efi_GB": 0.0,
+        "pfe_GB": 0.0
+      },
+      "dt": 5.22808586404426,
+      "input": "336dae751a98d3ee44b9e2b2cd38659bcc8b6fc5a51e7fe6eb7901898ec01343",
+      "retained": "05a2c651869ddf06a74ae20b362136fe519cffbdfeea56bb6076c49b8b225689",
+      "review": "0e17257beaeddf88aae29d8d9a12548e32ee2cf0089a871d30f6bdcab2f5abfb",
+      "selection": {
+        "MW": 17,
+        "file": "call00001.npz",
+        "index": 1,
+        "sha": "7cc65ebdfe45e5ae98c5fbc366e812e92cc2b39a7bfb4d8990287ac7ef4baa43",
+        "t": 0,
+        "trial": "initial"
+      },
+      "warning": [],
+      "worker": {
+        "library": "64c877d2230759fce97978ab51aa9dfbb8b806bbe6d591b4643aa454d9ab2219",
+        "parameters": "107c9e8eb28e4c7d4f56a0c30beab9eb5986a29e4aefa9a58cf26cf9def4fac7",
+        "qlk": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+        "script": "24489cc55272f2600e17bad77fb2117b29d29815b332ea8dac4cba20d948ec38",
+        "spectrum_driver": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770"
+      }
+    },
+    {
+      "at": 1797668774.3447993,
+      "changed_face": [],
+      "cold26": "356232e907e61991143863a7a99743b9bff5ba34fe3faeb41d9a59d0b1ca439a",
+      "diff": {
+        "efe_GB": 0.0,
+        "efi_GB": 0.0,
+        "pfe_GB": 0.0
+      },
+      "dt": 7.438217185030226,
+      "input": "c35317bb884aa8d1094d87d289bc440cc8c71223ebeb74a88e3eddc10e6e65cc",
+      "retained": "356232e907e61991143863a7a99743b9bff5ba34fe3faeb41d9a59d0b1ca439a",
+      "review": "0e17257beaeddf88aae29d8d9a12548e32ee2cf0089a871d30f6bdcab2f5abfb",
+      "selection": {
+        "MW": 17,
+        "file": "call00616.npz",
+        "index": 616,
+        "sha": "ff87f676b1b433442f105c6b1c41bea8bddd6f58b4eaa133d529fdd16dfade64",
+        "t": 2,
+        "trial": "2_28_532"
+      },
+      "warning": [],
+      "worker": {
+        "library": "64c877d2230759fce97978ab51aa9dfbb8b806bbe6d591b4643aa454d9ab2219",
+        "parameters": "107c9e8eb28e4c7d4f56a0c30beab9eb5986a29e4aefa9a58cf26cf9def4fac7",
+        "qlk": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+        "script": "24489cc55272f2600e17bad77fb2117b29d29815b332ea8dac4cba20d948ec38",
+        "spectrum_driver": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770"
+      }
+    },
+    {
+      "at": 1797668781.792482,
+      "changed_face": [],
+      "cold26": "bf430c7367e6cebc628ebf45f1018ba53a72f04e07e4cb30d682c157fd2731fa",
+      "diff": {
+        "efe_GB": 0.0,
+        "efi_GB": 0.0,
+        "pfe_GB": 0.0
+      },
+      "dt": 7.364496381022036,
+      "input": "347683cf75055b2d66a6eb72e2649c2800236ecffca9cb4e1574af0e0d497fb9",
+      "retained": "bf430c7367e6cebc628ebf45f1018ba53a72f04e07e4cb30d682c157fd2731fa",
+      "review": "0e17257beaeddf88aae29d8d9a12548e32ee2cf0089a871d30f6bdcab2f5abfb",
+      "selection": {
+        "MW": 17,
+        "file": "call00769.npz",
+        "index": 769,
+        "sha": "48ee363f9cba22cb488653c5bbab50d312271672a5a7b3c0448e079ee5a73263",
+        "t": 4,
+        "trial": "4_10_739"
+      },
+      "warning": [],
+      "worker": {
+        "library": "64c877d2230759fce97978ab51aa9dfbb8b806bbe6d591b4643aa454d9ab2219",
+        "parameters": "107c9e8eb28e4c7d4f56a0c30beab9eb5986a29e4aefa9a58cf26cf9def4fac7",
+        "qlk": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+        "script": "24489cc55272f2600e17bad77fb2117b29d29815b332ea8dac4cba20d948ec38",
+        "spectrum_driver": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770"
+      }
+    },
+    {
+      "at": 1797668789.4903643,
+      "changed_face": [
+        18
+      ],
+      "cold26": "2d137d7cecab502aa80a0a41ed5f724fe4016008a7d8f381722722b5803d5213",
+      "diff": {
+        "efe_GB": 0.0036000000000058208,
+        "efi_GB": 0.0,
+        "pfe_GB": 0.0
+      },
+      "dt": 7.565550191968214,
+      "input": "7f76d9d908aeb878f851066a558c6f01d6997e601ed6e82e3e35037cd2a8a093",
+      "retained": "ffd607a00dd319e898785f9a8d8f6ce5232f63c41149a43954313fa3d08c2aaf",
+      "review": "0e17257beaeddf88aae29d8d9a12548e32ee2cf0089a871d30f6bdcab2f5abfb",
+      "selection": {
+        "MW": 17,
+        "file": "call00901.npz",
+        "index": 901,
+        "sha": "c9a0a5cc21709d546d7fbe84407b6b9d765a712e06ae2d9ed2a8c4e85f9a0364",
+        "t": 6,
+        "trial": "6_10_871"
+      },
+      "warning": [],
+      "worker": {
+        "library": "64c877d2230759fce97978ab51aa9dfbb8b806bbe6d591b4643aa454d9ab2219",
+        "parameters": "107c9e8eb28e4c7d4f56a0c30beab9eb5986a29e4aefa9a58cf26cf9def4fac7",
+        "qlk": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+        "script": "24489cc55272f2600e17bad77fb2117b29d29815b332ea8dac4cba20d948ec38",
+        "spectrum_driver": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770"
+      }
+    },
+    {
+      "at": 1797668797.477675,
+      "changed_face": [],
+      "cold26": "853bb6ba2fe7ffaa02cd5849bd325d1b0fa0adf3376b1a7f1fa621c6c53d3b21",
+      "diff": {
+        "efe_GB": 0.0,
+        "efi_GB": 0.0,
+        "pfe_GB": 0.0
+      },
+      "dt": 7.907320819969755,
+      "input": "09cdd477897259462816ae6f28628b70fe7e6d6b8b9f3b28c197250fa88bf872",
+      "retained": "853bb6ba2fe7ffaa02cd5849bd325d1b0fa0adf3376b1a7f1fa621c6c53d3b21",
+      "review": "0e17257beaeddf88aae29d8d9a12548e32ee2cf0089a871d30f6bdcab2f5abfb",
+      "selection": {
+        "MW": 17,
+        "file": "call01033.npz",
+        "index": 1033,
+        "sha": "829dd8b499f64fdeb44f49e01efef33fa1c07873c626ec888cdb63d528712dfa",
+        "t": 8,
+        "trial": "8_9_1006"
+      },
+      "warning": [],
+      "worker": {
+        "library": "64c877d2230759fce97978ab51aa9dfbb8b806bbe6d591b4643aa454d9ab2219",
+        "parameters": "107c9e8eb28e4c7d4f56a0c30beab9eb5986a29e4aefa9a58cf26cf9def4fac7",
+        "qlk": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+        "script": "24489cc55272f2600e17bad77fb2117b29d29815b332ea8dac4cba20d948ec38",
+        "spectrum_driver": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770"
+      }
+    },
+    {
+      "at": 1797668805.4248414,
+      "changed_face": [],
+      "cold26": "990e87f569a3b20ae943c53b14a35f21ffbc93bbc4f3bb93456d2f8699250403",
+      "diff": {
+        "efe_GB": 0.0,
+        "efi_GB": 0.0,
+        "pfe_GB": 0.0
+      },
+      "dt": 7.81776710296981,
+      "input": "4e1d3f3d4ef02cea5718f370fb72f6fa66ca5142143c0879d823c998708adcc8",
+      "retained": "990e87f569a3b20ae943c53b14a35f21ffbc93bbc4f3bb93456d2f8699250403",
+      "review": "0e17257beaeddf88aae29d8d9a12548e32ee2cf0089a871d30f6bdcab2f5abfb",
+      "selection": {
+        "MW": 17,
+        "file": "call01117.npz",
+        "index": 1117,
+        "sha": "f6849f34dfae5bbbb060b495d092d090a11cbb999dff51399bdd9edc26f17c8d",
+        "t": 10,
+        "trial": "10_8_1093"
+      },
+      "warning": [],
+      "worker": {
+        "library": "64c877d2230759fce97978ab51aa9dfbb8b806bbe6d591b4643aa454d9ab2219",
+        "parameters": "107c9e8eb28e4c7d4f56a0c30beab9eb5986a29e4aefa9a58cf26cf9def4fac7",
+        "qlk": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+        "script": "24489cc55272f2600e17bad77fb2117b29d29815b332ea8dac4cba20d948ec38",
+        "spectrum_driver": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770"
+      }
+    },
+    {
+      "at": 1797668813.6179793,
+      "changed_face": [],
+      "cold26": "712202979d28a72df4ad8952a2e06507c3cdea24b6f43c2608d9ddb09cae2fd6",
+      "diff": {
+        "efe_GB": 0.0,
+        "efi_GB": 0.0,
+        "pfe_GB": 0.0
+      },
+      "dt": 8.114717938995454,
+      "input": "a6ed72e6455eb989d671fd10fbe04170f85284a53edac78913fe59ff70f1e814",
+      "retained": "712202979d28a72df4ad8952a2e06507c3cdea24b6f43c2608d9ddb09cae2fd6",
+      "review": "0e17257beaeddf88aae29d8d9a12548e32ee2cf0089a871d30f6bdcab2f5abfb",
+      "selection": {
+        "MW": 17,
+        "file": "call03418.npz",
+        "index": 3418,
+        "sha": "989f497ed84f23faa74dc85c6141b7d0d2ad39b0d100d465206676749818cebc",
+        "t": 12,
+        "trial": "12_10_3388"
+      },
+      "warning": [],
+      "worker": {
+        "library": "64c877d2230759fce97978ab51aa9dfbb8b806bbe6d591b4643aa454d9ab2219",
+        "parameters": "107c9e8eb28e4c7d4f56a0c30beab9eb5986a29e4aefa9a58cf26cf9def4fac7",
+        "qlk": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+        "script": "24489cc55272f2600e17bad77fb2117b29d29815b332ea8dac4cba20d948ec38",
+        "spectrum_driver": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770"
+      }
+    },
+    {
+      "at": 1797668821.5209098,
+      "changed_face": [],
+      "cold26": "eea82de27a3a4954a9e923af141983ead21fda966feb2793e1ba1ff88b080012",
+      "diff": {
+        "efe_GB": 0.0,
+        "efi_GB": 0.0,
+        "pfe_GB": 0.0
+      },
+      "dt": 7.818429917970207,
+      "input": "6136d63abf89136f812462d041377a322093444dfd0aa446414213df69ee902d",
+      "retained": "eea82de27a3a4954a9e923af141983ead21fda966feb2793e1ba1ff88b080012",
+      "review": "0e17257beaeddf88aae29d8d9a12548e32ee2cf0089a871d30f6bdcab2f5abfb",
+      "selection": {
+        "MW": 17,
+        "file": "call03850.npz",
+        "index": 3850,
+        "sha": "6fc8bf010e9236189a8d72bfd2d2711f57965ce9b469d72c245f9def53ebffa0",
+        "t": 14,
+        "trial": "14_12_3814"
+      },
+      "warning": [],
+      "worker": {
+        "library": "64c877d2230759fce97978ab51aa9dfbb8b806bbe6d591b4643aa454d9ab2219",
+        "parameters": "107c9e8eb28e4c7d4f56a0c30beab9eb5986a29e4aefa9a58cf26cf9def4fac7",
+        "qlk": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+        "script": "24489cc55272f2600e17bad77fb2117b29d29815b332ea8dac4cba20d948ec38",
+        "spectrum_driver": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770"
+      }
+    },
+    {
+      "at": 1797668829.5404582,
+      "changed_face": [],
+      "cold26": "66b59b1a8b7850556d206b0186e994da97346b47613dee61cce2f5e6f0e8dbc3",
+      "diff": {
+        "efe_GB": 0.0,
+        "efi_GB": 0.0,
+        "pfe_GB": 0.0
+      },
+      "dt": 7.9421374830417335,
+      "input": "d9e36246009426a0aef27681586b9f16d2cd11c8d0835c0d837603dbb7165db1",
+      "retained": "66b59b1a8b7850556d206b0186e994da97346b47613dee61cce2f5e6f0e8dbc3",
+      "review": "0e17257beaeddf88aae29d8d9a12548e32ee2cf0089a871d30f6bdcab2f5abfb",
+      "selection": {
+        "MW": 17,
+        "file": "call04081.npz",
+        "index": 4081,
+        "sha": "32f9b45f4a76ef06b7923ad95f2e41c0abeb111527d46b0b5c6bc02c835be880",
+        "t": 16,
+        "trial": "16_9_4054"
+      },
+      "warning": [],
+      "worker": {
+        "library": "64c877d2230759fce97978ab51aa9dfbb8b806bbe6d591b4643aa454d9ab2219",
+        "parameters": "107c9e8eb28e4c7d4f56a0c30beab9eb5986a29e4aefa9a58cf26cf9def4fac7",
+        "qlk": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+        "script": "24489cc55272f2600e17bad77fb2117b29d29815b332ea8dac4cba20d948ec38",
+        "spectrum_driver": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770"
+      }
+    },
+    {
+      "at": 1797668837.4833715,
+      "changed_face": [],
+      "cold26": "e720383941b103a34cf05dbb8b2d58a0da1f2b289e4b1dc6be3b82af0a507358",
+      "diff": {
+        "efe_GB": 0.0,
+        "efi_GB": 0.0,
+        "pfe_GB": 0.0
+      },
+      "dt": 7.857039531052578,
+      "input": "404177cb9de5960a5055f78e583edcee0399c04698142763a185f05e15a88d36",
+      "retained": "e720383941b103a34cf05dbb8b2d58a0da1f2b289e4b1dc6be3b82af0a507358",
+      "review": "0e17257beaeddf88aae29d8d9a12548e32ee2cf0089a871d30f6bdcab2f5abfb",
+      "selection": {
+        "MW": 17,
+        "file": "call04207.npz",
+        "index": 4207,
+        "sha": "877321e1c55db127681e4bce9b8f81c3a1ad82f5da3a8e8b9cf887e1b5f28706",
+        "t": 18,
+        "trial": "18_9_4180"
+      },
+      "warning": [],
+      "worker": {
+        "library": "64c877d2230759fce97978ab51aa9dfbb8b806bbe6d591b4643aa454d9ab2219",
+        "parameters": "107c9e8eb28e4c7d4f56a0c30beab9eb5986a29e4aefa9a58cf26cf9def4fac7",
+        "qlk": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+        "script": "24489cc55272f2600e17bad77fb2117b29d29815b332ea8dac4cba20d948ec38",
+        "spectrum_driver": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770"
+      }
+    },
+    {
+      "at": 1797668845.5322962,
+      "changed_face": [],
+      "cold26": "7de130e4942dddc628e605906780d30d86275e0c0e50ce927c36ab702a3789a0",
+      "diff": {
+        "efe_GB": 0.0,
+        "efi_GB": 0.0,
+        "pfe_GB": 0.0
+      },
+      "dt": 7.971885706996545,
+      "input": "eebb9fcdb3aac38bce0c4ce8e397a79d9f90295bf062ba9d71bc78742028c699",
+      "retained": "7de130e4942dddc628e605906780d30d86275e0c0e50ce927c36ab702a3789a0",
+      "review": "0e17257beaeddf88aae29d8d9a12548e32ee2cf0089a871d30f6bdcab2f5abfb",
+      "selection": {
+        "MW": 17,
+        "file": "call04345.npz",
+        "index": 4345,
+        "sha": "08d27cc9ffa48b62f5528d02280723fba4517a0c81be0e88271065b95ce82981",
+        "t": 20,
+        "trial": "20_20_4285"
+      },
+      "warning": [],
+      "worker": {
+        "library": "64c877d2230759fce97978ab51aa9dfbb8b806bbe6d591b4643aa454d9ab2219",
+        "parameters": "107c9e8eb28e4c7d4f56a0c30beab9eb5986a29e4aefa9a58cf26cf9def4fac7",
+        "qlk": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+        "script": "24489cc55272f2600e17bad77fb2117b29d29815b332ea8dac4cba20d948ec38",
+        "spectrum_driver": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770"
+      }
+    },
+    {
+      "at": 1797668853.7160563,
+      "changed_face": [],
+      "cold26": "175dd7b9da105ff92e19ebd717b848794d2cf74ed66f32d761a5205cd2285e20",
+      "diff": {
+        "efe_GB": 0.0,
+        "efi_GB": 0.0,
+        "pfe_GB": 0.0
+      },
+      "dt": 8.045564918022137,
+      "input": "df51d66974a74ca0ec5afe619ca35a7b7a9642c042798e9af3ab3e05f789d3d8",
+      "retained": "175dd7b9da105ff92e19ebd717b848794d2cf74ed66f32d761a5205cd2285e20",
+      "review": "0e17257beaeddf88aae29d8d9a12548e32ee2cf0089a871d30f6bdcab2f5abfb",
+      "selection": {
+        "MW": 17,
+        "file": "call04504.npz",
+        "index": 4504,
+        "sha": "2f000b49ac7866748f9506bab53bcca4e3268a0ed94b303d6f3cf4b62122b612",
+        "t": 22,
+        "trial": "22_23_4435"
+      },
+      "warning": [],
+      "worker": {
+        "library": "64c877d2230759fce97978ab51aa9dfbb8b806bbe6d591b4643aa454d9ab2219",
+        "parameters": "107c9e8eb28e4c7d4f56a0c30beab9eb5986a29e4aefa9a58cf26cf9def4fac7",
+        "qlk": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+        "script": "24489cc55272f2600e17bad77fb2117b29d29815b332ea8dac4cba20d948ec38",
+        "spectrum_driver": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770"
+      }
+    },
+    {
+      "at": 1797668861.5200028,
+      "changed_face": [],
+      "cold26": "af4c89a0d01abf96036389f725e5bd9a49362e52c474e91c8be86a8ae613b623",
+      "diff": {
+        "efe_GB": 0.0,
+        "efi_GB": 0.0,
+        "pfe_GB": 0.0
+      },
+      "dt": 7.717284829996061,
+      "input": "922b3439a94e029ee6a84c8f1a71bf049a347c1ccc16cbe8849a396e2a310e26",
+      "retained": "af4c89a0d01abf96036389f725e5bd9a49362e52c474e91c8be86a8ae613b623",
+      "review": "0e17257beaeddf88aae29d8d9a12548e32ee2cf0089a871d30f6bdcab2f5abfb",
+      "selection": {
+        "MW": 17,
+        "file": "call04735.npz",
+        "index": 4735,
+        "sha": "db360b353ef077c027ab1960340a3253a7d189a105b7125e5fc8241639316bb1",
+        "t": 24,
+        "trial": "24_10_4705"
+      },
+      "warning": [],
+      "worker": {
+        "library": "64c877d2230759fce97978ab51aa9dfbb8b806bbe6d591b4643aa454d9ab2219",
+        "parameters": "107c9e8eb28e4c7d4f56a0c30beab9eb5986a29e4aefa9a58cf26cf9def4fac7",
+        "qlk": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+        "script": "24489cc55272f2600e17bad77fb2117b29d29815b332ea8dac4cba20d948ec38",
+        "spectrum_driver": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770"
+      }
+    },
+    {
+      "at": 1797668869.45947,
+      "changed_face": [],
+      "cold26": "22544768cdd1ddf2121bfbcf23839fe4d2370f474fad4fafd8aaf83e369e1c3f",
+      "diff": {
+        "efe_GB": 0.0,
+        "efi_GB": 0.0,
+        "pfe_GB": 0.0
+      },
+      "dt": 7.851859450980555,
+      "input": "6a189aa7c922c5eb6ad2c099e7d40264ee3288230c41a23a50e2e00baa8c1345",
+      "retained": "22544768cdd1ddf2121bfbcf23839fe4d2370f474fad4fafd8aaf83e369e1c3f",
+      "review": "0e17257beaeddf88aae29d8d9a12548e32ee2cf0089a871d30f6bdcab2f5abfb",
+      "selection": {
+        "MW": 17,
+        "file": "call04906.npz",
+        "index": 4906,
+        "sha": "82d190d4e4af352ca375956683e8a236976dd86e8ba7ebfdd39d40c0037b25ac",
+        "t": 26,
+        "trial": "26_9_4879"
+      },
+      "warning": [],
+      "worker": {
+        "library": "64c877d2230759fce97978ab51aa9dfbb8b806bbe6d591b4643aa454d9ab2219",
+        "parameters": "107c9e8eb28e4c7d4f56a0c30beab9eb5986a29e4aefa9a58cf26cf9def4fac7",
+        "qlk": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+        "script": "24489cc55272f2600e17bad77fb2117b29d29815b332ea8dac4cba20d948ec38",
+        "spectrum_driver": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770"
+      }
+    },
+    {
+      "at": 1797668877.2680967,
+      "changed_face": [],
+      "cold26": "85a84f741e635e502aed25b9d3e4c40996b501fcfb5d7a9ae4470898a8826dc9",
+      "diff": {
+        "efe_GB": 0.0,
+        "efi_GB": 0.0,
+        "pfe_GB": 0.0
+      },
+      "dt": 7.7304650350124575,
+      "input": "fba2b23a5df6949c2636091f1045e71d8b6f14eba8b0f8dffa57b0286c2ac693",
+      "retained": "85a84f741e635e502aed25b9d3e4c40996b501fcfb5d7a9ae4470898a8826dc9",
+      "review": "0e17257beaeddf88aae29d8d9a12548e32ee2cf0089a871d30f6bdcab2f5abfb",
+      "selection": {
+        "MW": 17,
+        "file": "call05029.npz",
+        "index": 5029,
+        "sha": "f9f121921be31d307d9a0b98803f1b4c9e376b5afdcb22c5a1e9238c0c32050c",
+        "t": 28,
+        "trial": "28_18_4975"
+      },
+      "warning": [],
+      "worker": {
+        "library": "64c877d2230759fce97978ab51aa9dfbb8b806bbe6d591b4643aa454d9ab2219",
+        "parameters": "107c9e8eb28e4c7d4f56a0c30beab9eb5986a29e4aefa9a58cf26cf9def4fac7",
+        "qlk": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+        "script": "24489cc55272f2600e17bad77fb2117b29d29815b332ea8dac4cba20d948ec38",
+        "spectrum_driver": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770"
+      }
+    },
+    {
+      "at": 1797668885.3947837,
+      "changed_face": [],
+      "cold26": "02429826c2f79561e5db1717423c4c355d419fe884d60183bfb7fdac39467748",
+      "diff": {
+        "efe_GB": 0.0,
+        "efi_GB": 0.0,
+        "pfe_GB": 0.0
+      },
+      "dt": 7.997132029035129,
+      "input": "e1612011c9f3690018b190d6cc5d1b8b5828b2a54afaa2e2d707189a326d7ce4",
+      "retained": "02429826c2f79561e5db1717423c4c355d419fe884d60183bfb7fdac39467748",
+      "review": "0e17257beaeddf88aae29d8d9a12548e32ee2cf0089a871d30f6bdcab2f5abfb",
+      "selection": {
+        "MW": 17,
+        "file": "call05122.npz",
+        "index": 5122,
+        "sha": "8e37a03cbb236161344a0a219a92b9799f66bab24b90e5f3e63b6b6741af56c9",
+        "t": 30,
+        "trial": "30_6_5104"
+      },
+      "warning": [],
+      "worker": {
+        "library": "64c877d2230759fce97978ab51aa9dfbb8b806bbe6d591b4643aa454d9ab2219",
+        "parameters": "107c9e8eb28e4c7d4f56a0c30beab9eb5986a29e4aefa9a58cf26cf9def4fac7",
+        "qlk": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+        "script": "24489cc55272f2600e17bad77fb2117b29d29815b332ea8dac4cba20d948ec38",
+        "spectrum_driver": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770"
+      }
+    },
+    {
+      "at": 1797668893.7497978,
+      "changed_face": [],
+      "cold26": "28dc75a5629bb86b614a530d7402de79deb782b6f7b17efeee08b85664b7ace9",
+      "diff": {
+        "efe_GB": 0.0,
+        "efi_GB": 0.0,
+        "pfe_GB": 0.0
+      },
+      "dt": 8.272527479974087,
+      "input": "c012f3f5c75040ce95586b2dd72e3743fc88a6227833fb8b4bf58e431ea3967a",
+      "retained": "28dc75a5629bb86b614a530d7402de79deb782b6f7b17efeee08b85664b7ace9",
+      "review": "0e17257beaeddf88aae29d8d9a12548e32ee2cf0089a871d30f6bdcab2f5abfb",
+      "selection": {
+        "MW": 17,
+        "file": "call05236.npz",
+        "index": 5236,
+        "sha": "5fde2d7f3ee805d6a8ddc7c82460a6eb6c3e6e5626ac708698b465e79d10a322",
+        "t": 32,
+        "trial": "32_6_5218"
+      },
+      "warning": [],
+      "worker": {
+        "library": "64c877d2230759fce97978ab51aa9dfbb8b806bbe6d591b4643aa454d9ab2219",
+        "parameters": "107c9e8eb28e4c7d4f56a0c30beab9eb5986a29e4aefa9a58cf26cf9def4fac7",
+        "qlk": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+        "script": "24489cc55272f2600e17bad77fb2117b29d29815b332ea8dac4cba20d948ec38",
+        "spectrum_driver": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770"
+      }
+    },
+    {
+      "at": 1797668901.429884,
+      "changed_face": [],
+      "cold26": "8d2e6ca6f86b188745e02e029048ece250617eb15f10123ad55aafa6ccb799a7",
+      "diff": {
+        "efe_GB": 0.0,
+        "efi_GB": 0.0,
+        "pfe_GB": 0.0
+      },
+      "dt": 7.5962468719808385,
+      "input": "5f9ab683eaecaabe2b81857c4684d80bc8d357d3190d9be28a7e5af4afece18b",
+      "retained": "8d2e6ca6f86b188745e02e029048ece250617eb15f10123ad55aafa6ccb799a7",
+      "review": "0e17257beaeddf88aae29d8d9a12548e32ee2cf0089a871d30f6bdcab2f5abfb",
+      "selection": {
+        "MW": 17,
+        "file": "call05302.npz",
+        "index": 5302,
+        "sha": "087aba30ffd6707927e82cb429fa21c4c26db22d3299a903cb19514a17a08713",
+        "t": 34,
+        "trial": "34_10_5272"
+      },
+      "warning": [],
+      "worker": {
+        "library": "64c877d2230759fce97978ab51aa9dfbb8b806bbe6d591b4643aa454d9ab2219",
+        "parameters": "107c9e8eb28e4c7d4f56a0c30beab9eb5986a29e4aefa9a58cf26cf9def4fac7",
+        "qlk": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+        "script": "24489cc55272f2600e17bad77fb2117b29d29815b332ea8dac4cba20d948ec38",
+        "spectrum_driver": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770"
+      }
+    },
+    {
+      "at": 1797668908.8591156,
+      "changed_face": [],
+      "cold26": "f2228a7ce3f8dc0ee03333db4377fec1289760eb863b3f136d1db57b304d0a57",
+      "diff": {
+        "efe_GB": 0.0,
+        "efi_GB": 0.0,
+        "pfe_GB": 0.0
+      },
+      "dt": 7.22214771801373,
+      "input": "95b3af0480446269237a8bd788a154ebcd444580500e818d4927325af44f3492",
+      "retained": "f2228a7ce3f8dc0ee03333db4377fec1289760eb863b3f136d1db57b304d0a57",
+      "review": "0e17257beaeddf88aae29d8d9a12548e32ee2cf0089a871d30f6bdcab2f5abfb",
+      "selection": {
+        "MW": 17,
+        "file": "call05350.npz",
+        "index": 5350,
+        "sha": "669708dd2d053bddd0382a3ce1bdb1545818f1215085ec80aefb8d21d977e247",
+        "t": 36,
+        "trial": "36_8_5326"
+      },
+      "warning": [],
+      "worker": {
+        "library": "64c877d2230759fce97978ab51aa9dfbb8b806bbe6d591b4643aa454d9ab2219",
+        "parameters": "107c9e8eb28e4c7d4f56a0c30beab9eb5986a29e4aefa9a58cf26cf9def4fac7",
+        "qlk": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+        "script": "24489cc55272f2600e17bad77fb2117b29d29815b332ea8dac4cba20d948ec38",
+        "spectrum_driver": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770"
+      }
+    },
+    {
+      "at": 1797668916.137643,
+      "changed_face": [],
+      "cold26": "5d401bc2bfa67f7bef03e957af732470155757088bdb7a7c74cadc4dd2c3eb4f",
+      "diff": {
+        "efe_GB": 0.0,
+        "efi_GB": 0.0,
+        "pfe_GB": 0.0
+      },
+      "dt": 7.19181633903645,
+      "input": "d324f2de43705172c58f0695863ff7a05e2fd9122a5664f4dc82edb5219af034",
+      "retained": "5d401bc2bfa67f7bef03e957af732470155757088bdb7a7c74cadc4dd2c3eb4f",
+      "review": "0e17257beaeddf88aae29d8d9a12548e32ee2cf0089a871d30f6bdcab2f5abfb",
+      "selection": {
+        "MW": 17,
+        "file": "call05407.npz",
+        "index": 5407,
+        "sha": "854c7a82955bc67c189785122c1970ad94f50082fb921431707ac4711d895c05",
+        "t": 38,
+        "trial": "38_10_5377"
+      },
+      "warning": [],
+      "worker": {
+        "library": "64c877d2230759fce97978ab51aa9dfbb8b806bbe6d591b4643aa454d9ab2219",
+        "parameters": "107c9e8eb28e4c7d4f56a0c30beab9eb5986a29e4aefa9a58cf26cf9def4fac7",
+        "qlk": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+        "script": "24489cc55272f2600e17bad77fb2117b29d29815b332ea8dac4cba20d948ec38",
+        "spectrum_driver": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770"
+      }
+    },
+    {
+      "at": 1797668923.5506134,
+      "changed_face": [],
+      "cold26": "2fd6d618f893d8ccf7e4eef320a64f3b26dc760fc6eff0bb3aa8ae3623011601",
+      "diff": {
+        "efe_GB": 0.0,
+        "efi_GB": 0.0,
+        "pfe_GB": 0.0
+      },
+      "dt": 7.2778497820254415,
+      "input": "aa5fa4620779ec026097384c518809a751a2c6562079401d829a32a833b4f9b6",
+      "retained": "2fd6d618f893d8ccf7e4eef320a64f3b26dc760fc6eff0bb3aa8ae3623011601",
+      "review": "0e17257beaeddf88aae29d8d9a12548e32ee2cf0089a871d30f6bdcab2f5abfb",
+      "selection": {
+        "MW": 17,
+        "file": "call05518.npz",
+        "index": 5518,
+        "sha": "ceb9383ef1bc2cdf1764c57bf7e459406f881a8d77e2901c8ea487a4401daab0",
+        "t": 40,
+        "trial": "40_10_5488"
+      },
+      "warning": [],
+      "worker": {
+        "library": "64c877d2230759fce97978ab51aa9dfbb8b806bbe6d591b4643aa454d9ab2219",
+        "parameters": "107c9e8eb28e4c7d4f56a0c30beab9eb5986a29e4aefa9a58cf26cf9def4fac7",
+        "qlk": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+        "script": "24489cc55272f2600e17bad77fb2117b29d29815b332ea8dac4cba20d948ec38",
+        "spectrum_driver": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770"
+      }
+    },
+    {
+      "at": 1797668931.093052,
+      "changed_face": [
+        10
+      ],
+      "cold26": "076083ab816d30e488fd2cfe2e850c0798e3c6758318336149c2b67a79713628",
+      "diff": {
+        "efe_GB": 0.6372590000000002,
+        "efi_GB": 0.7937430000000001,
+        "pfe_GB": 0.010801290000000005
+      },
+      "dt": 7.455827868019696,
+      "input": "88227e1e2a8c689fb6c1e9a53e881acf1982136637265d54fbf92d65c350f2b8",
+      "retained": "a2ce0c3fba60d18d6e076f0c6d351aefdfc1e0f06e81c51d3b66c0bf49b1d188",
+      "review": "0e17257beaeddf88aae29d8d9a12548e32ee2cf0089a871d30f6bdcab2f5abfb",
+      "selection": {
+        "MW": 17,
+        "file": "call05611.npz",
+        "index": 5611,
+        "sha": "910855105f68a49b6c8453e403bac7f86ab506f0d0c58a8be48215766a45263f",
+        "t": 42,
+        "trial": "42_6_5593"
+      },
+      "warning": [],
+      "worker": {
+        "library": "64c877d2230759fce97978ab51aa9dfbb8b806bbe6d591b4643aa454d9ab2219",
+        "parameters": "107c9e8eb28e4c7d4f56a0c30beab9eb5986a29e4aefa9a58cf26cf9def4fac7",
+        "qlk": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+        "script": "24489cc55272f2600e17bad77fb2117b29d29815b332ea8dac4cba20d948ec38",
+        "spectrum_driver": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770"
+      }
+    },
+    {
+      "at": 1797668938.3977184,
+      "changed_face": [],
+      "cold26": "32814ee5b0da6fc42487b160bd5ef828b06207c48196a5ddd797cbec4639b844",
+      "diff": {
+        "efe_GB": 0.0,
+        "efi_GB": 0.0,
+        "pfe_GB": 0.0
+      },
+      "dt": 7.220071444986388,
+      "input": "7ca2eacbd643ae59ce42781ea3e03d8fc1d2d5c191754e7dd286ea9c27ef53e1",
+      "retained": "32814ee5b0da6fc42487b160bd5ef828b06207c48196a5ddd797cbec4639b844",
+      "review": "0e17257beaeddf88aae29d8d9a12548e32ee2cf0089a871d30f6bdcab2f5abfb",
+      "selection": {
+        "MW": 17,
+        "file": "call05677.npz",
+        "index": 5677,
+        "sha": "d42754d5e9e6e05eb7332d95aaa26c6331f1dea41c72b16ff4ddabeb573f1945",
+        "t": 44,
+        "trial": "44_11_5644"
+      },
+      "warning": [],
+      "worker": {
+        "library": "64c877d2230759fce97978ab51aa9dfbb8b806bbe6d591b4643aa454d9ab2219",
+        "parameters": "107c9e8eb28e4c7d4f56a0c30beab9eb5986a29e4aefa9a58cf26cf9def4fac7",
+        "qlk": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+        "script": "24489cc55272f2600e17bad77fb2117b29d29815b332ea8dac4cba20d948ec38",
+        "spectrum_driver": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770"
+      }
+    },
+    {
+      "at": 1797668945.7255237,
+      "changed_face": [],
+      "cold26": "91e879b8566d9c42572fea9fa831eae565b792abd93e56cd1e50bf541996ae25",
+      "diff": {
+        "efe_GB": 0.0,
+        "efi_GB": 0.0,
+        "pfe_GB": 0.0
+      },
+      "dt": 7.245253950997721,
+      "input": "7894c23f37d4a0462032610736e3e69848a9db43ee57ed59772ea87ddc6d9d2e",
+      "retained": "91e879b8566d9c42572fea9fa831eae565b792abd93e56cd1e50bf541996ae25",
+      "review": "0e17257beaeddf88aae29d8d9a12548e32ee2cf0089a871d30f6bdcab2f5abfb",
+      "selection": {
+        "MW": 17,
+        "file": "call05770.npz",
+        "index": 5770,
+        "sha": "b35ed332a41f51af27f22efb637a1883ba7a88bcf786762db981bcb293080c60",
+        "t": 46,
+        "trial": "46_17_5719"
+      },
+      "warning": [],
+      "worker": {
+        "library": "64c877d2230759fce97978ab51aa9dfbb8b806bbe6d591b4643aa454d9ab2219",
+        "parameters": "107c9e8eb28e4c7d4f56a0c30beab9eb5986a29e4aefa9a58cf26cf9def4fac7",
+        "qlk": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+        "script": "24489cc55272f2600e17bad77fb2117b29d29815b332ea8dac4cba20d948ec38",
+        "spectrum_driver": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770"
+      }
+    },
+    {
+      "at": 1797668953.0154014,
+      "changed_face": [],
+      "cold26": "33ab3fec08907ba4b6e6a3de1dcf1d411e36a4793ac60647964b9e00392760a4",
+      "diff": {
+        "efe_GB": 0.0,
+        "efi_GB": 0.0,
+        "pfe_GB": 0.0
+      },
+      "dt": 7.15582170302514,
+      "input": "06c6d8ace4abb952ffdfe3ece3986acaf1f122f57def43f13df163774dfadecd",
+      "retained": "33ab3fec08907ba4b6e6a3de1dcf1d411e36a4793ac60647964b9e00392760a4",
+      "review": "0e17257beaeddf88aae29d8d9a12548e32ee2cf0089a871d30f6bdcab2f5abfb",
+      "selection": {
+        "MW": 17,
+        "file": "call06760.npz",
+        "index": 6760,
+        "sha": "139020a08884b5ccce5e8fad11a2cb37c78532fb0ff138916b636eba22f67f07",
+        "t": 48,
+        "trial": "48_10_6730"
+      },
+      "warning": [],
+      "worker": {
+        "library": "64c877d2230759fce97978ab51aa9dfbb8b806bbe6d591b4643aa454d9ab2219",
+        "parameters": "107c9e8eb28e4c7d4f56a0c30beab9eb5986a29e4aefa9a58cf26cf9def4fac7",
+        "qlk": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+        "script": "24489cc55272f2600e17bad77fb2117b29d29815b332ea8dac4cba20d948ec38",
+        "spectrum_driver": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770"
+      }
+    },
+    {
+      "at": 1797668960.181593,
+      "changed_face": [],
+      "cold26": "41105b64026f7dd2383f3d91ddcdf18afade65eacdc2fc24d0348efe82cf6b96",
+      "diff": {
+        "efe_GB": 0.0,
+        "efi_GB": 0.0,
+        "pfe_GB": 0.0
+      },
+      "dt": 7.03158299200004,
+      "input": "7216fbcbb8be60e085d2506f76c2a361494403e08ba0be79d68301907512a079",
+      "retained": "41105b64026f7dd2383f3d91ddcdf18afade65eacdc2fc24d0348efe82cf6b96",
+      "review": "0e17257beaeddf88aae29d8d9a12548e32ee2cf0089a871d30f6bdcab2f5abfb",
+      "selection": {
+        "MW": 17,
+        "file": "call07243.npz",
+        "index": 7243,
+        "sha": "d80b82b59ca4643856542db98f5575cd41eaa2e70eed7b14f77b4b113c17faf6",
+        "t": 50,
+        "trial": "50_10_7213"
+      },
+      "warning": [],
+      "worker": {
+        "library": "64c877d2230759fce97978ab51aa9dfbb8b806bbe6d591b4643aa454d9ab2219",
+        "parameters": "107c9e8eb28e4c7d4f56a0c30beab9eb5986a29e4aefa9a58cf26cf9def4fac7",
+        "qlk": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+        "script": "24489cc55272f2600e17bad77fb2117b29d29815b332ea8dac4cba20d948ec38",
+        "spectrum_driver": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770"
+      }
+    },
+    {
+      "at": 1797668967.6684587,
+      "changed_face": [],
+      "cold26": "3d617afccd61870179aff152aec80eae44243ee3c1ea079208039af076e7cdce",
+      "diff": {
+        "efe_GB": 0.0,
+        "efi_GB": 0.0,
+        "pfe_GB": 0.0
+      },
+      "dt": 7.406659405969549,
+      "input": "f2298963b081e176146fdcc7af8004a933ec9d79c2d8bd8fec1aae9350c52462",
+      "retained": "3d617afccd61870179aff152aec80eae44243ee3c1ea079208039af076e7cdce",
+      "review": "0e17257beaeddf88aae29d8d9a12548e32ee2cf0089a871d30f6bdcab2f5abfb",
+      "selection": {
+        "MW": 17,
+        "file": "call07636.npz",
+        "index": 7636,
+        "sha": "f47d15c6465f5e35d8af312a0ae4eb98438be0c3154467b22d12e6208b11d90c",
+        "t": 52,
+        "trial": "52_17_7585"
+      },
+      "warning": [],
+      "worker": {
+        "library": "64c877d2230759fce97978ab51aa9dfbb8b806bbe6d591b4643aa454d9ab2219",
+        "parameters": "107c9e8eb28e4c7d4f56a0c30beab9eb5986a29e4aefa9a58cf26cf9def4fac7",
+        "qlk": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+        "script": "24489cc55272f2600e17bad77fb2117b29d29815b332ea8dac4cba20d948ec38",
+        "spectrum_driver": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770"
+      }
+    },
+    {
+      "at": 1797668974.8677452,
+      "changed_face": [],
+      "cold26": "14a9f71e964054b91a6e4a74ca8e40a2d35f01927f87bdc7a8f27245fb9cf6f6",
+      "diff": {
+        "efe_GB": 0.0,
+        "efi_GB": 0.0,
+        "pfe_GB": 0.0
+      },
+      "dt": 7.06501544296043,
+      "input": "856a2639cf4a2762100979adf884c5cfb155334a092c3b24b52a961f42358c57",
+      "retained": "14a9f71e964054b91a6e4a74ca8e40a2d35f01927f87bdc7a8f27245fb9cf6f6",
+      "review": "0e17257beaeddf88aae29d8d9a12548e32ee2cf0089a871d30f6bdcab2f5abfb",
+      "selection": {
+        "MW": 17,
+        "file": "call08008.npz",
+        "index": 8008,
+        "sha": "58ac238cca325f223023a14a1235ffb05d836dfedba2c06158bc2c7417563857",
+        "t": 54,
+        "trial": "54_8_7984"
+      },
+      "warning": [],
+      "worker": {
+        "library": "64c877d2230759fce97978ab51aa9dfbb8b806bbe6d591b4643aa454d9ab2219",
+        "parameters": "107c9e8eb28e4c7d4f56a0c30beab9eb5986a29e4aefa9a58cf26cf9def4fac7",
+        "qlk": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+        "script": "24489cc55272f2600e17bad77fb2117b29d29815b332ea8dac4cba20d948ec38",
+        "spectrum_driver": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770"
+      }
+    },
+    {
+      "at": 1797668981.794924,
+      "changed_face": [],
+      "cold26": "6a8f8127b70e37f8a911e2b908ce8d7263e3f86dbee3fa266a36c7625a1f93a9",
+      "diff": {
+        "efe_GB": 0.0,
+        "efi_GB": 0.0,
+        "pfe_GB": 0.0
+      },
+      "dt": 6.846593575028237,
+      "input": "26859388cff5593b1a079f06c66f3da1c7c3df68203d0397f1b251923aa89f91",
+      "retained": "6a8f8127b70e37f8a911e2b908ce8d7263e3f86dbee3fa266a36c7625a1f93a9",
+      "review": "0e17257beaeddf88aae29d8d9a12548e32ee2cf0089a871d30f6bdcab2f5abfb",
+      "selection": {
+        "MW": 17,
+        "file": "call08359.npz",
+        "index": 8359,
+        "sha": "8811bb195d8ada8252aaa5bbe4eb6d3d3707c6f7fbf7ddc01f072f8b71af128c",
+        "t": 56,
+        "trial": "56_13_8320"
+      },
+      "warning": [],
+      "worker": {
+        "library": "64c877d2230759fce97978ab51aa9dfbb8b806bbe6d591b4643aa454d9ab2219",
+        "parameters": "107c9e8eb28e4c7d4f56a0c30beab9eb5986a29e4aefa9a58cf26cf9def4fac7",
+        "qlk": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+        "script": "24489cc55272f2600e17bad77fb2117b29d29815b332ea8dac4cba20d948ec38",
+        "spectrum_driver": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770"
+      }
+    },
+    {
+      "at": 1797668988.8513055,
+      "changed_face": [],
+      "cold26": "f4b6802ee9ca661950df2d908fce91551543f3d098f3abbb78678dbc280d3fab",
+      "diff": {
+        "efe_GB": 0.0,
+        "efi_GB": 0.0,
+        "pfe_GB": 0.0
+      },
+      "dt": 6.9781303069903515,
+      "input": "ecdba8717f90e5cc14fe76346c50709a5a82b3d7e0b8a2fe30d8eb8cb3b2af47",
+      "retained": "f4b6802ee9ca661950df2d908fce91551543f3d098f3abbb78678dbc280d3fab",
+      "review": "0e17257beaeddf88aae29d8d9a12548e32ee2cf0089a871d30f6bdcab2f5abfb",
+      "selection": {
+        "MW": 17,
+        "file": "call08854.npz",
+        "index": 8854,
+        "sha": "ff289417b539424d5985eb862fa1b0ee756e9fd9fac1af42c044b2602b419d48",
+        "t": 58,
+        "trial": "58_9_8827"
+      },
+      "warning": [],
+      "worker": {
+        "library": "64c877d2230759fce97978ab51aa9dfbb8b806bbe6d591b4643aa454d9ab2219",
+        "parameters": "107c9e8eb28e4c7d4f56a0c30beab9eb5986a29e4aefa9a58cf26cf9def4fac7",
+        "qlk": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+        "script": "24489cc55272f2600e17bad77fb2117b29d29815b332ea8dac4cba20d948ec38",
+        "spectrum_driver": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770"
+      }
+    },
+    {
+      "at": 1797668995.8637917,
+      "changed_face": [],
+      "cold26": "f51f87ec0c78e7fb7c8da93b7c9187df80c73c2cfa097885c60d3970aecdbd3d",
+      "diff": {
+        "efe_GB": 0.0,
+        "efi_GB": 0.0,
+        "pfe_GB": 0.0
+      },
+      "dt": 6.933213403972331,
+      "input": "e489fb241a3a0e458aa1b3f7c0d53793cdf99d3754c1a05883934db51316c241",
+      "retained": "f51f87ec0c78e7fb7c8da93b7c9187df80c73c2cfa097885c60d3970aecdbd3d",
+      "review": "0e17257beaeddf88aae29d8d9a12548e32ee2cf0089a871d30f6bdcab2f5abfb",
+      "selection": {
+        "MW": 17,
+        "file": "call09256.npz",
+        "index": 9256,
+        "sha": "5aa2c9a96e65c568cc2064e8bfc93ae6805b07e1b8e1e8c66418eb61e0ea80fa",
+        "t": 60,
+        "trial": "60_10_9226"
+      },
+      "warning": [],
+      "worker": {
+        "library": "64c877d2230759fce97978ab51aa9dfbb8b806bbe6d591b4643aa454d9ab2219",
+        "parameters": "107c9e8eb28e4c7d4f56a0c30beab9eb5986a29e4aefa9a58cf26cf9def4fac7",
+        "qlk": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+        "script": "24489cc55272f2600e17bad77fb2117b29d29815b332ea8dac4cba20d948ec38",
+        "spectrum_driver": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770"
+      }
+    },
+    {
+      "at": 1797669003.2583065,
+      "changed_face": [],
+      "cold26": "a2bbfd1f7bdb73206475bfee5655a834c50c27d5d7b8094486662c6777e8a9fd",
+      "diff": {
+        "efe_GB": 0.0,
+        "efi_GB": 0.0,
+        "pfe_GB": 0.0
+      },
+      "dt": 7.306888037011959,
+      "input": "1eab97c2814d4886b186a43222866e7c01f073793183b63ed052f8e5fac2346c",
+      "retained": "a2bbfd1f7bdb73206475bfee5655a834c50c27d5d7b8094486662c6777e8a9fd",
+      "review": "0e17257beaeddf88aae29d8d9a12548e32ee2cf0089a871d30f6bdcab2f5abfb",
+      "selection": {
+        "MW": 17,
+        "file": "call09625.npz",
+        "index": 9625,
+        "sha": "f3d0c92e2b42f33594b64c536a06cb4580ec0aca6b61ab1d258e05b4a8dbbd55",
+        "t": 62,
+        "trial": "62_7_9604"
+      },
+      "warning": [],
+      "worker": {
+        "library": "64c877d2230759fce97978ab51aa9dfbb8b806bbe6d591b4643aa454d9ab2219",
+        "parameters": "107c9e8eb28e4c7d4f56a0c30beab9eb5986a29e4aefa9a58cf26cf9def4fac7",
+        "qlk": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+        "script": "24489cc55272f2600e17bad77fb2117b29d29815b332ea8dac4cba20d948ec38",
+        "spectrum_driver": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770"
+      }
+    },
+    {
+      "at": 1797752286.9763584,
+      "changed_face": [],
+      "cold26": "eeaa38f3beebe9195ad8d62e47fef8a986472f489a97dc1a0a9e027a252faa9d",
+      "diff": {
+        "efe_GB": 0.0,
+        "efi_GB": 0.0,
+        "pfe_GB": 0.0
+      },
+      "dt": 7.010138811543584,
+      "input": "604528d890c49a153cfadb4d9978e36e0bce8c54b2790fcf16c5e89807bda122",
+      "retained": "eeaa38f3beebe9195ad8d62e47fef8a986472f489a97dc1a0a9e027a252faa9d",
+      "review": "0e17257beaeddf88aae29d8d9a12548e32ee2cf0089a871d30f6bdcab2f5abfb",
+      "selection": {
+        "MW": 17,
+        "file": "call10442.npz",
+        "index": 10442,
+        "sha": "d8d82cbb25ba76116e1fce2d7b1c5b688f5ca21237c741bab00671ec636feece",
+        "t": 64,
+        "trial": "64_8_10416"
+      },
+      "warning": [],
+      "worker": {
+        "library": "64c877d2230759fce97978ab51aa9dfbb8b806bbe6d591b4643aa454d9ab2219",
+        "parameters": "107c9e8eb28e4c7d4f56a0c30beab9eb5986a29e4aefa9a58cf26cf9def4fac7",
+        "qlk": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+        "script": "24489cc55272f2600e17bad77fb2117b29d29815b332ea8dac4cba20d948ec38",
+        "spectrum_driver": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770"
+      }
+    },
+    {
+      "at": 1797752293.9373655,
+      "changed_face": [],
+      "cold26": "50937f5ea3ede34f1bf451bf9f6a1e29476457657e0eaac4360b24d2fd9811de",
+      "diff": {
+        "efe_GB": 0.0,
+        "efi_GB": 0.0,
+        "pfe_GB": 0.0
+      },
+      "dt": 6.848711749538779,
+      "input": "79ba75ecc4aaa3da0f77399258c1758a8edb4f5bbacda3617219e201fbae573c",
+      "retained": "50937f5ea3ede34f1bf451bf9f6a1e29476457657e0eaac4360b24d2fd9811de",
+      "review": "0e17257beaeddf88aae29d8d9a12548e32ee2cf0089a871d30f6bdcab2f5abfb",
+      "selection": {
+        "MW": 17,
+        "file": "call10631.npz",
+        "index": 10631,
+        "sha": "0c1427fe570745dff8d68216f5b720b65840707096a4764770044ece70c0bd98",
+        "t": 66,
+        "trial": "66_8_10607"
+      },
+      "warning": [],
+      "worker": {
+        "library": "64c877d2230759fce97978ab51aa9dfbb8b806bbe6d591b4643aa454d9ab2219",
+        "parameters": "107c9e8eb28e4c7d4f56a0c30beab9eb5986a29e4aefa9a58cf26cf9def4fac7",
+        "qlk": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+        "script": "24489cc55272f2600e17bad77fb2117b29d29815b332ea8dac4cba20d948ec38",
+        "spectrum_driver": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770"
+      }
+    },
+    {
+      "at": 1797752301.0505137,
+      "changed_face": [
+        11
+      ],
+      "cold26": "c14fbd77c5c9d4ae804b6d3980c2fb7ac3ce3f913196c43b88d0799fcd32ac16",
+      "diff": {
+        "efe_GB": 0.4215209999999998,
+        "efi_GB": 1.451644,
+        "pfe_GB": 0.017954290999999997
+      },
+      "dt": 7.00590630248189,
+      "input": "3345f3fd0fecf5638d1244d9934578ba6911a9285b6429a33eac242cdeca0403",
+      "retained": "c8545d20d2b1abf02bdca8defdcec43a4b4c8eb14565d50c14debea561d47f02",
+      "review": "0e17257beaeddf88aae29d8d9a12548e32ee2cf0089a871d30f6bdcab2f5abfb",
+      "selection": {
+        "MW": 17,
+        "file": "call11210.npz",
+        "index": 11210,
+        "sha": "f9f1dd63f052dda02ba4ecfcf341e5e97efd358e85743018a6310cda52c07acd",
+        "t": 68,
+        "trial": "68_12_11174"
+      },
+      "warning": [],
+      "worker": {
+        "library": "64c877d2230759fce97978ab51aa9dfbb8b806bbe6d591b4643aa454d9ab2219",
+        "parameters": "107c9e8eb28e4c7d4f56a0c30beab9eb5986a29e4aefa9a58cf26cf9def4fac7",
+        "qlk": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+        "script": "24489cc55272f2600e17bad77fb2117b29d29815b332ea8dac4cba20d948ec38",
+        "spectrum_driver": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770"
+      }
+    },
+    {
+      "at": 1797752308.0916004,
+      "changed_face": [],
+      "cold26": "d48029ff49972794da17c3d9d838c5ee570f3b10229ba50ed1cdbc2c5e893148",
+      "diff": {
+        "efe_GB": 0.0,
+        "efi_GB": 0.0,
+        "pfe_GB": 0.0
+      },
+      "dt": 6.933473462238908,
+      "input": "24fef294dd5ae15ef3b58a578850d20ea7fa65cc6a6499b0f3ea8d243787c5b2",
+      "retained": "d48029ff49972794da17c3d9d838c5ee570f3b10229ba50ed1cdbc2c5e893148",
+      "review": "0e17257beaeddf88aae29d8d9a12548e32ee2cf0089a871d30f6bdcab2f5abfb",
+      "selection": {
+        "MW": 17,
+        "file": "call11786.npz",
+        "index": 11786,
+        "sha": "aaaa31e8a6eb9bec6f5dc6abee308bf3e2eabf39b17e3754e33bd4db8b2344a2",
+        "t": 70,
+        "trial": "70_12_11750"
+      },
+      "warning": [],
+      "worker": {
+        "library": "64c877d2230759fce97978ab51aa9dfbb8b806bbe6d591b4643aa454d9ab2219",
+        "parameters": "107c9e8eb28e4c7d4f56a0c30beab9eb5986a29e4aefa9a58cf26cf9def4fac7",
+        "qlk": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+        "script": "24489cc55272f2600e17bad77fb2117b29d29815b332ea8dac4cba20d948ec38",
+        "spectrum_driver": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770"
+      }
+    },
+    {
+      "at": 1797752314.9841797,
+      "changed_face": [],
+      "cold26": "08b1a6275db88885f85dbfaa618b5e9cb550a09b197e4ced9a1eccdbf70251d7",
+      "diff": {
+        "efe_GB": 0.0,
+        "efi_GB": 0.0,
+        "pfe_GB": 0.0
+      },
+      "dt": 6.7357733231037855,
+      "input": "e4885dbab0c89dc54c8dbf6ae8becd6b9a5f934f5ca40adc691f22623aa3fe78",
+      "retained": "08b1a6275db88885f85dbfaa618b5e9cb550a09b197e4ced9a1eccdbf70251d7",
+      "review": "0e17257beaeddf88aae29d8d9a12548e32ee2cf0089a871d30f6bdcab2f5abfb",
+      "selection": {
+        "MW": 17,
+        "file": "call12374.npz",
+        "index": 12374,
+        "sha": "795b472385b9265c5e674ed32503d7f624848081cf161fab9deaf106059d5d2c",
+        "t": 72,
+        "trial": "72_12_12338"
+      },
+      "warning": [],
+      "worker": {
+        "library": "64c877d2230759fce97978ab51aa9dfbb8b806bbe6d591b4643aa454d9ab2219",
+        "parameters": "107c9e8eb28e4c7d4f56a0c30beab9eb5986a29e4aefa9a58cf26cf9def4fac7",
+        "qlk": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+        "script": "24489cc55272f2600e17bad77fb2117b29d29815b332ea8dac4cba20d948ec38",
+        "spectrum_driver": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770"
+      }
+    },
+    {
+      "at": 1797752321.9725895,
+      "changed_face": [],
+      "cold26": "552feb079ab488e416e257e804f048a29a9e280092ee146e068adb6108d4be26",
+      "diff": {
+        "efe_GB": 0.0,
+        "efi_GB": 0.0,
+        "pfe_GB": 0.0
+      },
+      "dt": 6.835747811943293,
+      "input": "f90bbaf0890f7c8879fbec8c4b970738f31be6b9017ac047429552460df5a471",
+      "retained": "552feb079ab488e416e257e804f048a29a9e280092ee146e068adb6108d4be26",
+      "review": "0e17257beaeddf88aae29d8d9a12548e32ee2cf0089a871d30f6bdcab2f5abfb",
+      "selection": {
+        "MW": 17,
+        "file": "call13001.npz",
+        "index": 13001,
+        "sha": "5c08f418e801e3b28aa6ecc3b275dde87b28bc924e66abfb7234507cc17b42bf",
+        "t": 74,
+        "trial": "74_8_12977"
+      },
+      "warning": [],
+      "worker": {
+        "library": "64c877d2230759fce97978ab51aa9dfbb8b806bbe6d591b4643aa454d9ab2219",
+        "parameters": "107c9e8eb28e4c7d4f56a0c30beab9eb5986a29e4aefa9a58cf26cf9def4fac7",
+        "qlk": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+        "script": "24489cc55272f2600e17bad77fb2117b29d29815b332ea8dac4cba20d948ec38",
+        "spectrum_driver": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770"
+      }
+    },
+    {
+      "at": 1797752329.0652945,
+      "changed_face": [],
+      "cold26": "8856236a3209168a28f111a4616350cdd7ca4ba405fe7bcbaef04a78ef86984f",
+      "diff": {
+        "efe_GB": 0.0,
+        "efi_GB": 0.0,
+        "pfe_GB": 0.0
+      },
+      "dt": 6.9418629594147205,
+      "input": "473b1e0c1aa52f7a03890bcc10ea2224a5d1cd1b2de2722c7cabeacb1e1f66c5",
+      "retained": "8856236a3209168a28f111a4616350cdd7ca4ba405fe7bcbaef04a78ef86984f",
+      "review": "0e17257beaeddf88aae29d8d9a12548e32ee2cf0089a871d30f6bdcab2f5abfb",
+      "selection": {
+        "MW": 17,
+        "file": "call13769.npz",
+        "index": 13769,
+        "sha": "ed67c0fa9386fcc23f685d7cc5a989625a199781a292efa48827b1be8e265115",
+        "t": 76,
+        "trial": "76_8_13745"
+      },
+      "warning": [],
+      "worker": {
+        "library": "64c877d2230759fce97978ab51aa9dfbb8b806bbe6d591b4643aa454d9ab2219",
+        "parameters": "107c9e8eb28e4c7d4f56a0c30beab9eb5986a29e4aefa9a58cf26cf9def4fac7",
+        "qlk": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+        "script": "24489cc55272f2600e17bad77fb2117b29d29815b332ea8dac4cba20d948ec38",
+        "spectrum_driver": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770"
+      }
+    },
+    {
+      "at": 1797752335.9508157,
+      "changed_face": [],
+      "cold26": "dad656a112a0ad00409317f35b6bc30473c95a1ebff0a61439e74dd2ed7147a2",
+      "diff": {
+        "efe_GB": 0.0,
+        "efi_GB": 0.0,
+        "pfe_GB": 0.0
+      },
+      "dt": 6.738612139597535,
+      "input": "8ce8f2b7cbb72080b95976d93bf7ead76f9ebf4fcf0d2fe9f619852104d92161",
+      "retained": "dad656a112a0ad00409317f35b6bc30473c95a1ebff0a61439e74dd2ed7147a2",
+      "review": "0e17257beaeddf88aae29d8d9a12548e32ee2cf0089a871d30f6bdcab2f5abfb",
+      "selection": {
+        "MW": 17,
+        "file": "call14546.npz",
+        "index": 14546,
+        "sha": "93c0b583bb9ab04c6699ad473a88e16e59b427de62a88f509530404d3e484c1a",
+        "t": 78,
+        "trial": "78_8_14522"
+      },
+      "warning": [],
+      "worker": {
+        "library": "64c877d2230759fce97978ab51aa9dfbb8b806bbe6d591b4643aa454d9ab2219",
+        "parameters": "107c9e8eb28e4c7d4f56a0c30beab9eb5986a29e4aefa9a58cf26cf9def4fac7",
+        "qlk": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+        "script": "24489cc55272f2600e17bad77fb2117b29d29815b332ea8dac4cba20d948ec38",
+        "spectrum_driver": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770"
+      }
+    },
+    {
+      "at": 1797752342.8982022,
+      "changed_face": [],
+      "cold26": "b94393b40c1fc05dd6f1fddcac5a6c0768fa25c1e94bfd796e41389c7eca457b",
+      "diff": {
+        "efe_GB": 0.0,
+        "efi_GB": 0.0,
+        "pfe_GB": 0.0
+      },
+      "dt": 6.850430523976684,
+      "input": "00939fe0a3dede5193161373004f5696fcb20d4dacd0fc618536787405c41364",
+      "retained": "b94393b40c1fc05dd6f1fddcac5a6c0768fa25c1e94bfd796e41389c7eca457b",
+      "review": "0e17257beaeddf88aae29d8d9a12548e32ee2cf0089a871d30f6bdcab2f5abfb",
+      "selection": {
+        "MW": 17,
+        "file": "call15314.npz",
+        "index": 15314,
+        "sha": "9052733b95c98adf46cc50ce09d4f5f917e50bc1dc630357432cf60a7533db22",
+        "t": 80,
+        "trial": "80_8_15290"
+      },
+      "warning": [],
+      "worker": {
+        "library": "64c877d2230759fce97978ab51aa9dfbb8b806bbe6d591b4643aa454d9ab2219",
+        "parameters": "107c9e8eb28e4c7d4f56a0c30beab9eb5986a29e4aefa9a58cf26cf9def4fac7",
+        "qlk": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+        "script": "24489cc55272f2600e17bad77fb2117b29d29815b332ea8dac4cba20d948ec38",
+        "spectrum_driver": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770"
+      }
+    }
+  ],
+  "paired": [
+    {
+      "MW": 17,
+      "difference_GB": {
+        "efe_GB": 0.0036000000000058208,
+        "efi_GB": 0.0,
+        "pfe_GB": 0.0
+      },
+      "face": [
+        18
+      ],
+      "final_response_pct": [
+        0.10516324773830177,
+        0.09153733836416958,
+        0.02502520298677461
+      ],
+      "max_perturbed_to_original_pct": [
+        0.1663145563883062,
+        0.26190224735057877,
+        0.09922763781063301
+      ],
+      "max_replay_to_original_pct": [
+        0.17882834374292592,
+        0.09355748198705903,
+        0.09800846708848067
+      ],
+      "max_response_pct": [
+        0.1849498145054348,
+        0.22405984683524977,
+        0.10140275650692117
+      ],
+      "proof": "results/independent_replay/cloud_evidence_2/results/sensitivity_window1701/local_2s_6.json",
+      "proof_sha": "d296d06a127ac975a1cc0649fdf3a117a37a0c35b50f88fd6b599282ba0e94ff",
+      "spectrum": 901,
+      "start": 6,
+      "steps": 88
+    },
+    {
+      "MW": 17,
+      "difference_GB": {
+        "efe_GB": 0.6372590000000002,
+        "efi_GB": 0.7937430000000001,
+        "pfe_GB": 0.010801290000000005
+      },
+      "face": [
+        10
+      ],
+      "final_response_pct": [
+        0.045925651657826284,
+        0.14158767999028016,
+        0.04142445044541087
+      ],
+      "max_perturbed_to_original_pct": [
+        0.1346946376644947,
+        0.2679998076671095,
+        0.0874878963945061
+      ],
+      "max_replay_to_original_pct": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_response_pct": [
+        0.1346946376644947,
+        0.2679998076671095,
+        0.0874878963945061
+      ],
+      "proof": "results/independent_replay/cloud_evidence_1/results/sensitivity_window1701/local_2s_42.json",
+      "proof_sha": "c1fe2e4279bd09a7aef5c710e005a52f84e5de0c23481f7d39c3b4386d1ff7ee",
+      "spectrum": 5611,
+      "start": 42,
+      "steps": 44
+    }
+  ],
+  "program": "66712aaba1d11fdbdef2d70c8998fbf87695238a484069c4fa76436dd18a4ea9",
+  "scope": "Original strict equality audit failed at 6 s. Independently rechecked under the explicitly accepted numerical review. Original trajectory and all exact-match flags retained. The 26-face replay differs at 6, 42 and 68 s. The additional 68 s discrepancy is documented without a paired continuation by user direction. No inference of exact agreement or downstream bound at 68 s.",
+  "states": "ed5d9c3bc94f01fc584385a13a22b6da4311adaf9c69c0e60b172372a559ebfc",
+  "stock": [
+    {
+      "all_identical": true,
+      "max_absolute_difference_GB": {
+        "efe_GB": 0.0,
+        "efi_GB": 0.0,
+        "pfe_GB": 0.0
+      },
+      "source_input": 1,
+      "standalone_binary_sha256": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+      "time_s": 0.0
+    },
+    {
+      "all_identical": true,
+      "max_absolute_difference_GB": {
+        "efe_GB": 0.0,
+        "efi_GB": 0.0,
+        "pfe_GB": 0.0
+      },
+      "source_input": 238,
+      "standalone_binary_sha256": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+      "time_s": 0.25
+    },
+    {
+      "all_identical": true,
+      "max_absolute_difference_GB": {
+        "efe_GB": 0.0,
+        "efi_GB": 0.0,
+        "pfe_GB": 0.0
+      },
+      "source_input": 532,
+      "standalone_binary_sha256": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+      "time_s": 1.5
+    },
+    {
+      "all_identical": false,
+      "max_absolute_difference_GB": {
+        "efe_GB": 0.0036000000000058208,
+        "efi_GB": 0.0,
+        "pfe_GB": 0.0
+      },
+      "source_input": 901,
+      "standalone_binary_sha256": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+      "time_s": 6.0
+    },
+    {
+      "all_identical": true,
+      "max_absolute_difference_GB": {
+        "efe_GB": 0.0,
+        "efi_GB": 0.0,
+        "pfe_GB": 0.0
+      },
+      "source_input": 3418,
+      "standalone_binary_sha256": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+      "time_s": 12.0
+    },
+    {
+      "all_identical": true,
+      "max_absolute_difference_GB": {
+        "efe_GB": 0.0,
+        "efi_GB": 0.0,
+        "pfe_GB": 0.0
+      },
+      "source_input": 4345,
+      "standalone_binary_sha256": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+      "time_s": 20.0
+    },
+    {
+      "all_identical": true,
+      "max_absolute_difference_GB": {
+        "efe_GB": 0.0,
+        "efi_GB": 0.0,
+        "pfe_GB": 0.0
+      },
+      "source_input": 5518,
+      "standalone_binary_sha256": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+      "time_s": 40.0
+    },
+    {
+      "all_identical": true,
+      "max_absolute_difference_GB": {
+        "efe_GB": 0.0,
+        "efi_GB": 0.0,
+        "pfe_GB": 0.0
+      },
+      "source_input": 9256,
+      "standalone_binary_sha256": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+      "time_s": 60.0
+    },
+    {
+      "all_identical": true,
+      "max_absolute_difference_GB": {
+        "efe_GB": 0.0,
+        "efi_GB": 0.0,
+        "pfe_GB": 0.0
+      },
+      "source_input": 15314,
+      "standalone_binary_sha256": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+      "time_s": 80.0
+    }
+  ],
+  "unmodified_trajectory": true
+}

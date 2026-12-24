@@ -1,0 +1,16 @@
+{
+  "origin": "qlk_gridfinal17/deliverables/17MW",
+  "destination": "qlk_reference/deliverables/17MW",
+  "manifest": "0ed2b2e2f4407bdc46b9712ef155ff8915ca1a70947b90d865ba2055d1b5d178",
+  "prefix": "8450caf55a3e1923a9f494ae9527a45abc62178bf958c78f3ccc490cce6fbbb5",
+  "study": "75f8d925404532045ca7c04fb541546b6c6568664959c4013afacda8f2e80f4e",
+  "checks": 425,
+  "parent_still_intact": "5ac6a6e1afb5bd6458f6f07a63bb65680cbc743d44d3dfa1b20e0668a42ad6bb",
+  "original_intact": "0f7eb793bc868b2478e19769f5e2ec9505c666cd39417256b81079e7c271da2a",
+  "parent_study": "c0fbaaea72935bd181a0c41be288444c2d50703a204c19c5de6e89af59717459",
+  "verification": "eb64f61d80cda8051637bd768b05e607358804372635e504078608d04b1c95cf",
+  "time_threshold": 0.01,
+  "standalone_differences": [
+    6.0
+  ]
+}

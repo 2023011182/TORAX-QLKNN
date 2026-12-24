@@ -1,0 +1,306 @@
+{
+  "complete": false,
+  "intervals_split": 3,
+  "mode": "multi",
+  "n_steps": 37,
+  "point_val": [
+    1.403329299981036,
+    1.2022400031403728
+  ],
+  "power": 19,
+  "reason": {
+    "accepted": 16,
+    "code": 0,
+    "dt": [
+      0.6666666666666667,
+      0.4444444444444453,
+      0.29629629629629767,
+      0.06584362139917724,
+      0.019509221155311864,
+      0.01878665740881889,
+      0.018090855282566386,
+      0.0019356470672704813,
+      0.0019276814414792448,
+      0.0019197485960410576,
+      0.0006372827986857879,
+      0.0006364086110332706,
+      0.0006355356225407649,
+      0.00063466383156334,
+      0.0006337932364583168,
+      0.00021097461186175248
+    ],
+    "finite": true,
+    "flag": false,
+    "reason": "incomplete interval, failed strict solver check, nonphysical or nonfinite profile",
+    "t": 39.53880949847021,
+    "target": 40
+  },
+  "retries": 3,
+  "score": null,
+  "seconds": 2.6090079080313444,
+  "snapshot": {
+    "digest": "ae39b2fe24e25995653dbd994cbeffb57919bbe64becdc58b35a1211f4c1f80e",
+    "file": "runs/random/multi_100.pkl",
+    "parameters": "2a14c8ef62b21f4f13295ac67197328207ad9f287f1911ae90d7a09df8edf247"
+  },
+  "steps": [
+    {
+      "accepted": 2,
+      "code": 0,
+      "dt": [
+        0.2222222222222222,
+        1.7777777777777777
+      ],
+      "finite": true,
+      "flag": true,
+      "inferred_retries": 2,
+      "t": 2.0,
+      "target": 2
+    },
+    {
+      "accepted": 1,
+      "code": 0,
+      "dt": [
+        2.0
+      ],
+      "finite": true,
+      "flag": true,
+      "inferred_retries": 0,
+      "t": 4.0,
+      "target": 4
+    },
+    {
+      "accepted": 2,
+      "code": 0,
+      "dt": [
+        0.6666666666666667,
+        1.333333333333333
+      ],
+      "finite": true,
+      "flag": true,
+      "inferred_retries": 1,
+      "t": 6.0,
+      "target": 6
+    },
+    {
+      "accepted": 1,
+      "code": 0,
+      "dt": [
+        2.0
+      ],
+      "finite": true,
+      "flag": true,
+      "inferred_retries": 0,
+      "t": 8.0,
+      "target": 8
+    },
+    {
+      "accepted": 1,
+      "code": 0,
+      "dt": [
+        2.0
+      ],
+      "finite": true,
+      "flag": true,
+      "inferred_retries": 0,
+      "t": 10.0,
+      "target": 10
+    },
+    {
+      "accepted": 1,
+      "code": 0,
+      "dt": [
+        2.0
+      ],
+      "finite": true,
+      "flag": true,
+      "inferred_retries": 0,
+      "t": 12.0,
+      "target": 12
+    },
+    {
+      "accepted": 1,
+      "code": 0,
+      "dt": [
+        2.0
+      ],
+      "finite": true,
+      "flag": true,
+      "inferred_retries": 0,
+      "t": 14.0,
+      "target": 14
+    },
+    {
+      "accepted": 1,
+      "code": 0,
+      "dt": [
+        2.0
+      ],
+      "finite": true,
+      "flag": true,
+      "inferred_retries": 0,
+      "t": 16.0,
+      "target": 16
+    },
+    {
+      "accepted": 1,
+      "code": 0,
+      "dt": [
+        2.0
+      ],
+      "finite": true,
+      "flag": true,
+      "inferred_retries": 0,
+      "t": 18.0,
+      "target": 18
+    },
+    {
+      "accepted": 1,
+      "code": 0,
+      "dt": [
+        2.0
+      ],
+      "finite": true,
+      "flag": true,
+      "inferred_retries": 0,
+      "t": 20.0,
+      "target": 20
+    },
+    {
+      "accepted": 1,
+      "code": 0,
+      "dt": [
+        2.0
+      ],
+      "finite": true,
+      "flag": true,
+      "inferred_retries": 0,
+      "t": 22.0,
+      "target": 22
+    },
+    {
+      "accepted": 1,
+      "code": 0,
+      "dt": [
+        2.0
+      ],
+      "finite": true,
+      "flag": true,
+      "inferred_retries": 0,
+      "t": 24.0,
+      "target": 24
+    },
+    {
+      "accepted": 1,
+      "code": 0,
+      "dt": [
+        2.0
+      ],
+      "finite": true,
+      "flag": true,
+      "inferred_retries": 0,
+      "t": 26.0,
+      "target": 26
+    },
+    {
+      "accepted": 1,
+      "code": 0,
+      "dt": [
+        2.0
+      ],
+      "finite": true,
+      "flag": true,
+      "inferred_retries": 0,
+      "t": 28.0,
+      "target": 28
+    },
+    {
+      "accepted": 1,
+      "code": 0,
+      "dt": [
+        2.0
+      ],
+      "finite": true,
+      "flag": true,
+      "inferred_retries": 0,
+      "t": 30.0,
+      "target": 30
+    },
+    {
+      "accepted": 1,
+      "code": 0,
+      "dt": [
+        2.0
+      ],
+      "finite": true,
+      "flag": true,
+      "inferred_retries": 0,
+      "t": 32.0,
+      "target": 32
+    },
+    {
+      "accepted": 1,
+      "code": 0,
+      "dt": [
+        2.0
+      ],
+      "finite": true,
+      "flag": true,
+      "inferred_retries": 0,
+      "t": 34.0,
+      "target": 34
+    },
+    {
+      "accepted": 1,
+      "code": 0,
+      "dt": [
+        2.0
+      ],
+      "finite": true,
+      "flag": true,
+      "inferred_retries": 0,
+      "t": 36.0,
+      "target": 36
+    },
+    {
+      "accepted": 1,
+      "code": 0,
+      "dt": [
+        2.0
+      ],
+      "finite": true,
+      "flag": true,
+      "inferred_retries": 0,
+      "t": 38.0,
+      "target": 38
+    },
+    {
+      "accepted": 16,
+      "code": 0,
+      "dt": [
+        0.6666666666666667,
+        0.4444444444444453,
+        0.29629629629629767,
+        0.06584362139917724,
+        0.019509221155311864,
+        0.01878665740881889,
+        0.018090855282566386,
+        0.0019356470672704813,
+        0.0019276814414792448,
+        0.0019197485960410576,
+        0.0006372827986857879,
+        0.0006364086110332706,
+        0.0006355356225407649,
+        0.00063466383156334,
+        0.0006337932364583168,
+        0.00021097461186175248
+      ],
+      "finite": true,
+      "flag": false,
+      "t": 39.53880949847021,
+      "target": 40
+    }
+  ],
+  "update": 100,
+  "valid_until_s": 38
+}

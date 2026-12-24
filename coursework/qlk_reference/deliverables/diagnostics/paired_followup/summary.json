@@ -1,0 +1,115 @@
+{
+  "check": "5d8b3b1cc8b6a4400cb4fb4eba3390bb5015e98473c84e7949cc832476cb724b",
+  "simulator": "37886aaf3c2a01f0117f2377143efe0cf86d57523c3dd5a72dbb8aca919f543f",
+  "measure": "volume-weighted relative L2 percent (Ti,Te,ne). For each pair start at the SAME fine-grid simulation state and preserve BDF history. Only the first call differs between the paired experiments. All subsequent fluxes are evaluated afresh on their own evolving state. Drift versus the original solution is also reported. Two seconds only.",
+  "scenarios": [
+    {
+      "MW": 17,
+      "start": 6,
+      "steps": 88,
+      "spectrum": 901,
+      "face": [
+        18
+      ],
+      "difference_GB": {
+        "efi_GB": 0.0,
+        "efe_GB": 0.0036000000000058208,
+        "pfe_GB": 0.0
+      },
+      "max_response_pct": [
+        0.1849498145054348,
+        0.22405984683524977,
+        0.10140275650692117
+      ],
+      "final_response_pct": [
+        0.10516324773830177,
+        0.09153733836416958,
+        0.02502520298677461
+      ],
+      "max_replay_to_original_pct": [
+        0.17882834374292592,
+        0.09355748198705903,
+        0.09800846708848067
+      ],
+      "max_perturbed_to_original_pct": [
+        0.1663145563883062,
+        0.26190224735057877,
+        0.09922763781063301
+      ],
+      "proof_sha": "d296d06a127ac975a1cc0649fdf3a117a37a0c35b50f88fd6b599282ba0e94ff",
+      "proof": "results/independent_replay/cloud_evidence_2/results/sensitivity_window1701/local_2s_6.json"
+    },
+    {
+      "MW": 17,
+      "start": 42,
+      "steps": 44,
+      "spectrum": 5611,
+      "face": [
+        10
+      ],
+      "difference_GB": {
+        "efi_GB": 0.7937430000000001,
+        "efe_GB": 0.6372590000000002,
+        "pfe_GB": 0.010801290000000005
+      },
+      "max_response_pct": [
+        0.1346946376644947,
+        0.2679998076671095,
+        0.0874878963945061
+      ],
+      "final_response_pct": [
+        0.045925651657826284,
+        0.14158767999028016,
+        0.04142445044541087
+      ],
+      "max_replay_to_original_pct": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_perturbed_to_original_pct": [
+        0.1346946376644947,
+        0.2679998076671095,
+        0.0874878963945061
+      ],
+      "proof_sha": "c1fe2e4279bd09a7aef5c710e005a52f84e5de0c23481f7d39c3b4386d1ff7ee",
+      "proof": "results/independent_replay/cloud_evidence_1/results/sensitivity_window1701/local_2s_42.json"
+    },
+    {
+      "MW": 22,
+      "start": 70,
+      "steps": 120,
+      "spectrum": 8473,
+      "face": [
+        20
+      ],
+      "difference_GB": {
+        "efi_GB": 13.281560000000006,
+        "efe_GB": 2.6760259999999993,
+        "pfe_GB": 1.67975399
+      },
+      "max_response_pct": [
+        0.26984111872613364,
+        0.2428967051316319,
+        0.13136181264350194
+      ],
+      "final_response_pct": [
+        0.0355272800792593,
+        0.060591898206691745,
+        0.03058716126004661
+      ],
+      "max_replay_to_original_pct": [
+        0.2416674828113377,
+        0.19245585662340703,
+        0.04690864188800588
+      ],
+      "max_perturbed_to_original_pct": [
+        0.2806423016452605,
+        0.26399152945007825,
+        0.13044852714607363
+      ],
+      "proof_sha": "ad5bb51afb4bc21fea1361139f3f29771125cd115f8e8b5071b66874b6acfd2e",
+      "proof": "results/independent_replay/cloud_evidence_3/results/sensitivity_window2201/local_2s_70.json"
+    }
+  ]
+}

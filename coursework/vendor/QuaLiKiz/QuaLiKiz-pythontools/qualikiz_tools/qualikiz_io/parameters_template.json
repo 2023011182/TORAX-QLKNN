@@ -1,0 +1,120 @@
+{
+    "scan_dict": {
+        "Ati": [
+            2.0,
+            3.0,
+            4.0,
+            5.0,
+            8.0,
+            10.0,
+            12.0,
+            15.0
+        ]
+    },
+    "scan_type": "hyperedge",
+    "xpoint_base": {
+        "meta": {
+            "phys_meth": 1,
+            "coll_flag": true,
+            "rot_flag": 0,
+            "verbose": true,
+            "separateflux": true,
+            "write_primi": true,
+            "numsols": 2,
+            "relacc1": 0.001,
+            "relacc2": 0.02,
+            "absacc1": 0,
+            "absacc2": 0,
+            "maxruns": 1,
+            "maxpts": 500000.0,
+            "timeout": 60,
+            "ETGmult": 1,
+            "collmult": 1,
+            "rhomin": 0.0,
+            "rhomax": 1.0,
+            "simple_mpi_only":  0,
+            "integration_routine": 1
+        },
+        "special": {
+            "kthetarhos": [
+                0.1,
+                0.175,
+                0.25,
+                0.325,
+                0.4,
+                0.5,
+                0.7,
+                1.0,
+                1.8,
+                3.0,
+                9.0,
+                15.0,
+                21.0,
+                27.0,
+                36.0,
+                45.0
+            ]
+        },
+        "spatial": {
+            "x": 0.45,
+            "rho": 0.45,
+            "Ro": 3.0,
+            "Rmin": 1.0,
+            "Bo": 3.0,
+            "q": 2.0,
+            "smag": 1.0,
+            "alpha": 0.0,
+            "Machtor": 0.0,
+            "Autor": 0.0,
+            "Machpar": 0.0,
+            "Aupar": 0.0,
+            "gammaE": 0.0
+        },
+        "elec": {
+            "T": 8.0,
+            "n": 5.0,
+            "At": 9.0,
+            "An": 3.0,
+            "type": 1,
+            "anis": 1.0,
+            "danisdr": 0.0
+        },
+        "ions": [
+            {
+                "T": 8.0,
+                "n": 0.8,
+                "At": 0.0,
+                "An": 3.0,
+                "type": 1,
+                "anis": 1.0,
+                "danisdr": 0.0,
+                "A": 2.0,
+                "Z": 1.0
+            },
+            {
+                "T": 8.0,
+                "n": 0.1,
+                "At": 0.0,
+                "An": 2.9,
+                "type": 1,
+                "anis": 1.0,
+                "danisdr": 0.0,
+                "A": 9.0,
+                "Z": 4.0
+            }
+        ],
+        "options": {
+            "set_qn_normni": true,
+            "set_qn_normni_ion": 0,
+            "set_qn_An": true,
+            "set_qn_An_ion": 0,
+            "check_qn": true,
+            "x_eq_rho": true,
+            "recalc_Nustar": false,
+            "recalc_Ti_Te_rel": false,
+            "assume_tor_rot": true,
+            "puretor_abs_var": "Machtor",
+            "puretor_grad_var": "gammaE"
+        }
+    }
+}

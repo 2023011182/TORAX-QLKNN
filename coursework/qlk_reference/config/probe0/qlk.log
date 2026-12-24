@@ -1,0 +1,14 @@
+  _________________________________________________________________________________ 
+                                      QUALIKIZ 2.8.7
+   gyrokinetic calculation of linear growth rates and quasilinear transport fluxes  
+  _________________________________________________________________________________ 
+  
+ Amount of parallel processors =         14
+ Number of radial or scan points (dimx) =        17
+ Number of wavenumbers (dimn)  =         16
+  
+Hurrah! QuaLiKiz Job completed! Total time =   5.135 s
+Profiling: input read and data initialization time =       0.008 s
+Profiling: output write time =       0.009 s
+Profiling: Hurrah! Job completed! Total time =       5.153 s
+

@@ -1,7 +1,8 @@
-"""Offline checks for the published tables, QLKNN10D weights and ITER geometry.
+"""Offline checks for the archived experiment, tables, weights and ITER geometry.
 
 Python 3.10+ with the standard library is sufficient. No training, network access,
-pickle loading or simulation occurs. An optional archive directory can be audited.
+pickle loading or simulation occurs. A separate archive can be checked against
+the paper index without requiring the merged repository layout.
 """
 import argparse
 import csv
@@ -174,7 +175,34 @@ def check_sources(study, archive):
     require(digest(child(archive, evidence["manifest"])) == evidence["sha256"],
             "The evidence manifest differs from the manuscript's original digest")
     print("OK  All 150 paths present. Original evidence manifest SHA-256 matches.")
-    print("    Presence and manifest checks alone do not verify every file or rerun training.")
+
+
+def verify_manifest(base=ROOT / "coursework"):
+    """Verify original bytes of every selected file, including the training drivers."""
+    base = base.resolve(strict=True)
+    require(base.is_dir(), "No coursework directory")
+    records = {}
+    total = 0
+    parents = set()
+    for line in (ROOT / "provenance/coursework.sha256").read_text(encoding="utf-8").splitlines():
+        expected, sep, name = line.partition("  ")
+        require(sep and len(expected) == 64 and all(ch in "0123456789abcdef" for ch in expected),
+                "Invalid SHA-256 entry")
+        require(name and name not in records and not Path(name).anchor and "\\" not in name
+                and not any(p in ("", ".", "..") or ":" in p for p in name.split("/")),
+                f"Unsafe or repeated entry: {name}")
+        file = base / name
+        if file.parent not in parents:
+            require(file.parent.resolve(strict=True).is_relative_to(base), f"External path: {name}")
+            parents.add(file.parent)
+        require(file.is_file() and not file.is_symlink(), f"Missing or linked file: {name}")
+        require(digest(file) == expected, f"SHA-256 mismatch: {name}")
+        total += file.stat().st_size
+        records[name] = expected
+    require(records and all(r["path"] in records for r in rows("provenance/evidence.csv")),
+            "The archive manifest does not cover the evidence index")
+    print(f"OK  {len(records):,} archived files ({total:,} bytes) match the SHA-256 manifest")
+    return records
 
 
 if __name__ == "__main__":
@@ -184,4 +212,6 @@ if __name__ == "__main__":
     config = json.loads((ROOT / "provenance/study.json").read_bytes())
     check_weights()
     check_tables(config)
-    check_sources(config, options.archive)
+    check_sources(config, options.archive or ROOT / "coursework")
+    if options.archive is None or options.archive.resolve() == (ROOT / "coursework").resolve():
+        verify_manifest()

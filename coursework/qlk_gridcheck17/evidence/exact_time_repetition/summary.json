@@ -1,0 +1,36 @@
+{
+  "full": {
+    "Te_pct": [
+      1.2912650689230718,
+      71.375
+    ],
+    "Ti_pct": [
+      0.5493105739314824,
+      71.109375
+    ],
+    "ne_pct": [
+      0.8199299604524433,
+      72.0
+    ]
+  },
+  "original": "2eab65042b0d828bd9d94cc8c6932e4a38d4d830c0fc2da8a01972b308754ab5",
+  "program": "4a05e9f79059d498f80c804d4538afedf1ea82be84e8a570445ffa255331dd60",
+  "revised": "312388c9f718e7e0df78e39aa9b00bd9cf08dc5e6990f12e59e8bacf4d559a85",
+  "rows": "87aa32d287a85d9dd8147fdc164c5c62e3c4b317fee3b81da2373e930e35f035",
+  "scope": "Differences between two independently adapted fine histories after a common 66 s checkpoint. May include grid, path and integration sensitivity. Not a nested third-grid study, and not a bound on absolute error.",
+  "scoring": {
+    "Te_pct": [
+      1.3055203230211179,
+      71.375
+    ],
+    "Ti_pct": [
+      0.579641824895068,
+      71.015625
+    ],
+    "ne_pct": [
+      0.9094078185291219,
+      72.0
+    ]
+  },
+  "shared_times": 237
+}

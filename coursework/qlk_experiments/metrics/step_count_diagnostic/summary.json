@@ -1,0 +1,8107 @@
+{
+  "audit": "d7e98ee895e5a4d41f5d9ad727705da0ca73b9c5b97e6bc80e81eb72f1c98062",
+  "core": "40b2a19b2ae1af7e846bb7d760880aefddaf90660dfbb58fc168d7fb4686db68",
+  "driver": "7afb31f1b21451d4d5bb18c12ac0916459d6104a9853b20dfedd284ed1470caa",
+  "lock": "9074721757a3b6bd5e355074b5515417b1d525b74f8e0a99c30bd1b4e09bf0ca",
+  "note": "Secondary diagnosis. Only max accepted internal steps per two seconds relaxed from 16 to 128, with no change to optimization, physical model, tolerances, weights, labels or primary results.",
+  "records": [
+    {
+      "accepted": 41,
+      "all_prior_dt_matched": true,
+      "history": [
+        {
+          "accepted": 2,
+          "code": 0,
+          "converged": true,
+          "goal": 2,
+          "same_steps": true,
+          "stop": 2.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 4,
+          "same_steps": true,
+          "stop": 4.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 6,
+          "same_steps": true,
+          "stop": 6.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 8,
+          "same_steps": true,
+          "stop": 8.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 10,
+          "same_steps": true,
+          "stop": 10.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 12,
+          "same_steps": true,
+          "stop": 12.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 14,
+          "same_steps": true,
+          "stop": 14.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 16,
+          "same_steps": true,
+          "stop": 16.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 18,
+          "same_steps": true,
+          "stop": 18.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 20,
+          "same_steps": true,
+          "stop": 20.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 22,
+          "same_steps": true,
+          "stop": 22.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 24,
+          "same_steps": true,
+          "stop": 24.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 26,
+          "same_steps": true,
+          "stop": 26.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 28,
+          "same_steps": true,
+          "stop": 28.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 30,
+          "same_steps": true,
+          "stop": 30.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 32,
+          "same_steps": true,
+          "stop": 32.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 34,
+          "same_steps": true,
+          "stop": 34.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 36,
+          "same_steps": true,
+          "stop": 36.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 38,
+          "same_steps": true,
+          "stop": 38.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 40,
+          "same_steps": true,
+          "stop": 40.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 42,
+          "same_steps": true,
+          "stop": 42.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 44,
+          "same_steps": true,
+          "stop": 44.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 46,
+          "same_steps": true,
+          "stop": 46.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 48,
+          "same_steps": true,
+          "stop": 48.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 50,
+          "same_steps": true,
+          "stop": 50.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 52,
+          "same_steps": true,
+          "stop": 52.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 54,
+          "same_steps": true,
+          "stop": 54.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 56,
+          "same_steps": true,
+          "stop": 56.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 58,
+          "same_steps": true,
+          "stop": 58.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 60,
+          "same_steps": true,
+          "stop": 60.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 62,
+          "same_steps": true,
+          "stop": 62.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 64,
+          "same_steps": true,
+          "stop": 64.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 66,
+          "same_steps": true,
+          "stop": 66.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 68,
+          "same_steps": true,
+          "stop": 68.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 70,
+          "same_steps": true,
+          "stop": 70.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 72,
+          "same_steps": true,
+          "stop": 72.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 74,
+          "same_steps": true,
+          "stop": 74.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 76,
+          "same_steps": true,
+          "stop": 76.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 78,
+          "same_steps": true,
+          "stop": 78.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 80,
+          "same_steps": true,
+          "stop": 80.0
+        }
+      ],
+      "initial_score": 0.17592751295889078,
+      "initial_valid_until_s": 80,
+      "mw": 17,
+      "original": "f4d4ac07d8f5f458b00e5e9ba03d23e2972ad169f97a2c96281d3c7df5b44219",
+      "path": "official",
+      "peak_steps": 2,
+      "prediction_sha": "f3eb4af83138b2b5e2789038aee56e7ddebff220d9c9d1c95de0c464928b3068",
+      "rmse": [
+        0.5565014656824168,
+        0.5312062534067048,
+        0.24280994995031044
+      ],
+      "same_prefix": true,
+      "score": 0.17592751295889084,
+      "updated_end_s": 80
+    },
+    {
+      "accepted": 40,
+      "all_prior_dt_matched": true,
+      "history": [
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 2,
+          "same_steps": true,
+          "stop": 2.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 4,
+          "same_steps": true,
+          "stop": 4.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 6,
+          "same_steps": true,
+          "stop": 6.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 8,
+          "same_steps": true,
+          "stop": 8.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 10,
+          "same_steps": true,
+          "stop": 10.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 12,
+          "same_steps": true,
+          "stop": 12.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 14,
+          "same_steps": true,
+          "stop": 14.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 16,
+          "same_steps": true,
+          "stop": 16.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 18,
+          "same_steps": true,
+          "stop": 18.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 20,
+          "same_steps": true,
+          "stop": 20.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 22,
+          "same_steps": true,
+          "stop": 22.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 24,
+          "same_steps": true,
+          "stop": 24.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 26,
+          "same_steps": true,
+          "stop": 26.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 28,
+          "same_steps": true,
+          "stop": 28.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 30,
+          "same_steps": true,
+          "stop": 30.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 32,
+          "same_steps": true,
+          "stop": 32.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 34,
+          "same_steps": true,
+          "stop": 34.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 36,
+          "same_steps": true,
+          "stop": 36.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 38,
+          "same_steps": true,
+          "stop": 38.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 40,
+          "same_steps": true,
+          "stop": 40.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 42,
+          "same_steps": true,
+          "stop": 42.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 44,
+          "same_steps": true,
+          "stop": 44.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 46,
+          "same_steps": true,
+          "stop": 46.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 48,
+          "same_steps": true,
+          "stop": 48.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 50,
+          "same_steps": true,
+          "stop": 50.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 52,
+          "same_steps": true,
+          "stop": 52.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 54,
+          "same_steps": true,
+          "stop": 54.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 56,
+          "same_steps": true,
+          "stop": 56.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 58,
+          "same_steps": true,
+          "stop": 58.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 60,
+          "same_steps": true,
+          "stop": 60.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 62,
+          "same_steps": true,
+          "stop": 62.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 64,
+          "same_steps": true,
+          "stop": 64.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 66,
+          "same_steps": true,
+          "stop": 66.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 68,
+          "same_steps": true,
+          "stop": 68.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 70,
+          "same_steps": true,
+          "stop": 70.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 72,
+          "same_steps": true,
+          "stop": 72.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 74,
+          "same_steps": true,
+          "stop": 74.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 76,
+          "same_steps": true,
+          "stop": 76.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 78,
+          "same_steps": true,
+          "stop": 78.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 80,
+          "same_steps": true,
+          "stop": 80.0
+        }
+      ],
+      "initial_score": 0.06922944233048597,
+      "initial_valid_until_s": 80,
+      "mw": 17,
+      "original": "e61edf90e3d081c4eb50a679c147fea9799efbae5bc77b991ca410df7f64f78d",
+      "path": "point",
+      "peak_steps": 1,
+      "prediction_sha": "5d444f3071640da2a39f9a5d32bc7012f6bfa6f5d577d8ac5c8907a7ead5514a",
+      "rmse": [
+        0.32303143840446924,
+        0.5464483973611995,
+        0.1633716115220462
+      ],
+      "same_prefix": true,
+      "score": 0.06922944233048597,
+      "updated_end_s": 80
+    },
+    {
+      "accepted": 41,
+      "all_prior_dt_matched": true,
+      "history": [
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 2,
+          "same_steps": true,
+          "stop": 2.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 4,
+          "same_steps": true,
+          "stop": 4.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 6,
+          "same_steps": true,
+          "stop": 6.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 8,
+          "same_steps": true,
+          "stop": 8.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 10,
+          "same_steps": true,
+          "stop": 10.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 12,
+          "same_steps": true,
+          "stop": 12.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 14,
+          "same_steps": true,
+          "stop": 14.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 16,
+          "same_steps": true,
+          "stop": 16.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 18,
+          "same_steps": true,
+          "stop": 18.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 20,
+          "same_steps": true,
+          "stop": 20.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 22,
+          "same_steps": true,
+          "stop": 22.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 24,
+          "same_steps": true,
+          "stop": 24.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 26,
+          "same_steps": true,
+          "stop": 26.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 28,
+          "same_steps": true,
+          "stop": 28.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 30,
+          "same_steps": true,
+          "stop": 30.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 32,
+          "same_steps": true,
+          "stop": 32.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 34,
+          "same_steps": true,
+          "stop": 34.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 36,
+          "same_steps": true,
+          "stop": 36.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 38,
+          "same_steps": true,
+          "stop": 38.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 40,
+          "same_steps": true,
+          "stop": 40.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 42,
+          "same_steps": true,
+          "stop": 42.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 44,
+          "same_steps": true,
+          "stop": 44.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 46,
+          "same_steps": true,
+          "stop": 46.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 48,
+          "same_steps": true,
+          "stop": 48.0
+        },
+        {
+          "accepted": 2,
+          "code": 0,
+          "converged": true,
+          "goal": 50,
+          "same_steps": true,
+          "stop": 50.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 52,
+          "same_steps": true,
+          "stop": 52.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 54,
+          "same_steps": true,
+          "stop": 54.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 56,
+          "same_steps": true,
+          "stop": 56.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 58,
+          "same_steps": true,
+          "stop": 58.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 60,
+          "same_steps": true,
+          "stop": 60.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 62,
+          "same_steps": true,
+          "stop": 62.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 64,
+          "same_steps": true,
+          "stop": 64.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 66,
+          "same_steps": true,
+          "stop": 66.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 68,
+          "same_steps": true,
+          "stop": 68.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 70,
+          "same_steps": true,
+          "stop": 70.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 72,
+          "same_steps": true,
+          "stop": 72.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 74,
+          "same_steps": true,
+          "stop": 74.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 76,
+          "same_steps": true,
+          "stop": 76.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 78,
+          "same_steps": true,
+          "stop": 78.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 80,
+          "same_steps": true,
+          "stop": 80.0
+        }
+      ],
+      "initial_score": 0.05352130439653137,
+      "initial_valid_until_s": 80,
+      "mw": 17,
+      "original": "4603568e2b17aaa576ae1bde8e1a441a1ba99969435171d7fa3e7926043f7f89",
+      "path": "point_single",
+      "peak_steps": 2,
+      "prediction_sha": "aa221b17299501532dfd09dc27a87703e272397879767d7d55ab4e4a106ce86f",
+      "rmse": [
+        0.2757923442901907,
+        0.4689016035961623,
+        0.18956448682959848
+      ],
+      "same_prefix": true,
+      "score": 0.053521304396531376,
+      "updated_end_s": 80
+    },
+    {
+      "accepted": 40,
+      "all_prior_dt_matched": true,
+      "history": [
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 2,
+          "same_steps": true,
+          "stop": 2.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 4,
+          "same_steps": true,
+          "stop": 4.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 6,
+          "same_steps": true,
+          "stop": 6.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 8,
+          "same_steps": true,
+          "stop": 8.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 10,
+          "same_steps": true,
+          "stop": 10.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 12,
+          "same_steps": true,
+          "stop": 12.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 14,
+          "same_steps": true,
+          "stop": 14.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 16,
+          "same_steps": true,
+          "stop": 16.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 18,
+          "same_steps": true,
+          "stop": 18.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 20,
+          "same_steps": true,
+          "stop": 20.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 22,
+          "same_steps": true,
+          "stop": 22.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 24,
+          "same_steps": true,
+          "stop": 24.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 26,
+          "same_steps": true,
+          "stop": 26.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 28,
+          "same_steps": true,
+          "stop": 28.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 30,
+          "same_steps": true,
+          "stop": 30.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 32,
+          "same_steps": true,
+          "stop": 32.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 34,
+          "same_steps": true,
+          "stop": 34.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 36,
+          "same_steps": true,
+          "stop": 36.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 38,
+          "same_steps": true,
+          "stop": 38.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 40,
+          "same_steps": true,
+          "stop": 40.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 42,
+          "same_steps": true,
+          "stop": 42.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 44,
+          "same_steps": true,
+          "stop": 44.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 46,
+          "same_steps": true,
+          "stop": 46.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 48,
+          "same_steps": true,
+          "stop": 48.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 50,
+          "same_steps": true,
+          "stop": 50.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 52,
+          "same_steps": true,
+          "stop": 52.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 54,
+          "same_steps": true,
+          "stop": 54.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 56,
+          "same_steps": true,
+          "stop": 56.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 58,
+          "same_steps": true,
+          "stop": 58.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 60,
+          "same_steps": true,
+          "stop": 60.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 62,
+          "same_steps": true,
+          "stop": 62.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 64,
+          "same_steps": true,
+          "stop": 64.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 66,
+          "same_steps": true,
+          "stop": 66.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 68,
+          "same_steps": true,
+          "stop": 68.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 70,
+          "same_steps": true,
+          "stop": 70.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 72,
+          "same_steps": true,
+          "stop": 72.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 74,
+          "same_steps": true,
+          "stop": 74.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 76,
+          "same_steps": true,
+          "stop": 76.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 78,
+          "same_steps": true,
+          "stop": 78.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 80,
+          "same_steps": true,
+          "stop": 80.0
+        }
+      ],
+      "initial_score": 0.05294332015733884,
+      "initial_valid_until_s": 80,
+      "mw": 17,
+      "original": "d873d093e1906c9826520d685a40dd809ebd15197e82975f32cc90370c787b8e",
+      "path": "point_multi",
+      "peak_steps": 1,
+      "prediction_sha": "a85f4fb8c5a21662f0fd25017df6b20dcafde3af8fcfe7ff427fae6675acccde",
+      "rmse": [
+        0.2747476394143885,
+        0.46444409953039717,
+        0.18786940067080468
+      ],
+      "same_prefix": true,
+      "score": 0.05294332015733883,
+      "updated_end_s": 80
+    },
+    {
+      "accepted": 44,
+      "all_prior_dt_matched": true,
+      "history": [
+        {
+          "accepted": 2,
+          "code": 0,
+          "converged": true,
+          "goal": 2,
+          "same_steps": true,
+          "stop": 2.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 4,
+          "same_steps": true,
+          "stop": 4.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 6,
+          "same_steps": true,
+          "stop": 6.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 8,
+          "same_steps": true,
+          "stop": 8.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 10,
+          "same_steps": true,
+          "stop": 10.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 12,
+          "same_steps": true,
+          "stop": 12.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 14,
+          "same_steps": true,
+          "stop": 14.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 16,
+          "same_steps": true,
+          "stop": 16.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 18,
+          "same_steps": true,
+          "stop": 18.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 20,
+          "same_steps": true,
+          "stop": 20.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 22,
+          "same_steps": true,
+          "stop": 22.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 24,
+          "same_steps": true,
+          "stop": 24.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 26,
+          "same_steps": true,
+          "stop": 26.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 28,
+          "same_steps": true,
+          "stop": 28.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 30,
+          "same_steps": true,
+          "stop": 30.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 32,
+          "same_steps": true,
+          "stop": 32.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 34,
+          "same_steps": true,
+          "stop": 34.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 36,
+          "same_steps": true,
+          "stop": 36.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 38,
+          "same_steps": true,
+          "stop": 38.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 40,
+          "same_steps": true,
+          "stop": 40.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 42,
+          "same_steps": true,
+          "stop": 42.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 44,
+          "same_steps": true,
+          "stop": 44.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 46,
+          "same_steps": true,
+          "stop": 46.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 48,
+          "same_steps": true,
+          "stop": 48.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 50,
+          "same_steps": true,
+          "stop": 50.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 52,
+          "same_steps": true,
+          "stop": 52.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 54,
+          "same_steps": true,
+          "stop": 54.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 56,
+          "same_steps": true,
+          "stop": 56.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 58,
+          "same_steps": true,
+          "stop": 58.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 60,
+          "same_steps": true,
+          "stop": 60.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 62,
+          "same_steps": true,
+          "stop": 62.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 64,
+          "same_steps": true,
+          "stop": 64.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 66,
+          "same_steps": true,
+          "stop": 66.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 68,
+          "same_steps": true,
+          "stop": 68.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 70,
+          "same_steps": true,
+          "stop": 70.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 72,
+          "same_steps": true,
+          "stop": 72.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 74,
+          "same_steps": true,
+          "stop": 74.0
+        },
+        {
+          "accepted": 4,
+          "code": 0,
+          "converged": true,
+          "goal": 76,
+          "same_steps": true,
+          "stop": 76.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 78,
+          "same_steps": true,
+          "stop": 78.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 80,
+          "same_steps": true,
+          "stop": 80.0
+        }
+      ],
+      "initial_score": 0.14116061336441715,
+      "initial_valid_until_s": 80,
+      "mw": 17,
+      "original": "6d3b323d9398245b851ac57c0c61134d2649c1e75cf786f3e8b088444e21064a",
+      "path": "official_single",
+      "peak_steps": 4,
+      "prediction_sha": "286af8e3aaec53656b2c1272826b6f7d33ac7de04936336efcd22474d0c91a23",
+      "rmse": [
+        0.491579988117587,
+        0.4421230119080932,
+        0.27110172938835675
+      ],
+      "same_prefix": true,
+      "score": 0.1411606133644171,
+      "updated_end_s": 80
+    },
+    {
+      "accepted": 42,
+      "all_prior_dt_matched": true,
+      "history": [
+        {
+          "accepted": 2,
+          "code": 0,
+          "converged": true,
+          "goal": 2,
+          "same_steps": true,
+          "stop": 2.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 4,
+          "same_steps": true,
+          "stop": 4.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 6,
+          "same_steps": true,
+          "stop": 6.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 8,
+          "same_steps": true,
+          "stop": 8.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 10,
+          "same_steps": true,
+          "stop": 10.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 12,
+          "same_steps": true,
+          "stop": 12.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 14,
+          "same_steps": true,
+          "stop": 14.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 16,
+          "same_steps": true,
+          "stop": 16.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 18,
+          "same_steps": true,
+          "stop": 18.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 20,
+          "same_steps": true,
+          "stop": 20.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 22,
+          "same_steps": true,
+          "stop": 22.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 24,
+          "same_steps": true,
+          "stop": 24.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 26,
+          "same_steps": true,
+          "stop": 26.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 28,
+          "same_steps": true,
+          "stop": 28.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 30,
+          "same_steps": true,
+          "stop": 30.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 32,
+          "same_steps": true,
+          "stop": 32.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 34,
+          "same_steps": true,
+          "stop": 34.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 36,
+          "same_steps": true,
+          "stop": 36.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 38,
+          "same_steps": true,
+          "stop": 38.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 40,
+          "same_steps": true,
+          "stop": 40.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 42,
+          "same_steps": true,
+          "stop": 42.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 44,
+          "same_steps": true,
+          "stop": 44.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 46,
+          "same_steps": true,
+          "stop": 46.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 48,
+          "same_steps": true,
+          "stop": 48.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 50,
+          "same_steps": true,
+          "stop": 50.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 52,
+          "same_steps": true,
+          "stop": 52.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 54,
+          "same_steps": true,
+          "stop": 54.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 56,
+          "same_steps": true,
+          "stop": 56.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 58,
+          "same_steps": true,
+          "stop": 58.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 60,
+          "same_steps": true,
+          "stop": 60.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 62,
+          "same_steps": true,
+          "stop": 62.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 64,
+          "same_steps": true,
+          "stop": 64.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 66,
+          "same_steps": true,
+          "stop": 66.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 68,
+          "same_steps": true,
+          "stop": 68.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 70,
+          "same_steps": true,
+          "stop": 70.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 72,
+          "same_steps": true,
+          "stop": 72.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 74,
+          "same_steps": true,
+          "stop": 74.0
+        },
+        {
+          "accepted": 2,
+          "code": 0,
+          "converged": true,
+          "goal": 76,
+          "same_steps": true,
+          "stop": 76.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 78,
+          "same_steps": true,
+          "stop": 78.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 80,
+          "same_steps": true,
+          "stop": 80.0
+        }
+      ],
+      "initial_score": 0.14035836523893935,
+      "initial_valid_until_s": 80,
+      "mw": 17,
+      "original": "c44e7bfabc569417674cb840d9adbf116a36907fd28f7b250c7fab7fa245e00e",
+      "path": "official_multi",
+      "peak_steps": 2,
+      "prediction_sha": "7fcdff1c9c6f95cf1f31ee29e4efb2fbf9d2830bea7619379995de241185f804",
+      "rmse": [
+        0.49030135550229337,
+        0.44339557863822,
+        0.2687395032070564
+      ],
+      "same_prefix": true,
+      "score": 0.14035836523893935,
+      "updated_end_s": 80
+    },
+    {
+      "accepted": 93,
+      "all_prior_dt_matched": true,
+      "history": [
+        {
+          "accepted": 2,
+          "code": 0,
+          "converged": true,
+          "goal": 2,
+          "same_steps": true,
+          "stop": 2.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 4,
+          "same_steps": true,
+          "stop": 4.0
+        },
+        {
+          "accepted": 2,
+          "code": 0,
+          "converged": true,
+          "goal": 6,
+          "same_steps": true,
+          "stop": 6.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 8,
+          "same_steps": true,
+          "stop": 8.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 10,
+          "same_steps": true,
+          "stop": 10.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 12,
+          "same_steps": true,
+          "stop": 12.0
+        },
+        {
+          "accepted": 16,
+          "code": 0,
+          "converged": true,
+          "goal": 14,
+          "same_steps": true,
+          "stop": 14.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 16,
+          "same_steps": true,
+          "stop": 16.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 18,
+          "same_steps": true,
+          "stop": 18.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 20,
+          "same_steps": true,
+          "stop": 20.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 22,
+          "same_steps": true,
+          "stop": 22.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 24,
+          "same_steps": true,
+          "stop": 24.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 26,
+          "same_steps": true,
+          "stop": 26.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 28,
+          "same_steps": true,
+          "stop": 28.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 30,
+          "same_steps": true,
+          "stop": 30.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 32,
+          "same_steps": true,
+          "stop": 32.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 34,
+          "same_steps": true,
+          "stop": 34.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 36,
+          "same_steps": true,
+          "stop": 36.0
+        },
+        {
+          "accepted": 10,
+          "code": 0,
+          "converged": true,
+          "goal": 38,
+          "same_steps": true,
+          "stop": 38.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 40,
+          "same_steps": true,
+          "stop": 40.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 42,
+          "same_steps": true,
+          "stop": 42.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 44,
+          "same_steps": true,
+          "stop": 44.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 46,
+          "same_steps": true,
+          "stop": 46.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 48,
+          "same_steps": true,
+          "stop": 48.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 50,
+          "same_steps": true,
+          "stop": 50.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 52,
+          "same_steps": true,
+          "stop": 52.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 54,
+          "same_steps": true,
+          "stop": 54.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 56,
+          "same_steps": true,
+          "stop": 56.0
+        },
+        {
+          "accepted": 14,
+          "code": 0,
+          "converged": true,
+          "goal": 58,
+          "same_steps": true,
+          "stop": 58.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 60,
+          "same_steps": true,
+          "stop": 60.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 62,
+          "same_steps": true,
+          "stop": 62.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 64,
+          "same_steps": true,
+          "stop": 64.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 66,
+          "same_steps": true,
+          "stop": 66.0
+        },
+        {
+          "accepted": 2,
+          "code": 0,
+          "converged": true,
+          "goal": 68,
+          "same_steps": true,
+          "stop": 68.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 70,
+          "same_steps": true,
+          "stop": 70.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 72,
+          "same_steps": true,
+          "stop": 72.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 74,
+          "same_steps": true,
+          "stop": 74.0
+        },
+        {
+          "accepted": 14,
+          "code": 0,
+          "converged": true,
+          "goal": 76,
+          "same_steps": true,
+          "stop": 76.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 78,
+          "same_steps": true,
+          "stop": 78.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 80,
+          "same_steps": true,
+          "stop": 80.0
+        }
+      ],
+      "initial_score": 1.65262152642878,
+      "initial_valid_until_s": 80,
+      "mw": 17,
+      "original": "2a7bab96e48277b6aa319b3f6926dff992bf083bad2e4b2de4515f85a2e320b5",
+      "path": "random_single",
+      "peak_steps": 16,
+      "prediction_sha": "4a3691f5ce5926b2ecc7654fcb63a0fcbe599514a21a58cfcfe4894502b4455f",
+      "rmse": [
+        0.4971954844465293,
+        5.365405541744463,
+        1.2835368132208784
+      ],
+      "same_prefix": true,
+      "score": 1.6526215264287796,
+      "updated_end_s": 80
+    },
+    {
+      "accepted": 76,
+      "all_prior_dt_matched": true,
+      "history": [
+        {
+          "accepted": 2,
+          "code": 0,
+          "converged": true,
+          "goal": 2,
+          "same_steps": true,
+          "stop": 2.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 4,
+          "same_steps": true,
+          "stop": 4.0
+        },
+        {
+          "accepted": 2,
+          "code": 0,
+          "converged": true,
+          "goal": 6,
+          "same_steps": true,
+          "stop": 6.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 8,
+          "same_steps": true,
+          "stop": 8.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 10,
+          "same_steps": true,
+          "stop": 10.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 12,
+          "same_steps": true,
+          "stop": 12.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 14,
+          "same_steps": true,
+          "stop": 14.0
+        },
+        {
+          "accepted": 5,
+          "code": 0,
+          "converged": true,
+          "goal": 16,
+          "same_steps": true,
+          "stop": 16.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 18,
+          "same_steps": true,
+          "stop": 18.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 20,
+          "same_steps": true,
+          "stop": 20.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 22,
+          "same_steps": true,
+          "stop": 22.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 24,
+          "same_steps": true,
+          "stop": 24.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 26,
+          "same_steps": true,
+          "stop": 26.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 28,
+          "same_steps": true,
+          "stop": 28.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 30,
+          "same_steps": true,
+          "stop": 30.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 32,
+          "same_steps": true,
+          "stop": 32.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 34,
+          "same_steps": true,
+          "stop": 34.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 36,
+          "same_steps": true,
+          "stop": 36.0
+        },
+        {
+          "accepted": 16,
+          "code": 0,
+          "converged": true,
+          "goal": 38,
+          "same_steps": true,
+          "stop": 38.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 40,
+          "same_steps": true,
+          "stop": 40.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 42,
+          "same_steps": true,
+          "stop": 42.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 44,
+          "same_steps": true,
+          "stop": 44.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 46,
+          "same_steps": true,
+          "stop": 46.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 48,
+          "same_steps": true,
+          "stop": 48.0
+        },
+        {
+          "accepted": 16,
+          "code": 0,
+          "converged": true,
+          "goal": 50,
+          "same_steps": true,
+          "stop": 50.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 52,
+          "same_steps": true,
+          "stop": 52.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 54,
+          "same_steps": true,
+          "stop": 54.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 56,
+          "same_steps": true,
+          "stop": 56.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 58,
+          "same_steps": true,
+          "stop": 58.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 60,
+          "same_steps": true,
+          "stop": 60.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 62,
+          "same_steps": true,
+          "stop": 62.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 64,
+          "same_steps": true,
+          "stop": 64.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 66,
+          "same_steps": true,
+          "stop": 66.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 68,
+          "same_steps": true,
+          "stop": 68.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 70,
+          "same_steps": true,
+          "stop": 70.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 72,
+          "same_steps": true,
+          "stop": 72.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 74,
+          "same_steps": true,
+          "stop": 74.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 76,
+          "same_steps": true,
+          "stop": 76.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 78,
+          "same_steps": true,
+          "stop": 78.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 80,
+          "same_steps": true,
+          "stop": 80.0
+        }
+      ],
+      "initial_score": 1.5219352916078137,
+      "initial_valid_until_s": 80,
+      "mw": 17,
+      "original": "7231f063e85ceea836d446ae36ef38c4a56020324a65a4c20c300d96c0fab82e",
+      "path": "random_multi",
+      "peak_steps": 16,
+      "prediction_sha": "38b3d97ff35f0a8ecd5f96e0322ff590bb52e556b87d9b20df4bfdd2470e333e",
+      "rmse": [
+        0.49533494407371176,
+        5.091265243121917,
+        1.2685125245260784
+      ],
+      "same_prefix": true,
+      "score": 1.5219352916078137,
+      "updated_end_s": 80
+    },
+    {
+      "accepted": 41,
+      "all_prior_dt_matched": true,
+      "history": [
+        {
+          "accepted": 2,
+          "code": 0,
+          "converged": true,
+          "goal": 2,
+          "same_steps": true,
+          "stop": 2.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 4,
+          "same_steps": true,
+          "stop": 4.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 6,
+          "same_steps": true,
+          "stop": 6.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 8,
+          "same_steps": true,
+          "stop": 8.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 10,
+          "same_steps": true,
+          "stop": 10.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 12,
+          "same_steps": true,
+          "stop": 12.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 14,
+          "same_steps": true,
+          "stop": 14.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 16,
+          "same_steps": true,
+          "stop": 16.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 18,
+          "same_steps": true,
+          "stop": 18.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 20,
+          "same_steps": true,
+          "stop": 20.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 22,
+          "same_steps": true,
+          "stop": 22.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 24,
+          "same_steps": true,
+          "stop": 24.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 26,
+          "same_steps": true,
+          "stop": 26.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 28,
+          "same_steps": true,
+          "stop": 28.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 30,
+          "same_steps": true,
+          "stop": 30.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 32,
+          "same_steps": true,
+          "stop": 32.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 34,
+          "same_steps": true,
+          "stop": 34.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 36,
+          "same_steps": true,
+          "stop": 36.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 38,
+          "same_steps": true,
+          "stop": 38.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 40,
+          "same_steps": true,
+          "stop": 40.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 42,
+          "same_steps": true,
+          "stop": 42.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 44,
+          "same_steps": true,
+          "stop": 44.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 46,
+          "same_steps": true,
+          "stop": 46.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 48,
+          "same_steps": true,
+          "stop": 48.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 50,
+          "same_steps": true,
+          "stop": 50.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 52,
+          "same_steps": true,
+          "stop": 52.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 54,
+          "same_steps": true,
+          "stop": 54.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 56,
+          "same_steps": true,
+          "stop": 56.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 58,
+          "same_steps": true,
+          "stop": 58.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 60,
+          "same_steps": true,
+          "stop": 60.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 62,
+          "same_steps": true,
+          "stop": 62.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 64,
+          "same_steps": true,
+          "stop": 64.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 66,
+          "same_steps": true,
+          "stop": 66.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 68,
+          "same_steps": true,
+          "stop": 68.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 70,
+          "same_steps": true,
+          "stop": 70.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 72,
+          "same_steps": true,
+          "stop": 72.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 74,
+          "same_steps": true,
+          "stop": 74.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 76,
+          "same_steps": true,
+          "stop": 76.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 78,
+          "same_steps": true,
+          "stop": 78.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 80,
+          "same_steps": true,
+          "stop": 80.0
+        }
+      ],
+      "initial_score": 0.22795419875232972,
+      "initial_valid_until_s": 80,
+      "mw": 21,
+      "original": "536a3e5dc6f52d377439fc6d3e2ddfa3c1fa7fda89e6345dc817d653f7bb6f53",
+      "path": "official",
+      "peak_steps": 2,
+      "prediction_sha": "b1514c47e06d81fc9109371290d846dcc757c8d595e7a49e0f002c6e4d5612d2",
+      "rmse": [
+        0.6354919808800955,
+        0.6373014172184831,
+        0.2442603430795945
+      ],
+      "same_prefix": true,
+      "score": 0.22795419875232967,
+      "updated_end_s": 80
+    },
+    {
+      "accepted": 41,
+      "all_prior_dt_matched": true,
+      "history": [
+        {
+          "accepted": 2,
+          "code": 0,
+          "converged": true,
+          "goal": 2,
+          "same_steps": true,
+          "stop": 2.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 4,
+          "same_steps": true,
+          "stop": 4.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 6,
+          "same_steps": true,
+          "stop": 6.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 8,
+          "same_steps": true,
+          "stop": 8.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 10,
+          "same_steps": true,
+          "stop": 10.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 12,
+          "same_steps": true,
+          "stop": 12.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 14,
+          "same_steps": true,
+          "stop": 14.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 16,
+          "same_steps": true,
+          "stop": 16.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 18,
+          "same_steps": true,
+          "stop": 18.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 20,
+          "same_steps": true,
+          "stop": 20.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 22,
+          "same_steps": true,
+          "stop": 22.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 24,
+          "same_steps": true,
+          "stop": 24.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 26,
+          "same_steps": true,
+          "stop": 26.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 28,
+          "same_steps": true,
+          "stop": 28.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 30,
+          "same_steps": true,
+          "stop": 30.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 32,
+          "same_steps": true,
+          "stop": 32.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 34,
+          "same_steps": true,
+          "stop": 34.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 36,
+          "same_steps": true,
+          "stop": 36.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 38,
+          "same_steps": true,
+          "stop": 38.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 40,
+          "same_steps": true,
+          "stop": 40.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 42,
+          "same_steps": true,
+          "stop": 42.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 44,
+          "same_steps": true,
+          "stop": 44.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 46,
+          "same_steps": true,
+          "stop": 46.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 48,
+          "same_steps": true,
+          "stop": 48.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 50,
+          "same_steps": true,
+          "stop": 50.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 52,
+          "same_steps": true,
+          "stop": 52.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 54,
+          "same_steps": true,
+          "stop": 54.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 56,
+          "same_steps": true,
+          "stop": 56.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 58,
+          "same_steps": true,
+          "stop": 58.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 60,
+          "same_steps": true,
+          "stop": 60.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 62,
+          "same_steps": true,
+          "stop": 62.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 64,
+          "same_steps": true,
+          "stop": 64.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 66,
+          "same_steps": true,
+          "stop": 66.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 68,
+          "same_steps": true,
+          "stop": 68.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 70,
+          "same_steps": true,
+          "stop": 70.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 72,
+          "same_steps": true,
+          "stop": 72.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 74,
+          "same_steps": true,
+          "stop": 74.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 76,
+          "same_steps": true,
+          "stop": 76.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 78,
+          "same_steps": true,
+          "stop": 78.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 80,
+          "same_steps": true,
+          "stop": 80.0
+        }
+      ],
+      "initial_score": 0.0742461062520921,
+      "initial_valid_until_s": 80,
+      "mw": 21,
+      "original": "63e749ad689ef24869659f55915367d756f17ec1a319205a445387c0cd2e7f2b",
+      "path": "point",
+      "peak_steps": 2,
+      "prediction_sha": "424d7be43904be1c0e67b959a49b808802dd307639c3f24a1cc4b4bc4f84a09d",
+      "rmse": [
+        0.339758501562735,
+        0.5433050481097565,
+        0.15780189807545653
+      ],
+      "same_prefix": true,
+      "score": 0.07424610625209209,
+      "updated_end_s": 80
+    },
+    {
+      "accepted": 42,
+      "all_prior_dt_matched": true,
+      "history": [
+        {
+          "accepted": 2,
+          "code": 0,
+          "converged": true,
+          "goal": 2,
+          "same_steps": true,
+          "stop": 2.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 4,
+          "same_steps": true,
+          "stop": 4.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 6,
+          "same_steps": true,
+          "stop": 6.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 8,
+          "same_steps": true,
+          "stop": 8.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 10,
+          "same_steps": true,
+          "stop": 10.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 12,
+          "same_steps": true,
+          "stop": 12.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 14,
+          "same_steps": true,
+          "stop": 14.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 16,
+          "same_steps": true,
+          "stop": 16.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 18,
+          "same_steps": true,
+          "stop": 18.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 20,
+          "same_steps": true,
+          "stop": 20.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 22,
+          "same_steps": true,
+          "stop": 22.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 24,
+          "same_steps": true,
+          "stop": 24.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 26,
+          "same_steps": true,
+          "stop": 26.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 28,
+          "same_steps": true,
+          "stop": 28.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 30,
+          "same_steps": true,
+          "stop": 30.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 32,
+          "same_steps": true,
+          "stop": 32.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 34,
+          "same_steps": true,
+          "stop": 34.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 36,
+          "same_steps": true,
+          "stop": 36.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 38,
+          "same_steps": true,
+          "stop": 38.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 40,
+          "same_steps": true,
+          "stop": 40.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 42,
+          "same_steps": true,
+          "stop": 42.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 44,
+          "same_steps": true,
+          "stop": 44.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 46,
+          "same_steps": true,
+          "stop": 46.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 48,
+          "same_steps": true,
+          "stop": 48.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 50,
+          "same_steps": true,
+          "stop": 50.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 52,
+          "same_steps": true,
+          "stop": 52.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 54,
+          "same_steps": true,
+          "stop": 54.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 56,
+          "same_steps": true,
+          "stop": 56.0
+        },
+        {
+          "accepted": 2,
+          "code": 0,
+          "converged": true,
+          "goal": 58,
+          "same_steps": true,
+          "stop": 58.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 60,
+          "same_steps": true,
+          "stop": 60.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 62,
+          "same_steps": true,
+          "stop": 62.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 64,
+          "same_steps": true,
+          "stop": 64.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 66,
+          "same_steps": true,
+          "stop": 66.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 68,
+          "same_steps": true,
+          "stop": 68.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 70,
+          "same_steps": true,
+          "stop": 70.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 72,
+          "same_steps": true,
+          "stop": 72.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 74,
+          "same_steps": true,
+          "stop": 74.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 76,
+          "same_steps": true,
+          "stop": 76.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 78,
+          "same_steps": true,
+          "stop": 78.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 80,
+          "same_steps": true,
+          "stop": 80.0
+        }
+      ],
+      "initial_score": 0.05561436449237364,
+      "initial_valid_until_s": 80,
+      "mw": 21,
+      "original": "291502032cb7c6c5606d3bd605ec1daabfa3053763e44664bce47e3a386b1c09",
+      "path": "point_single",
+      "peak_steps": 2,
+      "prediction_sha": "2a1b2623527ffc6d9b801e2dab20ae28cb53ff6d1525908d07c0e4103614b18e",
+      "rmse": [
+        0.2913142668875944,
+        0.43775627838889253,
+        0.17345777298648266
+      ],
+      "same_prefix": true,
+      "score": 0.05561436449237364,
+      "updated_end_s": 80
+    },
+    {
+      "accepted": 41,
+      "all_prior_dt_matched": true,
+      "history": [
+        {
+          "accepted": 2,
+          "code": 0,
+          "converged": true,
+          "goal": 2,
+          "same_steps": true,
+          "stop": 2.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 4,
+          "same_steps": true,
+          "stop": 4.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 6,
+          "same_steps": true,
+          "stop": 6.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 8,
+          "same_steps": true,
+          "stop": 8.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 10,
+          "same_steps": true,
+          "stop": 10.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 12,
+          "same_steps": true,
+          "stop": 12.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 14,
+          "same_steps": true,
+          "stop": 14.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 16,
+          "same_steps": true,
+          "stop": 16.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 18,
+          "same_steps": true,
+          "stop": 18.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 20,
+          "same_steps": true,
+          "stop": 20.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 22,
+          "same_steps": true,
+          "stop": 22.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 24,
+          "same_steps": true,
+          "stop": 24.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 26,
+          "same_steps": true,
+          "stop": 26.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 28,
+          "same_steps": true,
+          "stop": 28.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 30,
+          "same_steps": true,
+          "stop": 30.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 32,
+          "same_steps": true,
+          "stop": 32.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 34,
+          "same_steps": true,
+          "stop": 34.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 36,
+          "same_steps": true,
+          "stop": 36.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 38,
+          "same_steps": true,
+          "stop": 38.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 40,
+          "same_steps": true,
+          "stop": 40.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 42,
+          "same_steps": true,
+          "stop": 42.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 44,
+          "same_steps": true,
+          "stop": 44.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 46,
+          "same_steps": true,
+          "stop": 46.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 48,
+          "same_steps": true,
+          "stop": 48.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 50,
+          "same_steps": true,
+          "stop": 50.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 52,
+          "same_steps": true,
+          "stop": 52.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 54,
+          "same_steps": true,
+          "stop": 54.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 56,
+          "same_steps": true,
+          "stop": 56.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 58,
+          "same_steps": true,
+          "stop": 58.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 60,
+          "same_steps": true,
+          "stop": 60.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 62,
+          "same_steps": true,
+          "stop": 62.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 64,
+          "same_steps": true,
+          "stop": 64.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 66,
+          "same_steps": true,
+          "stop": 66.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 68,
+          "same_steps": true,
+          "stop": 68.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 70,
+          "same_steps": true,
+          "stop": 70.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 72,
+          "same_steps": true,
+          "stop": 72.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 74,
+          "same_steps": true,
+          "stop": 74.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 76,
+          "same_steps": true,
+          "stop": 76.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 78,
+          "same_steps": true,
+          "stop": 78.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 80,
+          "same_steps": true,
+          "stop": 80.0
+        }
+      ],
+      "initial_score": 0.05487103231318407,
+      "initial_valid_until_s": 80,
+      "mw": 21,
+      "original": "37b6c7905d415fd007dfa703c2f28480069e8f47340ad8783a3c6036cbce1800",
+      "path": "point_multi",
+      "peak_steps": 2,
+      "prediction_sha": "78af853728ea1c8ad172ad054fe7e645ecf02fa73686fe5ada0aca42f7c6ea71",
+      "rmse": [
+        0.2897486028181133,
+        0.4327969297404394,
+        0.1717158691182444
+      ],
+      "same_prefix": true,
+      "score": 0.054871032313184076,
+      "updated_end_s": 80
+    },
+    {
+      "accepted": 41,
+      "all_prior_dt_matched": true,
+      "history": [
+        {
+          "accepted": 2,
+          "code": 0,
+          "converged": true,
+          "goal": 2,
+          "same_steps": true,
+          "stop": 2.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 4,
+          "same_steps": true,
+          "stop": 4.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 6,
+          "same_steps": true,
+          "stop": 6.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 8,
+          "same_steps": true,
+          "stop": 8.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 10,
+          "same_steps": true,
+          "stop": 10.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 12,
+          "same_steps": true,
+          "stop": 12.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 14,
+          "same_steps": true,
+          "stop": 14.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 16,
+          "same_steps": true,
+          "stop": 16.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 18,
+          "same_steps": true,
+          "stop": 18.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 20,
+          "same_steps": true,
+          "stop": 20.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 22,
+          "same_steps": true,
+          "stop": 22.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 24,
+          "same_steps": true,
+          "stop": 24.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 26,
+          "same_steps": true,
+          "stop": 26.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 28,
+          "same_steps": true,
+          "stop": 28.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 30,
+          "same_steps": true,
+          "stop": 30.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 32,
+          "same_steps": true,
+          "stop": 32.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 34,
+          "same_steps": true,
+          "stop": 34.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 36,
+          "same_steps": true,
+          "stop": 36.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 38,
+          "same_steps": true,
+          "stop": 38.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 40,
+          "same_steps": true,
+          "stop": 40.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 42,
+          "same_steps": true,
+          "stop": 42.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 44,
+          "same_steps": true,
+          "stop": 44.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 46,
+          "same_steps": true,
+          "stop": 46.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 48,
+          "same_steps": true,
+          "stop": 48.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 50,
+          "same_steps": true,
+          "stop": 50.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 52,
+          "same_steps": true,
+          "stop": 52.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 54,
+          "same_steps": true,
+          "stop": 54.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 56,
+          "same_steps": true,
+          "stop": 56.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 58,
+          "same_steps": true,
+          "stop": 58.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 60,
+          "same_steps": true,
+          "stop": 60.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 62,
+          "same_steps": true,
+          "stop": 62.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 64,
+          "same_steps": true,
+          "stop": 64.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 66,
+          "same_steps": true,
+          "stop": 66.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 68,
+          "same_steps": true,
+          "stop": 68.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 70,
+          "same_steps": true,
+          "stop": 70.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 72,
+          "same_steps": true,
+          "stop": 72.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 74,
+          "same_steps": true,
+          "stop": 74.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 76,
+          "same_steps": true,
+          "stop": 76.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 78,
+          "same_steps": true,
+          "stop": 78.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 80,
+          "same_steps": true,
+          "stop": 80.0
+        }
+      ],
+      "initial_score": 0.18547445137007385,
+      "initial_valid_until_s": 80,
+      "mw": 21,
+      "original": "f998e4d32717323ad21a96c9a4a28b18ffa62dd434e4b41413b375d9cd7586da",
+      "path": "official_single",
+      "peak_steps": 2,
+      "prediction_sha": "352e45095fa1a52a605ca8cf6e2f21d0bd928206db53dea5baf75f78048ee04e",
+      "rmse": [
+        0.5691109201153064,
+        0.5348481009056382,
+        0.2684511047483406
+      ],
+      "same_prefix": true,
+      "score": 0.18547445137007387,
+      "updated_end_s": 80
+    },
+    {
+      "accepted": 41,
+      "all_prior_dt_matched": true,
+      "history": [
+        {
+          "accepted": 2,
+          "code": 0,
+          "converged": true,
+          "goal": 2,
+          "same_steps": true,
+          "stop": 2.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 4,
+          "same_steps": true,
+          "stop": 4.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 6,
+          "same_steps": true,
+          "stop": 6.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 8,
+          "same_steps": true,
+          "stop": 8.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 10,
+          "same_steps": true,
+          "stop": 10.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 12,
+          "same_steps": true,
+          "stop": 12.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 14,
+          "same_steps": true,
+          "stop": 14.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 16,
+          "same_steps": true,
+          "stop": 16.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 18,
+          "same_steps": true,
+          "stop": 18.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 20,
+          "same_steps": true,
+          "stop": 20.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 22,
+          "same_steps": true,
+          "stop": 22.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 24,
+          "same_steps": true,
+          "stop": 24.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 26,
+          "same_steps": true,
+          "stop": 26.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 28,
+          "same_steps": true,
+          "stop": 28.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 30,
+          "same_steps": true,
+          "stop": 30.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 32,
+          "same_steps": true,
+          "stop": 32.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 34,
+          "same_steps": true,
+          "stop": 34.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 36,
+          "same_steps": true,
+          "stop": 36.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 38,
+          "same_steps": true,
+          "stop": 38.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 40,
+          "same_steps": true,
+          "stop": 40.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 42,
+          "same_steps": true,
+          "stop": 42.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 44,
+          "same_steps": true,
+          "stop": 44.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 46,
+          "same_steps": true,
+          "stop": 46.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 48,
+          "same_steps": true,
+          "stop": 48.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 50,
+          "same_steps": true,
+          "stop": 50.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 52,
+          "same_steps": true,
+          "stop": 52.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 54,
+          "same_steps": true,
+          "stop": 54.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 56,
+          "same_steps": true,
+          "stop": 56.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 58,
+          "same_steps": true,
+          "stop": 58.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 60,
+          "same_steps": true,
+          "stop": 60.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 62,
+          "same_steps": true,
+          "stop": 62.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 64,
+          "same_steps": true,
+          "stop": 64.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 66,
+          "same_steps": true,
+          "stop": 66.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 68,
+          "same_steps": true,
+          "stop": 68.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 70,
+          "same_steps": true,
+          "stop": 70.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 72,
+          "same_steps": true,
+          "stop": 72.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 74,
+          "same_steps": true,
+          "stop": 74.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 76,
+          "same_steps": true,
+          "stop": 76.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 78,
+          "same_steps": true,
+          "stop": 78.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 80,
+          "same_steps": true,
+          "stop": 80.0
+        }
+      ],
+      "initial_score": 0.18449020183654047,
+      "initial_valid_until_s": 80,
+      "mw": 21,
+      "original": "c0a8fa27eb6728d3cca01b81070677b78ba7deb8fb2eeeb824f37d4fd6daec30",
+      "path": "official_multi",
+      "peak_steps": 2,
+      "prediction_sha": "dff8b1cc33dc4b82037acf5e6213474ebfe19ff04656f3ca312810d1e8c641e5",
+      "rmse": [
+        0.5674915311372373,
+        0.5386766588958056,
+        0.26585248425661095
+      ],
+      "same_prefix": true,
+      "score": 0.18449020183654044,
+      "updated_end_s": 80
+    },
+    {
+      "accepted": 98,
+      "all_prior_dt_matched": true,
+      "history": [
+        {
+          "accepted": 2,
+          "code": 0,
+          "converged": true,
+          "goal": 2,
+          "same_steps": true,
+          "stop": 2.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 4,
+          "same_steps": true,
+          "stop": 4.0
+        },
+        {
+          "accepted": 5,
+          "code": 0,
+          "converged": true,
+          "goal": 6,
+          "same_steps": true,
+          "stop": 6.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 8,
+          "same_steps": true,
+          "stop": 8.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 10,
+          "same_steps": true,
+          "stop": 10.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 12,
+          "same_steps": true,
+          "stop": 12.0
+        },
+        {
+          "accepted": 20,
+          "code": 0,
+          "converged": true,
+          "goal": 14,
+          "same_steps": true,
+          "stop": 14.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 16,
+          "stop": 16.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 18,
+          "stop": 18.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 20,
+          "stop": 20.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 22,
+          "stop": 22.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 24,
+          "stop": 24.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 26,
+          "stop": 26.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 28,
+          "stop": 28.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 30,
+          "stop": 30.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 32,
+          "stop": 32.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 34,
+          "stop": 34.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 36,
+          "stop": 36.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 38,
+          "stop": 38.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 40,
+          "stop": 40.0
+        },
+        {
+          "accepted": 19,
+          "code": 0,
+          "converged": true,
+          "goal": 42,
+          "stop": 42.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 44,
+          "stop": 44.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 46,
+          "stop": 46.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 48,
+          "stop": 48.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 50,
+          "stop": 50.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 52,
+          "stop": 52.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 54,
+          "stop": 54.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 56,
+          "stop": 56.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 58,
+          "stop": 58.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 60,
+          "stop": 60.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 62,
+          "stop": 62.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 64,
+          "stop": 64.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 66,
+          "stop": 66.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 68,
+          "stop": 68.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 70,
+          "stop": 70.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 72,
+          "stop": 72.0
+        },
+        {
+          "accepted": 17,
+          "code": 0,
+          "converged": true,
+          "goal": 74,
+          "stop": 74.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 76,
+          "stop": 76.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 78,
+          "stop": 78.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 80,
+          "stop": 80.0
+        }
+      ],
+      "initial_score": null,
+      "initial_valid_until_s": 12,
+      "mw": 21,
+      "original": "c1dea47f638d690dfe63b99237635479331f4297515db12bb12557339a87a1f4",
+      "path": "random_single",
+      "peak_steps": 20,
+      "prediction_sha": "bf6facaff6c501ae0ac0665ce67498f1beb32c8f34c3a67b219080d1bd686446",
+      "rmse": [
+        0.5063201058895767,
+        7.469673744057506,
+        1.3155811191692441
+      ],
+      "same_prefix": true,
+      "score": 2.829840776174363,
+      "updated_end_s": 80
+    },
+    {
+      "accepted": 91,
+      "all_prior_dt_matched": true,
+      "history": [
+        {
+          "accepted": 2,
+          "code": 0,
+          "converged": true,
+          "goal": 2,
+          "same_steps": true,
+          "stop": 2.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 4,
+          "same_steps": true,
+          "stop": 4.0
+        },
+        {
+          "accepted": 3,
+          "code": 0,
+          "converged": true,
+          "goal": 6,
+          "same_steps": true,
+          "stop": 6.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 8,
+          "same_steps": true,
+          "stop": 8.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 10,
+          "same_steps": true,
+          "stop": 10.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 12,
+          "same_steps": true,
+          "stop": 12.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 14,
+          "same_steps": true,
+          "stop": 14.0
+        },
+        {
+          "accepted": 15,
+          "code": 0,
+          "converged": true,
+          "goal": 16,
+          "same_steps": true,
+          "stop": 16.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 18,
+          "same_steps": true,
+          "stop": 18.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 20,
+          "same_steps": true,
+          "stop": 20.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 22,
+          "same_steps": true,
+          "stop": 22.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 24,
+          "same_steps": true,
+          "stop": 24.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 26,
+          "same_steps": true,
+          "stop": 26.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 28,
+          "same_steps": true,
+          "stop": 28.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 30,
+          "same_steps": true,
+          "stop": 30.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 32,
+          "same_steps": true,
+          "stop": 32.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 34,
+          "same_steps": true,
+          "stop": 34.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 36,
+          "same_steps": true,
+          "stop": 36.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 38,
+          "same_steps": true,
+          "stop": 38.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 40,
+          "same_steps": true,
+          "stop": 40.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 42,
+          "same_steps": true,
+          "stop": 42.0
+        },
+        {
+          "accepted": 18,
+          "code": 0,
+          "converged": true,
+          "goal": 44,
+          "same_steps": true,
+          "stop": 44.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 46,
+          "stop": 46.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 48,
+          "stop": 48.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 50,
+          "stop": 50.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 52,
+          "stop": 52.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 54,
+          "stop": 54.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 56,
+          "stop": 56.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 58,
+          "stop": 58.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 60,
+          "stop": 60.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 62,
+          "stop": 62.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 64,
+          "stop": 64.0
+        },
+        {
+          "accepted": 18,
+          "code": 0,
+          "converged": true,
+          "goal": 66,
+          "stop": 66.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 68,
+          "stop": 68.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 70,
+          "stop": 70.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 72,
+          "stop": 72.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 74,
+          "stop": 74.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 76,
+          "stop": 76.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 78,
+          "stop": 78.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 80,
+          "stop": 80.0
+        }
+      ],
+      "initial_score": null,
+      "initial_valid_until_s": 42,
+      "mw": 21,
+      "original": "2f76ccd264ff6925c5789e5dc8f713b21f509351ebe829caba1e0b88577a1f8d",
+      "path": "random_multi",
+      "peak_steps": 18,
+      "prediction_sha": "f6bedd4a472f37c39a3b4867e0b4a517b9469905a8329906fb128a262d38af27",
+      "rmse": [
+        0.50451560370813,
+        7.0400692701438174,
+        1.300235053183778
+      ],
+      "same_prefix": true,
+      "score": 2.554522946584012,
+      "updated_end_s": 80
+    },
+    {
+      "accepted": 41,
+      "all_prior_dt_matched": true,
+      "history": [
+        {
+          "accepted": 2,
+          "code": 0,
+          "converged": true,
+          "goal": 2,
+          "same_steps": true,
+          "stop": 2.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 4,
+          "same_steps": true,
+          "stop": 4.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 6,
+          "same_steps": true,
+          "stop": 6.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 8,
+          "same_steps": true,
+          "stop": 8.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 10,
+          "same_steps": true,
+          "stop": 10.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 12,
+          "same_steps": true,
+          "stop": 12.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 14,
+          "same_steps": true,
+          "stop": 14.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 16,
+          "same_steps": true,
+          "stop": 16.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 18,
+          "same_steps": true,
+          "stop": 18.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 20,
+          "same_steps": true,
+          "stop": 20.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 22,
+          "same_steps": true,
+          "stop": 22.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 24,
+          "same_steps": true,
+          "stop": 24.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 26,
+          "same_steps": true,
+          "stop": 26.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 28,
+          "same_steps": true,
+          "stop": 28.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 30,
+          "same_steps": true,
+          "stop": 30.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 32,
+          "same_steps": true,
+          "stop": 32.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 34,
+          "same_steps": true,
+          "stop": 34.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 36,
+          "same_steps": true,
+          "stop": 36.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 38,
+          "same_steps": true,
+          "stop": 38.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 40,
+          "same_steps": true,
+          "stop": 40.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 42,
+          "same_steps": true,
+          "stop": 42.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 44,
+          "same_steps": true,
+          "stop": 44.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 46,
+          "same_steps": true,
+          "stop": 46.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 48,
+          "same_steps": true,
+          "stop": 48.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 50,
+          "same_steps": true,
+          "stop": 50.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 52,
+          "same_steps": true,
+          "stop": 52.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 54,
+          "same_steps": true,
+          "stop": 54.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 56,
+          "same_steps": true,
+          "stop": 56.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 58,
+          "same_steps": true,
+          "stop": 58.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 60,
+          "same_steps": true,
+          "stop": 60.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 62,
+          "same_steps": true,
+          "stop": 62.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 64,
+          "same_steps": true,
+          "stop": 64.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 66,
+          "same_steps": true,
+          "stop": 66.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 68,
+          "same_steps": true,
+          "stop": 68.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 70,
+          "same_steps": true,
+          "stop": 70.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 72,
+          "same_steps": true,
+          "stop": 72.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 74,
+          "same_steps": true,
+          "stop": 74.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 76,
+          "same_steps": true,
+          "stop": 76.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 78,
+          "same_steps": true,
+          "stop": 78.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 80,
+          "same_steps": true,
+          "stop": 80.0
+        }
+      ],
+      "initial_score": 0.2535208518262739,
+      "initial_valid_until_s": 80,
+      "mw": 23,
+      "original": "8475b472280cad92d4828ec6e6f27757ca2051305847379e267a85b9ffa6d718",
+      "path": "official",
+      "peak_steps": 2,
+      "prediction_sha": "2803e0924040d6cdde472b62c35e864bbb3b1cdc79b7af1b6a32d9e3d5462c11",
+      "rmse": [
+        0.6697777450500149,
+        0.6953685459480036,
+        0.24548196539886832
+      ],
+      "same_prefix": true,
+      "score": 0.25352085182627376,
+      "updated_end_s": 80
+    },
+    {
+      "accepted": 42,
+      "all_prior_dt_matched": true,
+      "history": [
+        {
+          "accepted": 2,
+          "code": 0,
+          "converged": true,
+          "goal": 2,
+          "same_steps": true,
+          "stop": 2.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 4,
+          "same_steps": true,
+          "stop": 4.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 6,
+          "same_steps": true,
+          "stop": 6.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 8,
+          "same_steps": true,
+          "stop": 8.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 10,
+          "same_steps": true,
+          "stop": 10.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 12,
+          "same_steps": true,
+          "stop": 12.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 14,
+          "same_steps": true,
+          "stop": 14.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 16,
+          "same_steps": true,
+          "stop": 16.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 18,
+          "same_steps": true,
+          "stop": 18.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 20,
+          "same_steps": true,
+          "stop": 20.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 22,
+          "same_steps": true,
+          "stop": 22.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 24,
+          "same_steps": true,
+          "stop": 24.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 26,
+          "same_steps": true,
+          "stop": 26.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 28,
+          "same_steps": true,
+          "stop": 28.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 30,
+          "same_steps": true,
+          "stop": 30.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 32,
+          "same_steps": true,
+          "stop": 32.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 34,
+          "same_steps": true,
+          "stop": 34.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 36,
+          "same_steps": true,
+          "stop": 36.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 38,
+          "same_steps": true,
+          "stop": 38.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 40,
+          "same_steps": true,
+          "stop": 40.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 42,
+          "same_steps": true,
+          "stop": 42.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 44,
+          "same_steps": true,
+          "stop": 44.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 46,
+          "same_steps": true,
+          "stop": 46.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 48,
+          "same_steps": true,
+          "stop": 48.0
+        },
+        {
+          "accepted": 2,
+          "code": 0,
+          "converged": true,
+          "goal": 50,
+          "same_steps": true,
+          "stop": 50.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 52,
+          "same_steps": true,
+          "stop": 52.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 54,
+          "same_steps": true,
+          "stop": 54.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 56,
+          "same_steps": true,
+          "stop": 56.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 58,
+          "same_steps": true,
+          "stop": 58.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 60,
+          "same_steps": true,
+          "stop": 60.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 62,
+          "same_steps": true,
+          "stop": 62.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 64,
+          "same_steps": true,
+          "stop": 64.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 66,
+          "same_steps": true,
+          "stop": 66.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 68,
+          "same_steps": true,
+          "stop": 68.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 70,
+          "same_steps": true,
+          "stop": 70.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 72,
+          "same_steps": true,
+          "stop": 72.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 74,
+          "same_steps": true,
+          "stop": 74.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 76,
+          "same_steps": true,
+          "stop": 76.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 78,
+          "same_steps": true,
+          "stop": 78.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 80,
+          "same_steps": true,
+          "stop": 80.0
+        }
+      ],
+      "initial_score": 0.08115473027041341,
+      "initial_valid_until_s": 80,
+      "mw": 23,
+      "original": "4a1e69f4ead92e9d2d6867e346606220a91c1b9c6ce7ba8c46369aa07d40dea1",
+      "path": "point",
+      "peak_steps": 2,
+      "prediction_sha": "33e536c1307a8f83db9cb69a14be0fa1540c3cbfa6617a64eedfaaf4fffb7ef7",
+      "rmse": [
+        0.35697762270937816,
+        0.5646104587481454,
+        0.157113197819917
+      ],
+      "same_prefix": true,
+      "score": 0.08115473027041341,
+      "updated_end_s": 80
+    },
+    {
+      "accepted": 41,
+      "all_prior_dt_matched": true,
+      "history": [
+        {
+          "accepted": 2,
+          "code": 0,
+          "converged": true,
+          "goal": 2,
+          "same_steps": true,
+          "stop": 2.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 4,
+          "same_steps": true,
+          "stop": 4.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 6,
+          "same_steps": true,
+          "stop": 6.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 8,
+          "same_steps": true,
+          "stop": 8.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 10,
+          "same_steps": true,
+          "stop": 10.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 12,
+          "same_steps": true,
+          "stop": 12.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 14,
+          "same_steps": true,
+          "stop": 14.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 16,
+          "same_steps": true,
+          "stop": 16.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 18,
+          "same_steps": true,
+          "stop": 18.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 20,
+          "same_steps": true,
+          "stop": 20.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 22,
+          "same_steps": true,
+          "stop": 22.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 24,
+          "same_steps": true,
+          "stop": 24.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 26,
+          "same_steps": true,
+          "stop": 26.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 28,
+          "same_steps": true,
+          "stop": 28.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 30,
+          "same_steps": true,
+          "stop": 30.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 32,
+          "same_steps": true,
+          "stop": 32.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 34,
+          "same_steps": true,
+          "stop": 34.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 36,
+          "same_steps": true,
+          "stop": 36.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 38,
+          "same_steps": true,
+          "stop": 38.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 40,
+          "same_steps": true,
+          "stop": 40.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 42,
+          "same_steps": true,
+          "stop": 42.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 44,
+          "same_steps": true,
+          "stop": 44.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 46,
+          "same_steps": true,
+          "stop": 46.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 48,
+          "same_steps": true,
+          "stop": 48.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 50,
+          "same_steps": true,
+          "stop": 50.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 52,
+          "same_steps": true,
+          "stop": 52.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 54,
+          "same_steps": true,
+          "stop": 54.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 56,
+          "same_steps": true,
+          "stop": 56.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 58,
+          "same_steps": true,
+          "stop": 58.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 60,
+          "same_steps": true,
+          "stop": 60.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 62,
+          "same_steps": true,
+          "stop": 62.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 64,
+          "same_steps": true,
+          "stop": 64.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 66,
+          "same_steps": true,
+          "stop": 66.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 68,
+          "same_steps": true,
+          "stop": 68.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 70,
+          "same_steps": true,
+          "stop": 70.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 72,
+          "same_steps": true,
+          "stop": 72.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 74,
+          "same_steps": true,
+          "stop": 74.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 76,
+          "same_steps": true,
+          "stop": 76.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 78,
+          "same_steps": true,
+          "stop": 78.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 80,
+          "same_steps": true,
+          "stop": 80.0
+        }
+      ],
+      "initial_score": 0.06104008897374934,
+      "initial_valid_until_s": 80,
+      "mw": 23,
+      "original": "87bbd8189a8cc7fe1ea885d9e507b8eb20f940c392d8e2a613e4c6094a6a66ed",
+      "path": "point_single",
+      "peak_steps": 2,
+      "prediction_sha": "616c35c8f22950c9765f459adb313778b918e063b1ed9d36024ad4a8b039fde1",
+      "rmse": [
+        0.3082724299121669,
+        0.45767112701842105,
+        0.16743343830503774
+      ],
+      "same_prefix": true,
+      "score": 0.06104008897374932,
+      "updated_end_s": 80
+    },
+    {
+      "accepted": 50,
+      "all_prior_dt_matched": true,
+      "history": [
+        {
+          "accepted": 2,
+          "code": 0,
+          "converged": true,
+          "goal": 2,
+          "same_steps": true,
+          "stop": 2.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 4,
+          "same_steps": true,
+          "stop": 4.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 6,
+          "same_steps": true,
+          "stop": 6.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 8,
+          "same_steps": true,
+          "stop": 8.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 10,
+          "same_steps": true,
+          "stop": 10.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 12,
+          "same_steps": true,
+          "stop": 12.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 14,
+          "same_steps": true,
+          "stop": 14.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 16,
+          "same_steps": true,
+          "stop": 16.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 18,
+          "same_steps": true,
+          "stop": 18.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 20,
+          "same_steps": true,
+          "stop": 20.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 22,
+          "same_steps": true,
+          "stop": 22.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 24,
+          "same_steps": true,
+          "stop": 24.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 26,
+          "same_steps": true,
+          "stop": 26.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 28,
+          "same_steps": true,
+          "stop": 28.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 30,
+          "same_steps": true,
+          "stop": 30.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 32,
+          "same_steps": true,
+          "stop": 32.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 34,
+          "same_steps": true,
+          "stop": 34.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 36,
+          "same_steps": true,
+          "stop": 36.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 38,
+          "same_steps": true,
+          "stop": 38.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 40,
+          "same_steps": true,
+          "stop": 40.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 42,
+          "same_steps": true,
+          "stop": 42.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 44,
+          "same_steps": true,
+          "stop": 44.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 46,
+          "same_steps": true,
+          "stop": 46.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 48,
+          "same_steps": true,
+          "stop": 48.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 50,
+          "same_steps": true,
+          "stop": 50.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 52,
+          "same_steps": true,
+          "stop": 52.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 54,
+          "same_steps": true,
+          "stop": 54.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 56,
+          "same_steps": true,
+          "stop": 56.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 58,
+          "same_steps": true,
+          "stop": 58.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 60,
+          "same_steps": true,
+          "stop": 60.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 62,
+          "same_steps": true,
+          "stop": 62.0
+        },
+        {
+          "accepted": 2,
+          "code": 0,
+          "converged": true,
+          "goal": 64,
+          "same_steps": true,
+          "stop": 64.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 66,
+          "same_steps": true,
+          "stop": 66.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 68,
+          "same_steps": true,
+          "stop": 68.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 70,
+          "same_steps": true,
+          "stop": 70.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 72,
+          "same_steps": true,
+          "stop": 72.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 74,
+          "same_steps": true,
+          "stop": 74.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 76,
+          "same_steps": true,
+          "stop": 76.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 78,
+          "same_steps": true,
+          "stop": 78.0
+        },
+        {
+          "accepted": 9,
+          "code": 0,
+          "converged": true,
+          "goal": 80,
+          "same_steps": true,
+          "stop": 80.0
+        }
+      ],
+      "initial_score": 0.06021064075327221,
+      "initial_valid_until_s": 80,
+      "mw": 23,
+      "original": "5deecf42c75ec772dc53abe4c5e3ce0c02d8139ba3196f27229757ab93e4d193",
+      "path": "point_multi",
+      "peak_steps": 9,
+      "prediction_sha": "2e21af951af68fd82f4d2f8ee5ca5893deeaf6bd6d1d7879461d10cfd8c3a618",
+      "rmse": [
+        0.3065258028553482,
+        0.4527961943295069,
+        0.16563243728903093
+      ],
+      "same_prefix": true,
+      "score": 0.060210640753272225,
+      "updated_end_s": 80
+    },
+    {
+      "accepted": 41,
+      "all_prior_dt_matched": true,
+      "history": [
+        {
+          "accepted": 2,
+          "code": 0,
+          "converged": true,
+          "goal": 2,
+          "same_steps": true,
+          "stop": 2.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 4,
+          "same_steps": true,
+          "stop": 4.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 6,
+          "same_steps": true,
+          "stop": 6.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 8,
+          "same_steps": true,
+          "stop": 8.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 10,
+          "same_steps": true,
+          "stop": 10.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 12,
+          "same_steps": true,
+          "stop": 12.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 14,
+          "same_steps": true,
+          "stop": 14.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 16,
+          "same_steps": true,
+          "stop": 16.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 18,
+          "same_steps": true,
+          "stop": 18.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 20,
+          "same_steps": true,
+          "stop": 20.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 22,
+          "same_steps": true,
+          "stop": 22.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 24,
+          "same_steps": true,
+          "stop": 24.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 26,
+          "same_steps": true,
+          "stop": 26.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 28,
+          "same_steps": true,
+          "stop": 28.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 30,
+          "same_steps": true,
+          "stop": 30.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 32,
+          "same_steps": true,
+          "stop": 32.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 34,
+          "same_steps": true,
+          "stop": 34.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 36,
+          "same_steps": true,
+          "stop": 36.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 38,
+          "same_steps": true,
+          "stop": 38.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 40,
+          "same_steps": true,
+          "stop": 40.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 42,
+          "same_steps": true,
+          "stop": 42.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 44,
+          "same_steps": true,
+          "stop": 44.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 46,
+          "same_steps": true,
+          "stop": 46.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 48,
+          "same_steps": true,
+          "stop": 48.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 50,
+          "same_steps": true,
+          "stop": 50.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 52,
+          "same_steps": true,
+          "stop": 52.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 54,
+          "same_steps": true,
+          "stop": 54.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 56,
+          "same_steps": true,
+          "stop": 56.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 58,
+          "same_steps": true,
+          "stop": 58.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 60,
+          "same_steps": true,
+          "stop": 60.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 62,
+          "same_steps": true,
+          "stop": 62.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 64,
+          "same_steps": true,
+          "stop": 64.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 66,
+          "same_steps": true,
+          "stop": 66.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 68,
+          "same_steps": true,
+          "stop": 68.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 70,
+          "same_steps": true,
+          "stop": 70.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 72,
+          "same_steps": true,
+          "stop": 72.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 74,
+          "same_steps": true,
+          "stop": 74.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 76,
+          "same_steps": true,
+          "stop": 76.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 78,
+          "same_steps": true,
+          "stop": 78.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 80,
+          "same_steps": true,
+          "stop": 80.0
+        }
+      ],
+      "initial_score": 0.2072519212454124,
+      "initial_valid_until_s": 80,
+      "mw": 23,
+      "original": "bed434e8cfd013002d9980374ec6bc081960e12144eaf3926c576872de38ce47",
+      "path": "official_single",
+      "peak_steps": 2,
+      "prediction_sha": "9361f083193c8cdffa52f7cdb070929738310386587e21021847f056ca23f8e5",
+      "rmse": [
+        0.6022914234716088,
+        0.5884441737520258,
+        0.26810197414769077
+      ],
+      "same_prefix": true,
+      "score": 0.2072519212454125,
+      "updated_end_s": 80
+    },
+    {
+      "accepted": 41,
+      "all_prior_dt_matched": true,
+      "history": [
+        {
+          "accepted": 2,
+          "code": 0,
+          "converged": true,
+          "goal": 2,
+          "same_steps": true,
+          "stop": 2.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 4,
+          "same_steps": true,
+          "stop": 4.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 6,
+          "same_steps": true,
+          "stop": 6.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 8,
+          "same_steps": true,
+          "stop": 8.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 10,
+          "same_steps": true,
+          "stop": 10.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 12,
+          "same_steps": true,
+          "stop": 12.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 14,
+          "same_steps": true,
+          "stop": 14.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 16,
+          "same_steps": true,
+          "stop": 16.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 18,
+          "same_steps": true,
+          "stop": 18.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 20,
+          "same_steps": true,
+          "stop": 20.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 22,
+          "same_steps": true,
+          "stop": 22.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 24,
+          "same_steps": true,
+          "stop": 24.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 26,
+          "same_steps": true,
+          "stop": 26.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 28,
+          "same_steps": true,
+          "stop": 28.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 30,
+          "same_steps": true,
+          "stop": 30.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 32,
+          "same_steps": true,
+          "stop": 32.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 34,
+          "same_steps": true,
+          "stop": 34.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 36,
+          "same_steps": true,
+          "stop": 36.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 38,
+          "same_steps": true,
+          "stop": 38.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 40,
+          "same_steps": true,
+          "stop": 40.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 42,
+          "same_steps": true,
+          "stop": 42.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 44,
+          "same_steps": true,
+          "stop": 44.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 46,
+          "same_steps": true,
+          "stop": 46.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 48,
+          "same_steps": true,
+          "stop": 48.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 50,
+          "same_steps": true,
+          "stop": 50.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 52,
+          "same_steps": true,
+          "stop": 52.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 54,
+          "same_steps": true,
+          "stop": 54.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 56,
+          "same_steps": true,
+          "stop": 56.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 58,
+          "same_steps": true,
+          "stop": 58.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 60,
+          "same_steps": true,
+          "stop": 60.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 62,
+          "same_steps": true,
+          "stop": 62.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 64,
+          "same_steps": true,
+          "stop": 64.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 66,
+          "same_steps": true,
+          "stop": 66.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 68,
+          "same_steps": true,
+          "stop": 68.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 70,
+          "same_steps": true,
+          "stop": 70.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 72,
+          "same_steps": true,
+          "stop": 72.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 74,
+          "same_steps": true,
+          "stop": 74.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 76,
+          "same_steps": true,
+          "stop": 76.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 78,
+          "same_steps": true,
+          "stop": 78.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 80,
+          "same_steps": true,
+          "stop": 80.0
+        }
+      ],
+      "initial_score": 0.20622154961173886,
+      "initial_valid_until_s": 80,
+      "mw": 23,
+      "original": "3cb4b82c7ae95333d6400a370f200cf918aafc88f352e797fe55f04885536bf9",
+      "path": "official_multi",
+      "peak_steps": 2,
+      "prediction_sha": "fdece8482e2bcf25437129209f4dcd04bc2b006b56fc65a80f5eef1104b24c69",
+      "rmse": [
+        0.600486079566876,
+        0.5945476889748351,
+        0.2653348419039816
+      ],
+      "same_prefix": true,
+      "score": 0.2062215496117388,
+      "updated_end_s": 80
+    },
+    {
+      "accepted": 74,
+      "all_prior_dt_matched": true,
+      "history": [
+        {
+          "accepted": 2,
+          "code": 0,
+          "converged": true,
+          "goal": 2,
+          "same_steps": true,
+          "stop": 2.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 4,
+          "same_steps": true,
+          "stop": 4.0
+        },
+        {
+          "accepted": 5,
+          "code": 0,
+          "converged": true,
+          "goal": 6,
+          "same_steps": true,
+          "stop": 6.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 8,
+          "same_steps": true,
+          "stop": 8.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 10,
+          "same_steps": true,
+          "stop": 10.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 12,
+          "same_steps": true,
+          "stop": 12.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 14,
+          "same_steps": true,
+          "stop": 14.0
+        },
+        {
+          "accepted": 12,
+          "code": 0,
+          "converged": true,
+          "goal": 16,
+          "same_steps": true,
+          "stop": 16.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 18,
+          "same_steps": true,
+          "stop": 18.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 20,
+          "same_steps": true,
+          "stop": 20.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 22,
+          "same_steps": true,
+          "stop": 22.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 24,
+          "same_steps": true,
+          "stop": 24.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 26,
+          "same_steps": true,
+          "stop": 26.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 28,
+          "same_steps": true,
+          "stop": 28.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 30,
+          "same_steps": true,
+          "stop": 30.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 32,
+          "same_steps": true,
+          "stop": 32.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 34,
+          "same_steps": true,
+          "stop": 34.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 36,
+          "same_steps": true,
+          "stop": 36.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 38,
+          "same_steps": true,
+          "stop": 38.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 40,
+          "same_steps": true,
+          "stop": 40.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 42,
+          "same_steps": true,
+          "stop": 42.0
+        },
+        {
+          "accepted": 19,
+          "code": 0,
+          "converged": true,
+          "goal": 44,
+          "same_steps": true,
+          "stop": 44.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 46,
+          "stop": 46.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 48,
+          "stop": 48.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 50,
+          "stop": 50.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 52,
+          "stop": 52.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 54,
+          "stop": 54.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 56,
+          "stop": 56.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 58,
+          "stop": 58.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 60,
+          "stop": 60.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 62,
+          "stop": 62.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 64,
+          "stop": 64.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 66,
+          "stop": 66.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 68,
+          "stop": 68.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 70,
+          "stop": 70.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 72,
+          "stop": 72.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 74,
+          "stop": 74.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 76,
+          "stop": 76.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 78,
+          "stop": 78.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 80,
+          "stop": 80.0
+        }
+      ],
+      "initial_score": null,
+      "initial_valid_until_s": 42,
+      "mw": 23,
+      "original": "44a0b8c14bc342c7f5b8fe757f99f124199f807274efe99471329e2e9db09041",
+      "path": "random_single",
+      "peak_steps": 19,
+      "prediction_sha": "5549523310bd99a100ecabbff81fd9073dc688159a8b71097611585527346286",
+      "rmse": [
+        0.5142456636670606,
+        8.511104198125247,
+        1.3315787448533531
+      ],
+      "same_prefix": true,
+      "score": 3.5548507525295463,
+      "updated_end_s": 80
+    },
+    {
+      "accepted": 91,
+      "all_prior_dt_matched": true,
+      "history": [
+        {
+          "accepted": 2,
+          "code": 0,
+          "converged": true,
+          "goal": 2,
+          "same_steps": true,
+          "stop": 2.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 4,
+          "same_steps": true,
+          "stop": 4.0
+        },
+        {
+          "accepted": 2,
+          "code": 0,
+          "converged": true,
+          "goal": 6,
+          "same_steps": true,
+          "stop": 6.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 8,
+          "same_steps": true,
+          "stop": 8.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 10,
+          "same_steps": true,
+          "stop": 10.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 12,
+          "same_steps": true,
+          "stop": 12.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 14,
+          "same_steps": true,
+          "stop": 14.0
+        },
+        {
+          "accepted": 13,
+          "code": 0,
+          "converged": true,
+          "goal": 16,
+          "same_steps": true,
+          "stop": 16.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 18,
+          "same_steps": true,
+          "stop": 18.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 20,
+          "same_steps": true,
+          "stop": 20.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 22,
+          "same_steps": true,
+          "stop": 22.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 24,
+          "same_steps": true,
+          "stop": 24.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 26,
+          "same_steps": true,
+          "stop": 26.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 28,
+          "same_steps": true,
+          "stop": 28.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 30,
+          "same_steps": true,
+          "stop": 30.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 32,
+          "same_steps": true,
+          "stop": 32.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 34,
+          "same_steps": true,
+          "stop": 34.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 36,
+          "same_steps": true,
+          "stop": 36.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 38,
+          "same_steps": true,
+          "stop": 38.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 40,
+          "same_steps": true,
+          "stop": 40.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 42,
+          "same_steps": true,
+          "stop": 42.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 44,
+          "same_steps": true,
+          "stop": 44.0
+        },
+        {
+          "accepted": 21,
+          "code": 0,
+          "converged": true,
+          "goal": 46,
+          "same_steps": true,
+          "stop": 46.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 48,
+          "stop": 48.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 50,
+          "stop": 50.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 52,
+          "stop": 52.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 54,
+          "stop": 54.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 56,
+          "stop": 56.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 58,
+          "stop": 58.0
+        },
+        {
+          "accepted": 17,
+          "code": 0,
+          "converged": true,
+          "goal": 60,
+          "stop": 60.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 62,
+          "stop": 62.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 64,
+          "stop": 64.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 66,
+          "stop": 66.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 68,
+          "stop": 68.0
+        },
+        {
+          "accepted": 2,
+          "code": 0,
+          "converged": true,
+          "goal": 70,
+          "stop": 70.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 72,
+          "stop": 72.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 74,
+          "stop": 74.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 76,
+          "stop": 76.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 78,
+          "stop": 78.0
+        },
+        {
+          "accepted": 1,
+          "code": 0,
+          "converged": true,
+          "goal": 80,
+          "stop": 80.0
+        }
+      ],
+      "initial_score": null,
+      "initial_valid_until_s": 44,
+      "mw": 23,
+      "original": "f4aa4aaf4af3e2581210663aaeb673d7cca74fda14367afabcff4089fea983a5",
+      "path": "random_multi",
+      "peak_steps": 21,
+      "prediction_sha": "c9d6c60aa9b8a991c16af82c54ac3fb7ed51b02e1c2bdc22a2aeb8a752ea6094",
+      "rmse": [
+        0.5132643507176489,
+        7.872973228722384,
+        1.3149345555141958
+      ],
+      "same_prefix": true,
+      "score": 3.098270625022536,
+      "updated_end_s": 80
+    }
+  ]
+}

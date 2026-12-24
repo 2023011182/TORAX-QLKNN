@@ -1,0 +1,30 @@
+{
+  "accepted": "1d5e1d6372d467573e5ab312c33136de66e6515759b2066721540499112ca982",
+  "all_saved_fluxes_match": [
+    {
+      "branch": "base",
+      "index": 14217,
+      "maxdiff": {
+        "efe_GB": 0.0,
+        "efi_GB": 0.0,
+        "pfe_GB": 0.0
+      },
+      "source": "c83fba426b7e89cf37dd221806990ebfc441c15cfc048d93d65eb6db19d10ec2",
+      "t": 77.1484375
+    }
+  ],
+  "before": 379,
+  "checks": {
+    "160": "ab3d8080f7e6ed47bbee62e002eb823dea1994b06913d8c8465a43c6290b52b3",
+    "320": "84c598e4aea6f5e9f32661e2328cc4a006e179d1ea5b84e1107e0fb68dff95f7"
+  },
+  "controller": "ebbf23a68755f4556d00b9151aa00b6db52146313b0bb2190f4f149139067eb0",
+  "driver": "88b5f037d8e6d442563b2d029ed9df4e55704e7a8ad6343cd4f79011affda8e6",
+  "isolated_caps": [
+    160000000,
+    320000000
+  ],
+  "note": "Every old accepted interval file and check was preserved. Every input at each matching active face, and both ion species and both electron fluxes, compared at file precision. Reference values were computed by the production solver, not copied from the replays.",
+  "parameters": "7cd12595ada10d837d2625223e960cef8f311954123905d051511866e1723f86",
+  "protocol": "b4f2bb07161ac2cd837f1a08252d28e099c3a548f10fb1c75ab4baad0ed770de"
+}

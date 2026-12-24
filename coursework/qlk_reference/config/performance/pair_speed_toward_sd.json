@@ -1,0 +1,91 @@
+{
+ "benchmark": [
+  {
+   "i": 1,
+   "request": "9a5206f4b3d0959890346dce249248f67ce5359cbfdeb124c3527bced9ad5dbe",
+   "local_sec": 6.075301080942154,
+   "peer_sec": 4.931670252990443,
+   "wall": 6.076523182913661,
+   "flags_local": [],
+   "flags_peer": [],
+   "input_all": "d2901d33f097212cf05422d608752de2ab8940894e798fa085cc67f268166b28",
+   "outputs": "05a2c651869ddf06a74ae20b362136fe519cffbdfeea56bb6076c49b8b225689",
+   "local": "a704416af57c219bb0ef9247a254bcc4ff38f456bfa97d1ca4025c00ab9b92a4",
+   "peer": "c66f646fbcdd16ffb347f2aeac122f854204211c9e01b65106680d5441bae488",
+   "MW": 20,
+   "spectrum": 1,
+   "max_flux_diff": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "i": 2,
+   "request": "6599bdc489e98b56fc29c8cbcb5c2e6fd70c02fd57120face18e4b99447886ac",
+   "local_sec": 6.193251008167863,
+   "peer_sec": 6.132714226958342,
+   "wall": 6.218570686876774,
+   "flags_local": [],
+   "flags_peer": [],
+   "input_all": "fd15444f633037c8b2e3974e2d72850ff0abf9be11dff875423360dc1add687b",
+   "outputs": "e4b017a1f527e92561fbdf89dc5dc2c272c2090c93dd3f4746454e9076ccab5a",
+   "local": "cd7d498129494467c0ca57be612fce6d824e32ed33e25eda347391362349c729",
+   "peer": "1541e1c341a9bf23e2a5ea81a80669381c474701524bdf8c953e6464fa657c02",
+   "MW": 20,
+   "spectrum": 545,
+   "max_flux_diff": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "i": 3,
+   "request": "299d9ac5962a9b99b54b3a18e3816dd7786823b7660c333d33cb80086df6d628",
+   "local_sec": 6.1245618015527725,
+   "peer_sec": 5.587261531036347,
+   "wall": 6.125812407582998,
+   "flags_local": [],
+   "flags_peer": [],
+   "input_all": "7546f2bfeebbc4cb1f7fb42745ee9c8df9f989d58447900376fb1b6b43dcf2ad",
+   "outputs": "5f497e3c8989972bc50838bb3a5fbe28f4560cb8c926f53be57159f0a8f77c4c",
+   "local": "5ddd6098a63318933c1ebcfd45c81d900a5762a0bb3fb4582ff4af1a880415e9",
+   "peer": "47007b956d290e8ccb71c69200953ff291014883e5dc320cd5ca4f2f8f776b3d",
+   "MW": 20,
+   "spectrum": 7273,
+   "max_flux_diff": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "i": 4,
+   "request": "ab73d290b1831ca8d789b662e4eea979e5ab50ded000cdb7327102d092c8ba83",
+   "local_sec": 6.035016726702452,
+   "peer_sec": 5.3863252779701725,
+   "wall": 6.036685599014163,
+   "flags_local": [],
+   "flags_peer": [],
+   "input_all": "539202038e0770e4b25f899954ccd4430f03ac811807cd58a82b5656d3e1b934",
+   "outputs": "de6c3cb7754fb9fed243b1299bbe8658add69a9389866f50ef0d761aa2d18f0a",
+   "local": "76c7d3ddb47d3b4f73e7f0b1f37db53a5ab8d55054bade88a20dca61f37cf161",
+   "peer": "67520a90f76bea79ddfa49c8c4ba042e3c174546411d409b3ca4a483432f7658",
+   "MW": 19,
+   "spectrum": 7350,
+   "max_flux_diff": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "compiled": {
+  "spectrum_driver": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770",
+  "qlk": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+  "library": "64c877d2230759fce97978ab51aa9dfbb8b806bbe6d591b4643aa454d9ab2219",
+  "parameters": "107c9e8eb28e4c7d4f56a0c30beab9eb5986a29e4aefa9a58cf26cf9def4fac7",
+  "script": "5b3bd1b852385a87e5e2120e6c724f02b9252c18e27deac78901a0255b202b32"
+ }
+}

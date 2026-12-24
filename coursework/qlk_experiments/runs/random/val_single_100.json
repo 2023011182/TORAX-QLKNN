@@ -1,0 +1,151 @@
+{
+  "complete": false,
+  "intervals_split": 3,
+  "mode": "single",
+  "n_steps": 25,
+  "point_val": [
+    1.4022670536440909,
+    1.2024689894247056
+  ],
+  "power": 19,
+  "reason": {
+    "accepted": 16,
+    "code": 0,
+    "dt": [
+      0.6666666666666667,
+      0.4444444444444447,
+      0.09876543209876547,
+      0.0877914951989026,
+      0.026012294873748888,
+      0.0027832085050101723,
+      0.0009239183240225818,
+      0.0009226509463490245,
+      0.0009213853071907962,
+      0.0009201214041631,
+      0.0009188592348844116,
+      0.0003058662656588255,
+      0.000305726409113028,
+      0.0003055866165162683,
+      0.00030544688783930616,
+      0.000305307223052914
+    ],
+    "finite": true,
+    "flag": false,
+    "reason": "incomplete interval, failed strict solver check, nonphysical or nonfinite profile",
+    "t": 13.33259841040633,
+    "target": 14
+  },
+  "retries": 4,
+  "score": null,
+  "seconds": 2.1726328413933516,
+  "snapshot": {
+    "digest": "c216d903f67b367cb03baa9405666233c1dafe8b1dfb08febd58309d3a87ed52",
+    "file": "runs/random/single_100.pkl",
+    "parameters": "b764ae6e0a7a4c29a9e32a2f28f20fc0367945ed80a5c9b799bd7b075119e32e"
+  },
+  "steps": [
+    {
+      "accepted": 2,
+      "code": 0,
+      "dt": [
+        0.2222222222222222,
+        1.7777777777777777
+      ],
+      "finite": true,
+      "flag": true,
+      "inferred_retries": 2,
+      "t": 2.0,
+      "target": 2
+    },
+    {
+      "accepted": 1,
+      "code": 0,
+      "dt": [
+        2.0
+      ],
+      "finite": true,
+      "flag": true,
+      "inferred_retries": 0,
+      "t": 4.0,
+      "target": 4
+    },
+    {
+      "accepted": 3,
+      "code": 0,
+      "dt": [
+        0.6666666666666667,
+        0.4444444444444444,
+        0.8888888888888884
+      ],
+      "finite": true,
+      "flag": true,
+      "inferred_retries": 2,
+      "t": 6.0,
+      "target": 6
+    },
+    {
+      "accepted": 1,
+      "code": 0,
+      "dt": [
+        2.0
+      ],
+      "finite": true,
+      "flag": true,
+      "inferred_retries": 0,
+      "t": 8.0,
+      "target": 8
+    },
+    {
+      "accepted": 1,
+      "code": 0,
+      "dt": [
+        2.0
+      ],
+      "finite": true,
+      "flag": true,
+      "inferred_retries": 0,
+      "t": 10.0,
+      "target": 10
+    },
+    {
+      "accepted": 1,
+      "code": 0,
+      "dt": [
+        2.0
+      ],
+      "finite": true,
+      "flag": true,
+      "inferred_retries": 0,
+      "t": 12.0,
+      "target": 12
+    },
+    {
+      "accepted": 16,
+      "code": 0,
+      "dt": [
+        0.6666666666666667,
+        0.4444444444444447,
+        0.09876543209876547,
+        0.0877914951989026,
+        0.026012294873748888,
+        0.0027832085050101723,
+        0.0009239183240225818,
+        0.0009226509463490245,
+        0.0009213853071907962,
+        0.0009201214041631,
+        0.0009188592348844116,
+        0.0003058662656588255,
+        0.000305726409113028,
+        0.0003055866165162683,
+        0.00030544688783930616,
+        0.000305307223052914
+      ],
+      "finite": true,
+      "flag": false,
+      "t": 13.33259841040633,
+      "target": 14
+    }
+  ],
+  "update": 100,
+  "valid_until_s": 12
+}

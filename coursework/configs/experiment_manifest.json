@@ -1,0 +1,59 @@
+{
+  "created_utc": "2026-12-09T20:12:08.416493+00:00",
+  "train_MW": [
+    18,
+    20,
+    22
+  ],
+  "validation_MW": [
+    19
+  ],
+  "test_MW": [
+    17,
+    21,
+    23
+  ],
+  "physics_duration_s": 80,
+  "nominal_dt_s": 2,
+  "radial_cells": 25,
+  "groups": [
+    "A",
+    "B",
+    "C",
+    "single"
+  ],
+  "initialization": {
+    "A": "published QLKNN10D",
+    "B": "A",
+    "C": "selected B",
+    "single": "same selected B"
+  },
+  "all_network_layers_trainable": true,
+  "test_references_sealed_during_training": true,
+  "storage_root": "/root/shared-nvme/coursework",
+  "source_weights_commit": "de3c1cf04a6c3e7da3a9b752eda61b5c251ec9ff",
+  "hashes": {
+    "weights/A/dfeitg_gb_div_efiitg_gb.json": "827755f0f3c6ba565beae7db1f599c735aac961486b6d574039232ca07de61ae",
+    "weights/A/dfetem_gb_div_efetem_gb.json": "1a67201946a16932f34367ab7e1a53ce8894612baa432372e955f84861c269b0",
+    "weights/A/dfiitg_gb_div_efiitg_gb.json": "868686664bec8897aa98a943cf92f7e34bcc3968e03a1bbabbe89f6955a56bd0",
+    "weights/A/dfitem_gb_div_efetem_gb.json": "c2ccd400986a6a308d1c6da4c069282eaab5e6f1e687be6bf03ebdac36cb6738",
+    "weights/A/efeetg_gb.json": "7da7d9d20559a49751b739bb07632b94f8289c559d6cf97eae9c26923f0c4b7d",
+    "weights/A/efeitg_gb_div_efiitg_gb.json": "e51df989ee00cc9fa3ab4bea753509f01c0bf0e417b57bae3e6a6d0ee5a66a0e",
+    "weights/A/efetem_gb.json": "74107305daf2ef363c1acaba6592988250b2490b5051ea1f47daec276abd9280",
+    "weights/A/efiitg_gb.json": "82c45bb167666781be2b5802a4d98451828d774b813b5062154a69cc029386d3",
+    "weights/A/efitem_gb_div_efetem_gb.json": "2b56175de2473d93b10aeced3bd7ea1d750a83bae461945f0ebe9923ff730a71",
+    "weights/A/gam_leq_gb.json": "13961a94ab59e4bcd1f410ef17b682fc96b7366cdf94912bfaee3ccbd9d58ebe",
+    "weights/A/pfeitg_gb_div_efiitg_gb.json": "3bb7139e72ce443966cd9a33503999efaf08324e78cacadda14ba332123a81f0",
+    "weights/A/pfetem_gb_div_efetem_gb.json": "a51fecb5b2d5f5b64a32633550b3444932739dfb0b146de08db9a64e24dbfea0",
+    "weights/A/vceitg_gb_div_efiitg_gb.json": "25538225428ede89501e10f9fbae34c847c5b4dae8d0dcb9f236b1e85f611fe5",
+    "weights/A/vcetem_gb_div_efetem_gb.json": "96ddf419272bfacc4ec2020b144fb6f864ce934e9334eed2f5a0522848e72983",
+    "weights/A/vciitg_gb_div_efiitg_gb.json": "59aa11a049eeb26494513c9556ab9b86e53978d99c159a96352d8d61209ac878",
+    "weights/A/vcitem_gb_div_efetem_gb.json": "403c06c61b7cea7fae281fa830c60823a6c5c8656966d13709bdebe45f0dcca0",
+    "weights/A/vteitg_gb_div_efiitg_gb.json": "8b37688fa9fc5148f79aa295d8a15aad7ccb9e77b61a027362138c704ae97e34",
+    "weights/A/vtetem_gb_div_efetem_gb.json": "efda97b470d55f6da9d0e15a2cf05bff2ab9532159bbe22dd7d46fd15237a6fe",
+    "weights/A/vtiitg_gb_div_efiitg_gb.json": "846f8c42d9b9c0562b7b4421650bd9a8613fab1d4992c082853efaffd526649c",
+    "weights/A/vtitem_gb_div_efetem_gb.json": "deb005abc280129287e1ba33f664a667316850928dd12744d3e0cf7795922314",
+    "configs/baseline.json": "8aad8ba745bc5091c4e4c876fc087ba702a28d06f3a1e5d075683953c6e23ad2",
+    "vendor/iterhybrid.mat2cols": "11d43613bf3b508b1b3d41c63ddefe642d725bf9de8dc0da230ffd3223400e08"
+  }
+}

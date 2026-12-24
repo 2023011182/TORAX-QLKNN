@@ -1,0 +1,11 @@
+{
+  "time_s": 6.0,
+  "source_input": 901,
+  "standalone_binary_sha256": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+  "max_absolute_difference_GB": {
+    "efi_GB": 0.0,
+    "efe_GB": 0.0036000000000058208,
+    "pfe_GB": 0.0
+  },
+  "all_identical": false
+}

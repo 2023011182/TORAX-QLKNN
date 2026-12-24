@@ -1,0 +1,74 @@
+[
+  {
+    "MW": 17,
+    "t": 64,
+    "index": 10442,
+    "file": "call10442.npz",
+    "sha": "d8d82cbb25ba76116e1fce2d7b1c5b688f5ca21237c741bab00671ec636feece",
+    "trial": "64_8_10416"
+  },
+  {
+    "MW": 17,
+    "t": 66,
+    "index": 10631,
+    "file": "call10631.npz",
+    "sha": "0c1427fe570745dff8d68216f5b720b65840707096a4764770044ece70c0bd98",
+    "trial": "66_8_10607"
+  },
+  {
+    "MW": 17,
+    "t": 68,
+    "index": 11210,
+    "file": "call11210.npz",
+    "sha": "f9f1dd63f052dda02ba4ecfcf341e5e97efd358e85743018a6310cda52c07acd",
+    "trial": "68_12_11174"
+  },
+  {
+    "MW": 17,
+    "t": 70,
+    "index": 11786,
+    "file": "call11786.npz",
+    "sha": "aaaa31e8a6eb9bec6f5dc6abee308bf3e2eabf39b17e3754e33bd4db8b2344a2",
+    "trial": "70_12_11750"
+  },
+  {
+    "MW": 17,
+    "t": 72,
+    "index": 12374,
+    "file": "call12374.npz",
+    "sha": "795b472385b9265c5e674ed32503d7f624848081cf161fab9deaf106059d5d2c",
+    "trial": "72_12_12338"
+  },
+  {
+    "MW": 17,
+    "t": 74,
+    "index": 13001,
+    "file": "call13001.npz",
+    "sha": "5c08f418e801e3b28aa6ecc3b275dde87b28bc924e66abfb7234507cc17b42bf",
+    "trial": "74_8_12977"
+  },
+  {
+    "MW": 17,
+    "t": 76,
+    "index": 13769,
+    "file": "call13769.npz",
+    "sha": "ed67c0fa9386fcc23f685d7cc5a989625a199781a292efa48827b1be8e265115",
+    "trial": "76_8_13745"
+  },
+  {
+    "MW": 17,
+    "t": 78,
+    "index": 14546,
+    "file": "call14546.npz",
+    "sha": "93c0b583bb9ab04c6699ad473a88e16e59b427de62a88f509530404d3e484c1a",
+    "trial": "78_8_14522"
+  },
+  {
+    "MW": 17,
+    "t": 80,
+    "index": 15314,
+    "file": "call15314.npz",
+    "sha": "9052733b95c98adf46cc50ce09d4f5f917e50bc1dc630357432cf60a7533db22",
+    "trial": "80_8_15290"
+  }
+]

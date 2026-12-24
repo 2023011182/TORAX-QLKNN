@@ -1,0 +1,134 @@
+{
+ "source": "TORAX 2.0.0 + official Fortran QuaLiKiz 2.8.7",
+ "driver": "QuaLiKiz",
+ "all_spectra_from_scratch": true,
+ "adaptive_plateau": "For small steps below 5.3 ms with unchanged flat-or-decreasing criterion, terminal discrepancy <=0.95% and peak below 0.99%, allow a 1.25x proposal. Actual 1% hard checks, residual and both independent time grids unchanged.",
+ "radial_parallelism": "One 17 face scan, all 16 wavenumbers. No interleaving or distribution.",
+ "mpi_dispatch": "14 MPI ranks, unmodified executable in a new process per call",
+ "step_planning": "Dyadic check intervals from 1/16 s up to 2 s. The minimum aligns every checkpoint with a six-significant-digit filename. Ratio up to 1.5, same strict 1% comparison and 1e-8 residual.",
+ "actual_executable": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+ "scheme": "variable-step stabilized IMEX BDF2 with implicit mass, step 1 stabilized IMEX Euler",
+ "theta_note": "theta=0.5 asks TORAX for the full old-time discrete coefficients. Actual integration is in sbdf.py.",
+ "names": [
+  "T_i",
+  "T_e",
+  "psi",
+  "n_e"
+ ],
+ "tolerance_linearized_mass_solve": 1e-08,
+ "time_validation": "volume weighted relative RMS T_i, T_e, n_e vs independent half step",
+ "contour_period": 1,
+ "power_MW": 17.0,
+ "cap_dt": "0.0078125",
+ "hold_until": "80.0",
+ "startup_schedule": [
+  [
+   0.002,
+   5
+  ],
+  [
+   0.0032,
+   2
+  ],
+  [
+   0.006,
+   4
+  ],
+  [
+   0.014,
+   8
+  ],
+  [
+   0.02,
+   4
+  ],
+  [
+   0.03,
+   5
+  ],
+  [
+   0.062,
+   14
+  ],
+  [
+   0.076,
+   5
+  ],
+  [
+   0.126,
+   12
+  ],
+  [
+   0.25,
+   20
+  ],
+  [
+   0.32,
+   8
+  ],
+  [
+   0.5,
+   18
+  ],
+  [
+   1.0,
+   40
+  ],
+  [
+   1.5,
+   32
+  ],
+  [
+   2.0,
+   28
+  ]
+ ],
+ "adaptive": "post-startup accepted-error controller, independently advanced paired branches, thresholds unchanged",
+ "physical_seconds": 80,
+ "coarse_multiplier": 1,
+ "cores": 14,
+ "code": {
+  "base.py": "24ac9766d6176bd9c767d003c90e3218f9568293447df69d8010e62fb8a79d0c",
+  "sbdf.py": "8e7223c900370f695cf3469619d423e8dd8ac162db9ed77e871f067e247139ab",
+  "worker.py": "4f5787d95c806299298263744ecfa81188ee953b1df141067b832773d03c098c",
+  "compare_verified.py": "79050e3c414a7ec44700294799ca66b102f15bd2ad12f6e8fdb1e90cb64276d9",
+  "advance_series.py": "ccb474df41e9e2b3fd0a39c39e927f7c6c64aa320f140c83ddff664b047670d3",
+  "advance_retry.py": "5064c8e60e500da99b251033991fe1f7dbef120d9df9650daad035706d33f49c",
+  "advance_paced.py": "23b2be3ff802ddb512b9ebf563c163eff02e8eded4453b72821513abcc1a1b7e",
+  "power_sweep_paced.py": "b4aa768cd4ee750e5fbf5c6578b74265dac18ffe746bb175b74e228f523ece7e",
+  "advance17.py": "cba6943680cfefedd7b89c56aabe82e31bb9c745d21c3dbfc6d1d2459361efd8",
+  "power_sweep17.py": "5e62b8de4c7c31f193b8bd7af8d20271526ab485a74d47118d401528e03906e0",
+  "single17.py": "7fbbf653afe7c3c96992fb5f7ce92c729e106ece1a89882ceb007b59d3b898be",
+  "shared17.py": "3b656ae38db4929a3c6cd433b9e0c0ce2ce22be7c6edc9acac009c95613aaebf",
+  "links17.py": "e77d021d2889ebe1a994fe6bb3986a1c90beada9944c9e723cf1f1f96825d4ef",
+  "partner17.py": "24489cc55272f2600e17bad77fb2117b29d29815b332ea8dac4cba20d948ec38",
+  "../config/performance/partition17_test.json": "652b6082d9d474a7097052470b28ecc052fbd40936ee7eb9c7c6d6efe7b925f8",
+  "../config/performance/test_switch17.json": "edf4d643436904aa63a4655c3b617ac50c75d30527294bf459d914ecb596c198",
+  "../config/performance/validate_17.py": "aa4d82d671eec70ca9373c175a28bef8ef01c7408ac27434449abe3f0d92fdfc",
+  "../config/performance/test_switch17.py": "51f32eb57374c1c9afdd0130e19587f0204723b81c173006eb5dacbdd26d5002",
+  "../config/performance/freeze17.py": "1c13ce523c923f8a37bed3e63d19aaba63ad0d6bb4c2e33f5dec9631b7346484",
+  "../config/performance/align17.py": "81f9ac767b2ebf1cdd30a011cf6ff1d73b4bc3b4914d2a89f6c2ee5a12a351c2",
+  "../config/performance/bound_intervals.py": "219927473814621c0b7372223c2b7621e8aaca5b56ab7f7aa4c68ba3ddc9e258",
+  "advance_relief17.py": "4d91354d225ab4ee0b917afc9b5a676f833118dc265e757e8e97d216200cda3a",
+  "power_sweep_relief17.py": "ebaaa13751677c4ed77a9e42bbcc0d6818ee05d91e512ec08d817ba9ad698375",
+  "single_relief17.py": "e3048ceef5f2bfe96a291024f1b9fca5d9eff351af11f9387d34b815b4c27579",
+  "../config/performance/restore_growth.py": "4e1c1179dc6a9d3f40509cdfade4e89ffb5f2f898e6536db65e9a51df1b4d4d7",
+  "../config/performance/restore17.py": "478869057eea22827618bd10d14ec8ec61ca7ec07ffd2b84b7d418e91efa84e9",
+  "../config/performance/advance17_planner_original.txt": "9440554e61af52c42bf7ccd30b13d9b670c92fc8f303cc670b524917336216f5",
+  "cross_power_paced.py": "2bca996b7084744ad31a71504128d0b7b5527c9bfb4a7ccc64cc9f573e6e5c5d",
+  "../config/performance/qlk_yield": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770",
+  "../config/performance/yield_idle.f90": "62643a3505c5c519e9db8af578e810d5a48ca74d7a3ed120bdb26f7325ffb9a3",
+  "../config/performance/build_yield.py": "7a8107100bb07cd5854648eb1e5a5e10f1ba0b7bb36d3c6ac23af5fd9014369f",
+  "../config/performance/build.json": "53373129dc8ea91d811597047d02ad77ea791b70f4b48d3b0bb3a49363085d56",
+  "../config/performance/timing_qlk_yield.json": "fb450f0a2f474ea5d3670418a4bb3550b38fe838feda0736b9782fe4475118a4",
+  "retry_cubature.py": "ee3114dcf1989712892f4651a741d1aec70f3f50d4d572ee733317cc3b2f786f",
+  "guard_cubature.py": "876a8a1b084fb7a45b592e5de535e31de90b8623e7e8a84b5edeba31e246370c",
+  "qlk_repeat": "6bdc0725f80bd0296feffcd543a037047cbb3643ecb7ce516c5be93730591f5b",
+  "qlk_repeat.f90": "b31933b07b351f4f18b7490cc27e39c3f5b1a031c211045003a1a5e91a3ee46a",
+  "fresh17.py": "04b02ab33551f80dea1efc0b3bfff21dc40485178e861a5fc24603793513522e",
+  "../config/performance/build_fresh17.py": "46a14ec158ac5e3e37452714e8e1b5582e9cc308708f633255064cbbf9ace988"
+ },
+ "geometry": "11d43613bf3b508b1b3d41c63ddefe642d725bf9de8dc0da230ffd3223400e08",
+ "qlk_library": "64c877d2230759fce97978ab51aa9dfbb8b806bbe6d591b4643aa454d9ab2219",
+ "quadrature_limit": "20M, if exhausted recompute at 80M and compare with independent 160M at identical precision."
+}

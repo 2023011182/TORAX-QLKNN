@@ -145,7 +145,7 @@ E041,qlk_experiments/src/crossing_comparison.py,explicit
 E042,qlk_experiments/metrics/article_profiles.json,explicit
 E042,qlk_experiments/src/article_profiles.py,explicit
 E043,qlk_experiments/validation/reselect128_ADYL01/summary.json,explicit
-E043,qlk_experiments/validation/reselect128_ADYL01/validate.py,inferred_sibling
-E043,qlk_experiments/validation/reselect128_ADYL01/selection.sha256,inferred_sibling
+E043,qlk_experiments/validation/reselect128_ADYL01/validate.py,verified_shorthand
+E043,qlk_experiments/validation/reselect128_ADYL01/selection.sha256,verified_shorthand
 E044,qlk_experiments/validation/reselect128_ADYL01/retest/summary.json,explicit
-E044,qlk_experiments/validation/reselect128_ADYL01/retest/retest.py,inferred_sibling
+E044,qlk_experiments/validation/reselect128_ADYL01/retest.py,verified_shorthand

@@ -1,0 +1,11 @@
+{
+  "archived": "f4bd43e366b6bd7704c179689bba7c863d4227446db72cddd69d52d113b4b653",
+  "locked": "9074721757a3b6bd5e355074b5515417b1d525b74f8e0a99c30bd1b4e09bf0ca",
+  "protocol": "0fd88ecd7e69c05202545a24509704bd13a741bea7c696ceab91d2c81716e797",
+  "purpose": "Evaluate each chosen checkpoint on previously unseen profiles and the existing point split. Never pass test scores to selection.",
+  "test": [
+    17,
+    21,
+    23
+  ]
+}

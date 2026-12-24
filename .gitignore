@@ -3,6 +3,10 @@
 !/.gitignore
 !/.gitattributes
 !/README.md
+!/examples/
+/examples/*
+!/examples/iter_rampup.py
+!/examples/iter_rampup.json
 !/tools/
 /tools/*
 !/tools/*.py
@@ -34,6 +38,12 @@
 !/provenance/inputs.sha256
 !/provenance/evidence.csv
 !/provenance/study.json
+!/provenance/coursework.sha256
+!/provenance/TORAX-LICENSE
+!/pytest.ini
+# Files in coursework are deliberately tracked from the reviewed SHA-256 list.
+# Never add a new training run or its credentials via a blanket git add.
+/coursework/
 
 # Local caches, connection details, and unpublished working material.
 .env*

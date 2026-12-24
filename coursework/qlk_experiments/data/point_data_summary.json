@@ -1,0 +1,354 @@
+{
+  "source": "https://zenodo.org/records/3497066/files/Zeffcombo_prepared.nc.1?download=1",
+  "source_file_size": 12584525386,
+  "feature_names": [
+    "Zeff",
+    "Ati",
+    "Ate",
+    "An",
+    "q",
+    "smag",
+    "x",
+    "Ti_Te",
+    "logNustar"
+  ],
+  "label_variables": [
+    "efiITG_GB",
+    "efeITG_GB",
+    "pfeITG_GB",
+    "efeTEM_GB",
+    "efiTEM_GB",
+    "pfeTEM_GB",
+    "efeETG_GB",
+    "gam_leq_GB"
+  ],
+  "output_names": [
+    "qi_itg",
+    "qe_itg",
+    "pfe_itg",
+    "qe_tem",
+    "qi_tem",
+    "pfe_tem",
+    "qe_etg",
+    "gamma_max"
+  ],
+  "raw_rows_selected": 18978,
+  "quality_pass": 16355,
+  "quality_rejections_by_rule": {
+    "finite": 0,
+    "heat_nonnegative": 646,
+    "gamma_nonnegative": 0,
+    "ck": 1245,
+    "ambipolar": 1239,
+    "septot_ions": 574,
+    "septot_electrons": 5,
+    "not_femto": 34
+  },
+  "normalization": "published a_minor GyroBohm labels; logNustar=log10(Nustar); no label normalization conversion",
+  "nearest_search": "exact top20 raw-grid neighbours per split from separable Cartesian metric, then quality/tolerance filters, keep at most5; no global nearest-valid claim",
+  "split": {
+    "train": {
+      "queries": 2000,
+      "covered_queries": 1735,
+      "coverage": 0.8675,
+      "selected_rows": 6653,
+      "unique_background_groups": 298,
+      "stable_counts": {
+        "qi_itg": 2334,
+        "qe_tem": 4613,
+        "qe_etg": 3962
+      },
+      "unstable_counts": {
+        "qi_itg": 4319,
+        "qe_tem": 2040,
+        "qe_etg": 2691
+      },
+      "query_outside_public_axis_bounds_rate": 0.1875,
+      "outside_rate_by_feature": {
+        "Zeff": 0.0,
+        "Ati": 0.129,
+        "Ate": 0.185,
+        "An": 0.038,
+        "q": 0.0015,
+        "smag": 0.0,
+        "x": 0.0,
+        "Ti_Te": 0.0005,
+        "logNustar": 0.0015
+      },
+      "input_clipped_rate": 0.0,
+      "nearest_rows": 903,
+      "threshold_scan_rows": 5982,
+      "coverage_by_phase_and_radius": {
+        "t": [
+          {
+            "low": 0,
+            "high": 20,
+            "queries": 496,
+            "covered": 412,
+            "coverage": 0.8306451612903226
+          },
+          {
+            "low": 20,
+            "high": 40,
+            "queries": 480,
+            "covered": 418,
+            "coverage": 0.8708333333333333
+          },
+          {
+            "low": 40,
+            "high": 60,
+            "queries": 480,
+            "covered": 420,
+            "coverage": 0.875
+          },
+          {
+            "low": 60,
+            "high": 80.00001,
+            "queries": 544,
+            "covered": 485,
+            "coverage": 0.8915441176470589
+          }
+        ],
+        "rho": [
+          {
+            "low": 0.25,
+            "high": 0.45,
+            "queries": 625,
+            "covered": 625,
+            "coverage": 1.0
+          },
+          {
+            "low": 0.45,
+            "high": 0.65,
+            "queries": 625,
+            "covered": 625,
+            "coverage": 1.0
+          },
+          {
+            "low": 0.65,
+            "high": 0.9,
+            "queries": 750,
+            "covered": 485,
+            "coverage": 0.6466666666666666
+          }
+        ]
+      },
+      "accepted_distance_quantiles": [
+        0.1828989968789795,
+        0.384546555089546,
+        0.5827457759354079,
+        0.6722856699126003,
+        1.384700774277303
+      ]
+    },
+    "val": {
+      "queries": 656,
+      "covered_queries": 571,
+      "coverage": 0.8704268292682927,
+      "selected_rows": 3247,
+      "unique_background_groups": 141,
+      "stable_counts": {
+        "qi_itg": 1163,
+        "qe_tem": 2375,
+        "qe_etg": 1987
+      },
+      "unstable_counts": {
+        "qi_itg": 2084,
+        "qe_tem": 872,
+        "qe_etg": 1260
+      },
+      "query_outside_public_axis_bounds_rate": 0.19054878048780488,
+      "outside_rate_by_feature": {
+        "Zeff": 0.0,
+        "Ati": 0.12804878048780488,
+        "Ate": 0.18902439024390244,
+        "An": 0.0350609756097561,
+        "q": 0.001524390243902439,
+        "smag": 0.0,
+        "x": 0.0,
+        "Ti_Te": 0.0,
+        "logNustar": 0.001524390243902439
+      },
+      "input_clipped_rate": 0.0,
+      "nearest_rows": 547,
+      "threshold_scan_rows": 2797,
+      "coverage_by_phase_and_radius": {
+        "t": [
+          {
+            "low": 0,
+            "high": 20,
+            "queries": 160,
+            "covered": 133,
+            "coverage": 0.83125
+          },
+          {
+            "low": 20,
+            "high": 40,
+            "queries": 160,
+            "covered": 140,
+            "coverage": 0.875
+          },
+          {
+            "low": 40,
+            "high": 60,
+            "queries": 160,
+            "covered": 140,
+            "coverage": 0.875
+          },
+          {
+            "low": 60,
+            "high": 80.00001,
+            "queries": 176,
+            "covered": 158,
+            "coverage": 0.8977272727272727
+          }
+        ],
+        "rho": [
+          {
+            "low": 0.25,
+            "high": 0.45,
+            "queries": 205,
+            "covered": 205,
+            "coverage": 1.0
+          },
+          {
+            "low": 0.45,
+            "high": 0.65,
+            "queries": 205,
+            "covered": 205,
+            "coverage": 1.0
+          },
+          {
+            "low": 0.65,
+            "high": 0.9,
+            "queries": 246,
+            "covered": 161,
+            "coverage": 0.6544715447154471
+          }
+        ]
+      },
+      "accepted_distance_quantiles": [
+        0.19294582572458704,
+        0.4172574071813419,
+        0.6591216263720173,
+        0.7256844151882473,
+        1.4765428139552599
+      ]
+    },
+    "test": {
+      "queries": 2048,
+      "covered_queries": 1777,
+      "coverage": 0.86767578125,
+      "selected_rows": 4000,
+      "unique_background_groups": 170,
+      "stable_counts": {
+        "qi_itg": 1402,
+        "qe_tem": 2679,
+        "qe_etg": 2334
+      },
+      "unstable_counts": {
+        "qi_itg": 2598,
+        "qe_tem": 1321,
+        "qe_etg": 1666
+      },
+      "query_outside_public_axis_bounds_rate": 0.1865234375,
+      "outside_rate_by_feature": {
+        "Zeff": 0.0,
+        "Ati": 0.1298828125,
+        "Ate": 0.18310546875,
+        "An": 0.0400390625,
+        "q": 0.00146484375,
+        "smag": 0.0009765625,
+        "x": 0.0,
+        "Ti_Te": 0.0009765625,
+        "logNustar": 0.00146484375
+      },
+      "input_clipped_rate": 0.0,
+      "nearest_rows": 776,
+      "threshold_scan_rows": 3382,
+      "coverage_by_phase_and_radius": {
+        "t": [
+          {
+            "low": 0,
+            "high": 20,
+            "queries": 528,
+            "covered": 439,
+            "coverage": 0.8314393939393939
+          },
+          {
+            "low": 20,
+            "high": 40,
+            "queries": 480,
+            "covered": 415,
+            "coverage": 0.8645833333333334
+          },
+          {
+            "low": 40,
+            "high": 60,
+            "queries": 480,
+            "covered": 420,
+            "coverage": 0.875
+          },
+          {
+            "low": 60,
+            "high": 80.00001,
+            "queries": 560,
+            "covered": 503,
+            "coverage": 0.8982142857142857
+          }
+        ],
+        "rho": [
+          {
+            "low": 0.25,
+            "high": 0.45,
+            "queries": 640,
+            "covered": 640,
+            "coverage": 1.0
+          },
+          {
+            "low": 0.45,
+            "high": 0.65,
+            "queries": 640,
+            "covered": 640,
+            "coverage": 1.0
+          },
+          {
+            "low": 0.65,
+            "high": 0.9,
+            "queries": 768,
+            "covered": 497,
+            "coverage": 0.6471354166666666
+          }
+        ]
+      },
+      "accepted_distance_quantiles": [
+        0.22822669964160536,
+        0.4272155230797345,
+        0.6808958972100779,
+        0.7659905913638323,
+        1.413582801837404
+      ]
+    }
+  },
+  "zero_flux_zero_lowk_growth_candidates": 2253,
+  "zero_flux_candidates_rejected_by_rule": {
+    "finite": 0,
+    "heat_nonnegative": 0,
+    "gamma_nonnegative": 0,
+    "ck": 0,
+    "ambipolar": 0,
+    "septot_ions": 0,
+    "septot_electrons": 0,
+    "not_femto": 0
+  },
+  "training_scales": [
+    38.17553734072634,
+    11.161791866933031,
+    2.803771104536371,
+    36.390215036677084,
+    16.198901029428153,
+    6.432775712383057,
+    9.628157758785884,
+    0.11139834846354525
+  ]
+}

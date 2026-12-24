@@ -1,0 +1,36 @@
+{
+  "MW": 17,
+  "start_s": 69,
+  "end_s": 70.25,
+  "matched_times": 160,
+  "extra_steps": 320,
+  "max_pct": [
+    0.15801564857970776,
+    0.3049540576165898,
+    0.1710069127752585
+  ],
+  "final_pct": [
+    0.07448408743030242,
+    0.14398698930706758,
+    0.02600956566967915
+  ],
+  "max_res": 7.97424523351704e-15,
+  "passed": true,
+  "scope": "The accepted fine trajectory and the independently evolved extra-fine trajectory from 69 s have identical matched times after strict bisection of all steps through 70.25 s. Segment after 70.25 s omitted because its original trajectory was superseded.",
+  "source": "1cca962f6b396ed720ab114d4e190284242ab9a22850f3be9d7faa3dd29880d1",
+  "evidence": [
+    "121efb88f938c229f9f1a7a5e3ce0d2365a5736f79d0ca62f3038f793861735a"
+  ],
+  "blocks": {
+    "interval_69.125.pkl": "c3e9ee9d7f3d1228c7699e8e541f8979b1856214c4bda2106ffd07e3eb5f62dc",
+    "interval_69.25.pkl": "44ada431e051fdf1c33f756d0a0ddc0c8d8ee37d6cc5a1f5b6b7fbe4f6acc742",
+    "interval_69.375.pkl": "04ba5da0e3880d322e9d62d35e97f4ff14ec67eea284efd7e47d05e26b84db3d",
+    "interval_69.5.pkl": "b3cc30d3f40536a85f43496b31b54bce32869a9ca139d9bff4331d4275198b7e",
+    "interval_69.625.pkl": "ce01ea6bd3e4733a6dcb5377808ef0ee1bd6bfe7a6f2e486977b7f79d35e27dd",
+    "interval_69.75.pkl": "00f15b14a4670d47085618d0fca288dd970ee616319653fa98d5c31200e1e8a2",
+    "interval_69.875.pkl": "23cc4dc1774cf963bcc0aaaad68ba22e002023882a5b36b29b47bde5baf3ab7d",
+    "interval_70.pkl": "07cc9beb6f878c93a08de3fca1e44aef6f05904f92497e2b29f2f9fecfd335d7",
+    "interval_70.125.pkl": "106c3522f9612ba1d6f392d58fa513e19b3ba57f9e1b15905ab35ea0a952fe24",
+    "interval_70.25.pkl": "03163b0b8d97e9cc24ac55111743689349a5bd8e2cc4417fe0bf754dc6d1eb0a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "MW": 23,
+  "start": 68,
+  "end": 70,
+  "steps": 160,
+  "spectrum": 13421,
+  "face": [
+    19
+  ],
+  "difference_GB": {
+    "efi_GB": 10.066610000000004,
+    "efe_GB": 1.933528,
+    "pfe_GB": 1.4568690999999998
+  },
+  "max_response_pct": [
+    0.1797911334584219,
+    0.1537724053840398,
+    0.24948401326177722
+  ],
+  "final_response_pct": [
+    0.061082323389883675,
+    0.03760847624527216,
+    0.06456096992734944
+  ],
+  "max_replay_to_original_pct": [
+    0.06794945352297052,
+    0.06998077708633214,
+    0.025889046093883226
+  ],
+  "scope": "At t=68 s only, choose between the original and fresh spectrum. Advance both branches with new QuaLiKiz calls for 160 steps until 70 s. Compare branch responses and report drift of the original-input restart separately. This does not bound errors after 70 s.",
+  "initial_gap": 1.609823385706477e-13,
+  "proof": "2b4ad3546e97ea40272b0738dcb2fe5cbe6c8538fb4856582c9de0582c0ede37",
+  "code": "3ed49b2fc992ac6b61b9788593efa895e9c54ae1ca575f32de0bfe3b2d84258b",
+  "payload": "54ddee46b8492ba1eb010691ad530150e8540b1ff02288ae5416bb07c432c9e3"
+}

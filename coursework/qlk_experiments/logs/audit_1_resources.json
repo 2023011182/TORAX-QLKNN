@@ -1,0 +1,18 @@
+{
+  "start_utc": "2026-12-20T07:49:17.752133+00:00",
+  "elapsed_s": 1.977758539840579,
+  "maxrss_KiB": 45536,
+  "exit": 0,
+  "worker": 589123,
+  "source": "recompute_metrics",
+  "sha": "2735cf7a55708b19d6c0b847a8bff2c3c265c98c27ab29582d917d74a511abb3",
+  "gpu_peak_sampled_MiB": 0,
+  "errors": 0,
+  "gpu_samples": [
+    [
+      0.06,
+      0
+    ]
+  ],
+  "note": "Device-wide memory of compute applications sampled every 2 s. Container and host PIDs differ. Instantaneous peak may be higher. CPU RSS uses the maximum across the worker and sampling processes."
+}

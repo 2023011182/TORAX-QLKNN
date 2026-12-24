@@ -1,0 +1,1495 @@
+{
+ "power_MW": 21.0,
+ "end_s": 80.0,
+ "base": {
+  "max_Ip_error_A": 3.725290298461914e-09,
+  "max_Paux_error_W": 0.0,
+  "max_pedestal_Ti_error_keV": 1.1102230246251565e-16,
+  "max_pedestal_Te_error_keV": 1.1102230246251565e-16,
+  "max_pedestal_ne_relative_error": 6.661338147750939e-16,
+  "q_min": 1.6229208909585424,
+  "time_s": 80.0,
+  "solved_states": 3572,
+  "minima": {
+   "T_i_keV": 0.31757361803084244,
+   "T_e_keV": 0.31757361803084244,
+   "n_e_m3": 3.255200798667881e+18
+  },
+  "maxima": {
+   "T_i_keV": 5.882,
+   "T_e_keV": 34.56683400985296,
+   "n_e_m3": 6.046853639901906e+19
+  },
+  "max_discrete_residual": 1.7586239424285307e-13,
+  "stabilization_max": [
+   0.078044062397311,
+   0.09760599774771887,
+   3.6628484866052125e-07,
+   0.0945311301668278
+  ],
+  "max_step_change": [
+   0.016598718982485328,
+   0.022972476663762675,
+   0.02220820608971119
+  ],
+  "dt_range_s": [
+   0.00039999999999999996,
+   0.125
+  ]
+ },
+ "half": {
+  "max_Ip_error_A": 3.725290298461914e-09,
+  "max_Paux_error_W": 0.0,
+  "max_pedestal_Ti_error_keV": 1.1102230246251565e-16,
+  "max_pedestal_Te_error_keV": 1.1102230246251565e-16,
+  "max_pedestal_ne_relative_error": 7.771561172376096e-16,
+  "q_min": 1.6232079521512643,
+  "time_s": 80.0,
+  "solved_states": 7143,
+  "minima": {
+   "T_i_keV": 0.31757361803084244,
+   "T_e_keV": 0.31757361803084244,
+   "n_e_m3": 3.2552009988492954e+18
+  },
+  "maxima": {
+   "T_i_keV": 5.882,
+   "T_e_keV": 34.57270195832785,
+   "n_e_m3": 6.047575770479423e+19
+  },
+  "max_discrete_residual": 7.849592362620189e-14,
+  "stabilization_max": [
+   0.05538056527062371,
+   0.061574879201070354,
+   1.6634173772778767e-07,
+   0.05143837352124549
+  ],
+  "max_step_change": [
+   0.009905488100720228,
+   0.011281153458816195,
+   0.010892149246461091
+  ],
+  "dt_range_s": [
+   0.00019999999999999987,
+   0.0625
+  ]
+ },
+ "grid_comparison": {
+  "T_i_keV": {
+   "weighted_ratio": 0.0022087005576102653,
+   "max_ratio": 0.009204714439644091,
+   "time_of_max_s": 37.36363636363637,
+   "final_ratio": 0.00419016166889788
+  },
+  "T_e_keV": {
+   "weighted_ratio": 0.003693824270318366,
+   "max_ratio": 0.009951231592196654,
+   "time_of_max_s": 18.354166666666668,
+   "final_ratio": 0.004830657062849739
+  },
+  "n_e_m3": {
+   "weighted_ratio": 0.004208126363888905,
+   "max_ratio": 0.009600660412992545,
+   "time_of_max_s": 70.83333333333333,
+   "final_ratio": 0.008820311985319042
+  },
+  "q_face": {
+   "weighted_ratio": 0.00046584330947586336,
+   "max_ratio": 0.0014909037615202752,
+   "time_of_max_s": 75.140625,
+   "final_ratio": 0.0010493448876592473
+  }
+ },
+ "validated_duration_s": 80.0,
+ "method": "TORAX finite volumes. First step stabilized IMEX Euler, then variable-step stabilized IMEX-BDF2 in conserved variables. Each distinct plasma state uses a full 16-wavenumber Fortran QuaLiKiz spectrum (17 active faces).",
+ "residual_definition": "The residual is of the linearly stabilized time discretization including the converged thermodynamic mass. It is not a fully implicit backward-Euler residual.",
+ "units_note": "Relative RMS ratios are dimensionless fractions. T_i and T_e in keV, n_e in m^-3. Times in physical seconds.",
+ "temporal_threshold": 0.01,
+ "scope": "Numerical time-step test for this configured model at 25 radial cells. No experimental validation or spatial-convergence claim.",
+ "passed_to_end": true,
+ "complete": true,
+ "provenance": [
+  {
+   "source": "TORAX 2.0.0 + official Fortran QuaLiKiz 2.8.7",
+   "driver": "qlk_yield",
+   "all_spectra_from_scratch": true,
+   "mpi_dispatch": "Fortran PMPI_Test releases the dispatcher CPU after 14 unsuccessful polls. Original 14-rank physics library and input parameters.",
+   "step_planning": "Shorter adaptive verification intervals. Ratio up to 1.5, same strict 1% comparison and 1e-8 residual.",
+   "actual_executable": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770",
+   "scheme": "variable-step stabilized IMEX BDF2 with implicit mass, step 1 stabilized IMEX Euler",
+   "theta_note": "theta=0.5 asks TORAX for the full old-time discrete coefficients. Actual integration is in sbdf.py.",
+   "names": [
+    "T_i",
+    "T_e",
+    "psi",
+    "n_e"
+   ],
+   "tolerance_linearized_mass_solve": 1e-08,
+   "time_validation": "volume weighted relative RMS T_i, T_e, n_e vs independent half step",
+   "contour_period": 1,
+   "power_MW": 21.0,
+   "cap_dt": null,
+   "hold_until": null,
+   "startup_schedule": [
+    [
+     0.002,
+     5
+    ],
+    [
+     0.0032,
+     2
+    ],
+    [
+     0.006,
+     4
+    ],
+    [
+     0.014,
+     8
+    ],
+    [
+     0.02,
+     4
+    ],
+    [
+     0.03,
+     5
+    ],
+    [
+     0.062,
+     14
+    ],
+    [
+     0.076,
+     5
+    ],
+    [
+     0.126,
+     12
+    ],
+    [
+     0.25,
+     20
+    ],
+    [
+     0.32,
+     8
+    ],
+    [
+     0.5,
+     18
+    ],
+    [
+     1.0,
+     40
+    ],
+    [
+     1.5,
+     32
+    ],
+    [
+     2.0,
+     28
+    ]
+   ],
+   "adaptive": "post-startup accepted-error controller, independently advanced paired branches, thresholds unchanged",
+   "physical_seconds": 80,
+   "coarse_multiplier": 1,
+   "cores": 14,
+   "code": {
+    "base.py": "24ac9766d6176bd9c767d003c90e3218f9568293447df69d8010e62fb8a79d0c",
+    "sbdf.py": "8e7223c900370f695cf3469619d423e8dd8ac162db9ed77e871f067e247139ab",
+    "worker.py": "4f5787d95c806299298263744ecfa81188ee953b1df141067b832773d03c098c",
+    "compare_verified.py": "79050e3c414a7ec44700294799ca66b102f15bd2ad12f6e8fdb1e90cb64276d9",
+    "advance_series.py": "ccb474df41e9e2b3fd0a39c39e927f7c6c64aa320f140c83ddff664b047670d3",
+    "advance_retry.py": "5064c8e60e500da99b251033991fe1f7dbef120d9df9650daad035706d33f49c",
+    "advance_paced.py": "23b2be3ff802ddb512b9ebf563c163eff02e8eded4453b72821513abcc1a1b7e",
+    "power_sweep_paced.py": "b4aa768cd4ee750e5fbf5c6578b74265dac18ffe746bb175b74e228f523ece7e",
+    "cross_power_paced.py": "2bca996b7084744ad31a71504128d0b7b5527c9bfb4a7ccc64cc9f573e6e5c5d",
+    "../config/performance/qlk_yield": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770",
+    "../config/performance/yield_idle.f90": "62643a3505c5c519e9db8af578e810d5a48ca74d7a3ed120bdb26f7325ffb9a3",
+    "../config/performance/build_yield.py": "7a8107100bb07cd5854648eb1e5a5e10f1ba0b7bb36d3c6ac23af5fd9014369f",
+    "../config/performance/build.json": "53373129dc8ea91d811597047d02ad77ea791b70f4b48d3b0bb3a49363085d56",
+    "../config/performance/timing_qlk_yield.json": "fb450f0a2f474ea5d3670418a4bb3550b38fe838feda0736b9782fe4475118a4",
+    "retry_cubature.py": "ee3114dcf1989712892f4651a741d1aec70f3f50d4d572ee733317cc3b2f786f",
+    "guard_cubature.py": "876a8a1b084fb7a45b592e5de535e31de90b8623e7e8a84b5edeba31e246370c",
+    "qlk_repeat": "6bdc0725f80bd0296feffcd543a037047cbb3643ecb7ce516c5be93730591f5b",
+    "qlk_repeat.f90": "b31933b07b351f4f18b7490cc27e39c3f5b1a031c211045003a1a5e91a3ee46a"
+   },
+   "geometry": "11d43613bf3b508b1b3d41c63ddefe642d725bf9de8dc0da230ffd3223400e08",
+   "qlk_library": "64c877d2230759fce97978ab51aa9dfbb8b806bbe6d591b4643aa454d9ab2219"
+  },
+  {
+   "source": "TORAX 2.0.0 + official Fortran QuaLiKiz 2.8.7",
+   "driver": "qlk_yield",
+   "all_spectra_from_scratch": true,
+   "adaptive_plateau": "For small steps below 5.3 ms with flat or decreasing terminal error <=0.81% and last peak <0.865%, permit a 1.25x proposal. Same 1% hard limit and half-step check at each pair.",
+   "mpi_dispatch": "Fortran PMPI_Test releases the dispatcher CPU after 14 unsuccessful polls. Original 14-rank physics library and input parameters.",
+   "step_planning": "Dyadic check intervals from 1/16 s up to 2 s. The minimum aligns every checkpoint with a six-significant-digit filename. Ratio up to 1.5, same strict 1% comparison and 1e-8 residual.",
+   "actual_executable": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770",
+   "scheme": "variable-step stabilized IMEX BDF2 with implicit mass, step 1 stabilized IMEX Euler",
+   "theta_note": "theta=0.5 asks TORAX for the full old-time discrete coefficients. Actual integration is in sbdf.py.",
+   "names": [
+    "T_i",
+    "T_e",
+    "psi",
+    "n_e"
+   ],
+   "tolerance_linearized_mass_solve": 1e-08,
+   "time_validation": "volume weighted relative RMS T_i, T_e, n_e vs independent half step",
+   "contour_period": 1,
+   "power_MW": 21.0,
+   "cap_dt": "0.015625",
+   "hold_until": "75.375",
+   "startup_schedule": [
+    [
+     0.002,
+     5
+    ],
+    [
+     0.0032,
+     2
+    ],
+    [
+     0.006,
+     4
+    ],
+    [
+     0.014,
+     8
+    ],
+    [
+     0.02,
+     4
+    ],
+    [
+     0.03,
+     5
+    ],
+    [
+     0.062,
+     14
+    ],
+    [
+     0.076,
+     5
+    ],
+    [
+     0.126,
+     12
+    ],
+    [
+     0.25,
+     20
+    ],
+    [
+     0.32,
+     8
+    ],
+    [
+     0.5,
+     18
+    ],
+    [
+     1.0,
+     40
+    ],
+    [
+     1.5,
+     32
+    ],
+    [
+     2.0,
+     28
+    ]
+   ],
+   "adaptive": "post-startup accepted-error controller, independently advanced paired branches, thresholds unchanged",
+   "physical_seconds": 80,
+   "coarse_multiplier": 1,
+   "cores": 14,
+   "code": {
+    "base.py": "24ac9766d6176bd9c767d003c90e3218f9568293447df69d8010e62fb8a79d0c",
+    "sbdf.py": "8e7223c900370f695cf3469619d423e8dd8ac162db9ed77e871f067e247139ab",
+    "worker.py": "4f5787d95c806299298263744ecfa81188ee953b1df141067b832773d03c098c",
+    "compare_verified.py": "79050e3c414a7ec44700294799ca66b102f15bd2ad12f6e8fdb1e90cb64276d9",
+    "advance_series.py": "ccb474df41e9e2b3fd0a39c39e927f7c6c64aa320f140c83ddff664b047670d3",
+    "advance_retry.py": "5064c8e60e500da99b251033991fe1f7dbef120d9df9650daad035706d33f49c",
+    "advance_paced.py": "23b2be3ff802ddb512b9ebf563c163eff02e8eded4453b72821513abcc1a1b7e",
+    "power_sweep_paced.py": "b4aa768cd4ee750e5fbf5c6578b74265dac18ffe746bb175b74e228f523ece7e",
+    "advance_paced_sd2.py": "ac99f0d75ca0ca900a576be17a673ae133985eb63b179ebdd6e8e265f5006aba",
+    "power_sweep_paced_sd2.py": "deba90eb4df7424ce7e52a21d365f2de38f76d516eef74031979e7ee1ea22592",
+    "single_paced_sd2.py": "1b73a75e3e2386d880c5e62307a0129de73e83ea8ac27f3b0af94a5d386f8972",
+    "../config/performance/sd_dyadic_bounds.py": "6e1d84560cf0610876ed7e59233075628dedf0966680320185723211b9bab30c",
+    "advance_plateau_sd.py": "1729d6f282e15e685a257ace50fc493725b051bd868f2c37bab2584112ecba5f",
+    "power_sweep_plateau_sd.py": "1b675eec401402a7969aecdeff6413678e3c40369e0daf1e9250eb5f7b75557c",
+    "single_plateau_sd.py": "d1b8d39118eb6b78a984f96162ab9506ac97c99701b0b21ba9532722c3a3dab9",
+    "../config/performance/restore_growth.py": "4e1c1179dc6a9d3f40509cdfade4e89ffb5f2f898e6536db65e9a51df1b4d4d7",
+    "cross_power_paced.py": "2bca996b7084744ad31a71504128d0b7b5527c9bfb4a7ccc64cc9f573e6e5c5d",
+    "../config/performance/qlk_yield": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770",
+    "../config/performance/yield_idle.f90": "62643a3505c5c519e9db8af578e810d5a48ca74d7a3ed120bdb26f7325ffb9a3",
+    "../config/performance/build_yield.py": "7a8107100bb07cd5854648eb1e5a5e10f1ba0b7bb36d3c6ac23af5fd9014369f",
+    "../config/performance/build.json": "53373129dc8ea91d811597047d02ad77ea791b70f4b48d3b0bb3a49363085d56",
+    "../config/performance/timing_qlk_yield.json": "fb450f0a2f474ea5d3670418a4bb3550b38fe838feda0736b9782fe4475118a4",
+    "retry_cubature.py": "ee3114dcf1989712892f4651a741d1aec70f3f50d4d572ee733317cc3b2f786f",
+    "guard_cubature.py": "876a8a1b084fb7a45b592e5de535e31de90b8623e7e8a84b5edeba31e246370c",
+    "qlk_repeat": "6bdc0725f80bd0296feffcd543a037047cbb3643ecb7ce516c5be93730591f5b",
+    "qlk_repeat.f90": "b31933b07b351f4f18b7490cc27e39c3f5b1a031c211045003a1a5e91a3ee46a"
+   },
+   "geometry": "11d43613bf3b508b1b3d41c63ddefe642d725bf9de8dc0da230ffd3223400e08",
+   "qlk_library": "64c877d2230759fce97978ab51aa9dfbb8b806bbe6d591b4643aa454d9ab2219"
+  },
+  {
+   "source": "TORAX 2.0.0 + official Fortran QuaLiKiz 2.8.7",
+   "driver": "qlk_yield",
+   "all_spectra_from_scratch": true,
+   "adaptive_plateau": "For small steps below 5.3 ms with flat or decreasing terminal error <=0.81% and last peak <0.865%, permit a 1.25x proposal. Same 1% hard limit and half-step check at each pair.",
+   "mpi_dispatch": "Fortran PMPI_Test releases the dispatcher CPU after 14 unsuccessful polls. Original 14-rank physics library and input parameters.",
+   "step_planning": "Dyadic check intervals from 1/16 s up to 2 s. The minimum aligns every checkpoint with a six-significant-digit filename. Ratio up to 1.5, same strict 1% comparison and 1e-8 residual.",
+   "actual_executable": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770",
+   "scheme": "variable-step stabilized IMEX BDF2 with implicit mass, step 1 stabilized IMEX Euler",
+   "theta_note": "theta=0.5 asks TORAX for the full old-time discrete coefficients. Actual integration is in sbdf.py.",
+   "names": [
+    "T_i",
+    "T_e",
+    "psi",
+    "n_e"
+   ],
+   "tolerance_linearized_mass_solve": 1e-08,
+   "time_validation": "volume weighted relative RMS T_i, T_e, n_e vs independent half step",
+   "contour_period": 1,
+   "power_MW": 21.0,
+   "cap_dt": "0.0078125",
+   "hold_until": "75.25",
+   "startup_schedule": [
+    [
+     0.002,
+     5
+    ],
+    [
+     0.0032,
+     2
+    ],
+    [
+     0.006,
+     4
+    ],
+    [
+     0.014,
+     8
+    ],
+    [
+     0.02,
+     4
+    ],
+    [
+     0.03,
+     5
+    ],
+    [
+     0.062,
+     14
+    ],
+    [
+     0.076,
+     5
+    ],
+    [
+     0.126,
+     12
+    ],
+    [
+     0.25,
+     20
+    ],
+    [
+     0.32,
+     8
+    ],
+    [
+     0.5,
+     18
+    ],
+    [
+     1.0,
+     40
+    ],
+    [
+     1.5,
+     32
+    ],
+    [
+     2.0,
+     28
+    ]
+   ],
+   "adaptive": "post-startup accepted-error controller, independently advanced paired branches, thresholds unchanged",
+   "physical_seconds": 80,
+   "coarse_multiplier": 1,
+   "cores": 14,
+   "code": {
+    "base.py": "24ac9766d6176bd9c767d003c90e3218f9568293447df69d8010e62fb8a79d0c",
+    "sbdf.py": "8e7223c900370f695cf3469619d423e8dd8ac162db9ed77e871f067e247139ab",
+    "worker.py": "4f5787d95c806299298263744ecfa81188ee953b1df141067b832773d03c098c",
+    "compare_verified.py": "79050e3c414a7ec44700294799ca66b102f15bd2ad12f6e8fdb1e90cb64276d9",
+    "advance_series.py": "ccb474df41e9e2b3fd0a39c39e927f7c6c64aa320f140c83ddff664b047670d3",
+    "advance_retry.py": "5064c8e60e500da99b251033991fe1f7dbef120d9df9650daad035706d33f49c",
+    "advance_paced.py": "23b2be3ff802ddb512b9ebf563c163eff02e8eded4453b72821513abcc1a1b7e",
+    "power_sweep_paced.py": "b4aa768cd4ee750e5fbf5c6578b74265dac18ffe746bb175b74e228f523ece7e",
+    "advance_paced_sd2.py": "ac99f0d75ca0ca900a576be17a673ae133985eb63b179ebdd6e8e265f5006aba",
+    "power_sweep_paced_sd2.py": "deba90eb4df7424ce7e52a21d365f2de38f76d516eef74031979e7ee1ea22592",
+    "single_paced_sd2.py": "1b73a75e3e2386d880c5e62307a0129de73e83ea8ac27f3b0af94a5d386f8972",
+    "../config/performance/sd_dyadic_bounds.py": "6e1d84560cf0610876ed7e59233075628dedf0966680320185723211b9bab30c",
+    "advance_plateau_sd.py": "1729d6f282e15e685a257ace50fc493725b051bd868f2c37bab2584112ecba5f",
+    "power_sweep_plateau_sd.py": "1b675eec401402a7969aecdeff6413678e3c40369e0daf1e9250eb5f7b75557c",
+    "single_plateau_sd.py": "d1b8d39118eb6b78a984f96162ab9506ac97c99701b0b21ba9532722c3a3dab9",
+    "../config/performance/restore_growth.py": "4e1c1179dc6a9d3f40509cdfade4e89ffb5f2f898e6536db65e9a51df1b4d4d7",
+    "cross_power_paced.py": "2bca996b7084744ad31a71504128d0b7b5527c9bfb4a7ccc64cc9f573e6e5c5d",
+    "../config/performance/qlk_yield": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770",
+    "../config/performance/yield_idle.f90": "62643a3505c5c519e9db8af578e810d5a48ca74d7a3ed120bdb26f7325ffb9a3",
+    "../config/performance/build_yield.py": "7a8107100bb07cd5854648eb1e5a5e10f1ba0b7bb36d3c6ac23af5fd9014369f",
+    "../config/performance/build.json": "53373129dc8ea91d811597047d02ad77ea791b70f4b48d3b0bb3a49363085d56",
+    "../config/performance/timing_qlk_yield.json": "fb450f0a2f474ea5d3670418a4bb3550b38fe838feda0736b9782fe4475118a4",
+    "retry_cubature.py": "ee3114dcf1989712892f4651a741d1aec70f3f50d4d572ee733317cc3b2f786f",
+    "guard_cubature.py": "876a8a1b084fb7a45b592e5de535e31de90b8623e7e8a84b5edeba31e246370c",
+    "qlk_repeat": "6bdc0725f80bd0296feffcd543a037047cbb3643ecb7ce516c5be93730591f5b",
+    "qlk_repeat.f90": "b31933b07b351f4f18b7490cc27e39c3f5b1a031c211045003a1a5e91a3ee46a"
+   },
+   "geometry": "11d43613bf3b508b1b3d41c63ddefe642d725bf9de8dc0da230ffd3223400e08",
+   "qlk_library": "64c877d2230759fce97978ab51aa9dfbb8b806bbe6d591b4643aa454d9ab2219"
+  },
+  {
+   "source": "TORAX 2.0.0 + official Fortran QuaLiKiz 2.8.7",
+   "driver": "qlk_yield",
+   "all_spectra_from_scratch": true,
+   "quadrature_work": "On 5M and 20M failures only, use 80M and require agreement with the 160M standalone check on the same input. Fixed tolerances.",
+   "adaptive_plateau": "For small steps below 5.3 ms with flat or decreasing terminal error <=0.81% and last peak <0.865%, permit a 1.25x proposal. Same 1% hard limit and half-step check at each pair.",
+   "mpi_dispatch": "Fortran PMPI_Test releases the dispatcher CPU after 14 unsuccessful polls. Original 14-rank physics library and input parameters.",
+   "step_planning": "Dyadic check intervals from 1/16 s up to 2 s. The minimum aligns every checkpoint with a six-significant-digit filename. Ratio up to 1.5, same strict 1% comparison and 1e-8 residual.",
+   "actual_executable": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770",
+   "scheme": "variable-step stabilized IMEX BDF2 with implicit mass, step 1 stabilized IMEX Euler",
+   "theta_note": "theta=0.5 asks TORAX for the full old-time discrete coefficients. Actual integration is in sbdf.py.",
+   "names": [
+    "T_i",
+    "T_e",
+    "psi",
+    "n_e"
+   ],
+   "tolerance_linearized_mass_solve": 1e-08,
+   "time_validation": "volume weighted relative RMS T_i, T_e, n_e vs independent half step",
+   "contour_period": 1,
+   "power_MW": 21.0,
+   "cap_dt": "0.008928571428571428",
+   "hold_until": "75.3125",
+   "startup_schedule": [
+    [
+     0.002,
+     5
+    ],
+    [
+     0.0032,
+     2
+    ],
+    [
+     0.006,
+     4
+    ],
+    [
+     0.014,
+     8
+    ],
+    [
+     0.02,
+     4
+    ],
+    [
+     0.03,
+     5
+    ],
+    [
+     0.062,
+     14
+    ],
+    [
+     0.076,
+     5
+    ],
+    [
+     0.126,
+     12
+    ],
+    [
+     0.25,
+     20
+    ],
+    [
+     0.32,
+     8
+    ],
+    [
+     0.5,
+     18
+    ],
+    [
+     1.0,
+     40
+    ],
+    [
+     1.5,
+     32
+    ],
+    [
+     2.0,
+     28
+    ]
+   ],
+   "adaptive": "post-startup accepted-error controller, independently advanced paired branches, thresholds unchanged",
+   "physical_seconds": 80,
+   "coarse_multiplier": 1,
+   "cores": 14,
+   "code": {
+    "base.py": "24ac9766d6176bd9c767d003c90e3218f9568293447df69d8010e62fb8a79d0c",
+    "sbdf.py": "8e7223c900370f695cf3469619d423e8dd8ac162db9ed77e871f067e247139ab",
+    "worker.py": "4f5787d95c806299298263744ecfa81188ee953b1df141067b832773d03c098c",
+    "compare_verified.py": "79050e3c414a7ec44700294799ca66b102f15bd2ad12f6e8fdb1e90cb64276d9",
+    "advance_series.py": "ccb474df41e9e2b3fd0a39c39e927f7c6c64aa320f140c83ddff664b047670d3",
+    "advance_retry.py": "5064c8e60e500da99b251033991fe1f7dbef120d9df9650daad035706d33f49c",
+    "advance_paced.py": "23b2be3ff802ddb512b9ebf563c163eff02e8eded4453b72821513abcc1a1b7e",
+    "power_sweep_paced.py": "b4aa768cd4ee750e5fbf5c6578b74265dac18ffe746bb175b74e228f523ece7e",
+    "advance_paced_sd2.py": "ac99f0d75ca0ca900a576be17a673ae133985eb63b179ebdd6e8e265f5006aba",
+    "power_sweep_paced_sd2.py": "deba90eb4df7424ce7e52a21d365f2de38f76d516eef74031979e7ee1ea22592",
+    "single_paced_sd2.py": "1b73a75e3e2386d880c5e62307a0129de73e83ea8ac27f3b0af94a5d386f8972",
+    "../config/performance/sd_dyadic_bounds.py": "6e1d84560cf0610876ed7e59233075628dedf0966680320185723211b9bab30c",
+    "advance_plateau_sd.py": "1729d6f282e15e685a257ace50fc493725b051bd868f2c37bab2584112ecba5f",
+    "power_sweep_plateau_sd.py": "1b675eec401402a7969aecdeff6413678e3c40369e0daf1e9250eb5f7b75557c",
+    "single_plateau_sd.py": "d1b8d39118eb6b78a984f96162ab9506ac97c99701b0b21ba9532722c3a3dab9",
+    "../config/performance/restore_growth.py": "4e1c1179dc6a9d3f40509cdfade4e89ffb5f2f898e6536db65e9a51df1b4d4d7",
+    "extended21.py": "68234fd0d29a30ea5b24f361615affc700dab73dc1b5217895c7a01dc46f4e35",
+    "advance_extended21.py": "39e60db4b761b24287efcc6815f9bed42a6dc736603fef5deb5db6dc67a33719",
+    "power_sweep_extended21.py": "9a1a06989fad457447de9aee19d7003e767c8c59b065b15260e5a4d62a4c7260",
+    "single_extended21.py": "1ed0b1c23ddec9a45f13965cbde427b40007ace31e55a3f8a1a236fbd4917820",
+    "../config/performance/build_extended21.py": "bffb4604fb9907af7aacb1e53684416fe694b818304c9ea8a5862aa4f7412b78",
+    "cross_power_paced.py": "2bca996b7084744ad31a71504128d0b7b5527c9bfb4a7ccc64cc9f573e6e5c5d",
+    "../config/performance/qlk_yield": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770",
+    "../config/performance/yield_idle.f90": "62643a3505c5c519e9db8af578e810d5a48ca74d7a3ed120bdb26f7325ffb9a3",
+    "../config/performance/build_yield.py": "7a8107100bb07cd5854648eb1e5a5e10f1ba0b7bb36d3c6ac23af5fd9014369f",
+    "../config/performance/build.json": "53373129dc8ea91d811597047d02ad77ea791b70f4b48d3b0bb3a49363085d56",
+    "../config/performance/timing_qlk_yield.json": "fb450f0a2f474ea5d3670418a4bb3550b38fe838feda0736b9782fe4475118a4",
+    "retry_cubature.py": "ee3114dcf1989712892f4651a741d1aec70f3f50d4d572ee733317cc3b2f786f",
+    "guard_cubature.py": "876a8a1b084fb7a45b592e5de535e31de90b8623e7e8a84b5edeba31e246370c",
+    "qlk_repeat": "6bdc0725f80bd0296feffcd543a037047cbb3643ecb7ce516c5be93730591f5b",
+    "qlk_repeat.f90": "b31933b07b351f4f18b7490cc27e39c3f5b1a031c211045003a1a5e91a3ee46a"
+   },
+   "geometry": "11d43613bf3b508b1b3d41c63ddefe642d725bf9de8dc0da230ffd3223400e08",
+   "qlk_library": "64c877d2230759fce97978ab51aa9dfbb8b806bbe6d591b4643aa454d9ab2219"
+  },
+  {
+   "source": "TORAX 2.0.0 + official Fortran QuaLiKiz 2.8.7",
+   "driver": "qlk_yield",
+   "all_spectra_from_scratch": true,
+   "mpi_dispatch": "Fortran PMPI_Test releases the dispatcher CPU after 14 unsuccessful polls. Original 14-rank physics library and input parameters.",
+   "step_planning": "Shorter adaptive verification intervals. Ratio up to 1.5, same strict 1% comparison and 1e-8 residual.",
+   "actual_executable": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770",
+   "scheme": "variable-step stabilized IMEX BDF2 with implicit mass, step 1 stabilized IMEX Euler",
+   "theta_note": "theta=0.5 asks TORAX for the full old-time discrete coefficients. Actual integration is in sbdf.py.",
+   "names": [
+    "T_i",
+    "T_e",
+    "psi",
+    "n_e"
+   ],
+   "tolerance_linearized_mass_solve": 1e-08,
+   "time_validation": "volume weighted relative RMS T_i, T_e, n_e vs independent half step",
+   "contour_period": 1,
+   "power_MW": 21.0,
+   "cap_dt": "0.0140625",
+   "hold_until": "17.1875",
+   "startup_schedule": [
+    [
+     0.002,
+     5
+    ],
+    [
+     0.0032,
+     2
+    ],
+    [
+     0.006,
+     4
+    ],
+    [
+     0.014,
+     8
+    ],
+    [
+     0.02,
+     4
+    ],
+    [
+     0.03,
+     5
+    ],
+    [
+     0.062,
+     14
+    ],
+    [
+     0.076,
+     5
+    ],
+    [
+     0.126,
+     12
+    ],
+    [
+     0.25,
+     20
+    ],
+    [
+     0.32,
+     8
+    ],
+    [
+     0.5,
+     18
+    ],
+    [
+     1.0,
+     40
+    ],
+    [
+     1.5,
+     32
+    ],
+    [
+     2.0,
+     28
+    ]
+   ],
+   "adaptive": "post-startup accepted-error controller, independently advanced paired branches, thresholds unchanged",
+   "physical_seconds": 80,
+   "coarse_multiplier": 1,
+   "cores": 14,
+   "code": {
+    "base.py": "24ac9766d6176bd9c767d003c90e3218f9568293447df69d8010e62fb8a79d0c",
+    "sbdf.py": "8e7223c900370f695cf3469619d423e8dd8ac162db9ed77e871f067e247139ab",
+    "worker.py": "4f5787d95c806299298263744ecfa81188ee953b1df141067b832773d03c098c",
+    "compare_verified.py": "79050e3c414a7ec44700294799ca66b102f15bd2ad12f6e8fdb1e90cb64276d9",
+    "advance_series.py": "ccb474df41e9e2b3fd0a39c39e927f7c6c64aa320f140c83ddff664b047670d3",
+    "advance_retry.py": "5064c8e60e500da99b251033991fe1f7dbef120d9df9650daad035706d33f49c",
+    "advance_paced.py": "23b2be3ff802ddb512b9ebf563c163eff02e8eded4453b72821513abcc1a1b7e",
+    "power_sweep_paced.py": "b4aa768cd4ee750e5fbf5c6578b74265dac18ffe746bb175b74e228f523ece7e",
+    "cross_power_paced.py": "2bca996b7084744ad31a71504128d0b7b5527c9bfb4a7ccc64cc9f573e6e5c5d",
+    "../config/performance/qlk_yield": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770",
+    "../config/performance/yield_idle.f90": "62643a3505c5c519e9db8af578e810d5a48ca74d7a3ed120bdb26f7325ffb9a3",
+    "../config/performance/build_yield.py": "7a8107100bb07cd5854648eb1e5a5e10f1ba0b7bb36d3c6ac23af5fd9014369f",
+    "../config/performance/build.json": "53373129dc8ea91d811597047d02ad77ea791b70f4b48d3b0bb3a49363085d56",
+    "../config/performance/timing_qlk_yield.json": "fb450f0a2f474ea5d3670418a4bb3550b38fe838feda0736b9782fe4475118a4",
+    "retry_cubature.py": "ee3114dcf1989712892f4651a741d1aec70f3f50d4d572ee733317cc3b2f786f",
+    "guard_cubature.py": "876a8a1b084fb7a45b592e5de535e31de90b8623e7e8a84b5edeba31e246370c",
+    "qlk_repeat": "6bdc0725f80bd0296feffcd543a037047cbb3643ecb7ce516c5be93730591f5b",
+    "qlk_repeat.f90": "b31933b07b351f4f18b7490cc27e39c3f5b1a031c211045003a1a5e91a3ee46a"
+   },
+   "geometry": "11d43613bf3b508b1b3d41c63ddefe642d725bf9de8dc0da230ffd3223400e08",
+   "qlk_library": "64c877d2230759fce97978ab51aa9dfbb8b806bbe6d591b4643aa454d9ab2219"
+  },
+  {
+   "source": "TORAX 2.0.0 + official Fortran QuaLiKiz 2.8.7",
+   "driver": "qlk_yield",
+   "all_spectra_from_scratch": true,
+   "mpi_dispatch": "Fortran PMPI_Test releases the dispatcher CPU after 14 unsuccessful polls. Original 14-rank physics library and input parameters.",
+   "step_planning": "Dyadic check intervals from 1/16 s up to 2 s. The minimum aligns every checkpoint with a six-significant-digit filename. Ratio up to 1.5, same strict 1% comparison and 1e-8 residual.",
+   "actual_executable": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770",
+   "scheme": "variable-step stabilized IMEX BDF2 with implicit mass, step 1 stabilized IMEX Euler",
+   "theta_note": "theta=0.5 asks TORAX for the full old-time discrete coefficients. Actual integration is in sbdf.py.",
+   "names": [
+    "T_i",
+    "T_e",
+    "psi",
+    "n_e"
+   ],
+   "tolerance_linearized_mass_solve": 1e-08,
+   "time_validation": "volume weighted relative RMS T_i, T_e, n_e vs independent half step",
+   "contour_period": 1,
+   "power_MW": 21.0,
+   "cap_dt": null,
+   "hold_until": null,
+   "startup_schedule": [
+    [
+     0.002,
+     5
+    ],
+    [
+     0.0032,
+     2
+    ],
+    [
+     0.006,
+     4
+    ],
+    [
+     0.014,
+     8
+    ],
+    [
+     0.02,
+     4
+    ],
+    [
+     0.03,
+     5
+    ],
+    [
+     0.062,
+     14
+    ],
+    [
+     0.076,
+     5
+    ],
+    [
+     0.126,
+     12
+    ],
+    [
+     0.25,
+     20
+    ],
+    [
+     0.32,
+     8
+    ],
+    [
+     0.5,
+     18
+    ],
+    [
+     1.0,
+     40
+    ],
+    [
+     1.5,
+     32
+    ],
+    [
+     2.0,
+     28
+    ]
+   ],
+   "adaptive": "post-startup accepted-error controller, independently advanced paired branches, thresholds unchanged",
+   "physical_seconds": 80,
+   "coarse_multiplier": 1,
+   "cores": 14,
+   "code": {
+    "base.py": "24ac9766d6176bd9c767d003c90e3218f9568293447df69d8010e62fb8a79d0c",
+    "sbdf.py": "8e7223c900370f695cf3469619d423e8dd8ac162db9ed77e871f067e247139ab",
+    "worker.py": "4f5787d95c806299298263744ecfa81188ee953b1df141067b832773d03c098c",
+    "compare_verified.py": "79050e3c414a7ec44700294799ca66b102f15bd2ad12f6e8fdb1e90cb64276d9",
+    "advance_series.py": "ccb474df41e9e2b3fd0a39c39e927f7c6c64aa320f140c83ddff664b047670d3",
+    "advance_retry.py": "5064c8e60e500da99b251033991fe1f7dbef120d9df9650daad035706d33f49c",
+    "advance_paced.py": "23b2be3ff802ddb512b9ebf563c163eff02e8eded4453b72821513abcc1a1b7e",
+    "power_sweep_paced.py": "b4aa768cd4ee750e5fbf5c6578b74265dac18ffe746bb175b74e228f523ece7e",
+    "advance_paced_sd2.py": "ac99f0d75ca0ca900a576be17a673ae133985eb63b179ebdd6e8e265f5006aba",
+    "power_sweep_paced_sd2.py": "deba90eb4df7424ce7e52a21d365f2de38f76d516eef74031979e7ee1ea22592",
+    "single_paced_sd2.py": "1b73a75e3e2386d880c5e62307a0129de73e83ea8ac27f3b0af94a5d386f8972",
+    "../config/performance/sd_dyadic_bounds.py": "6e1d84560cf0610876ed7e59233075628dedf0966680320185723211b9bab30c",
+    "cross_power_paced.py": "2bca996b7084744ad31a71504128d0b7b5527c9bfb4a7ccc64cc9f573e6e5c5d",
+    "../config/performance/qlk_yield": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770",
+    "../config/performance/yield_idle.f90": "62643a3505c5c519e9db8af578e810d5a48ca74d7a3ed120bdb26f7325ffb9a3",
+    "../config/performance/build_yield.py": "7a8107100bb07cd5854648eb1e5a5e10f1ba0b7bb36d3c6ac23af5fd9014369f",
+    "../config/performance/build.json": "53373129dc8ea91d811597047d02ad77ea791b70f4b48d3b0bb3a49363085d56",
+    "../config/performance/timing_qlk_yield.json": "fb450f0a2f474ea5d3670418a4bb3550b38fe838feda0736b9782fe4475118a4",
+    "retry_cubature.py": "ee3114dcf1989712892f4651a741d1aec70f3f50d4d572ee733317cc3b2f786f",
+    "guard_cubature.py": "876a8a1b084fb7a45b592e5de535e31de90b8623e7e8a84b5edeba31e246370c",
+    "qlk_repeat": "6bdc0725f80bd0296feffcd543a037047cbb3643ecb7ce516c5be93730591f5b",
+    "qlk_repeat.f90": "b31933b07b351f4f18b7490cc27e39c3f5b1a031c211045003a1a5e91a3ee46a"
+   },
+   "geometry": "11d43613bf3b508b1b3d41c63ddefe642d725bf9de8dc0da230ffd3223400e08",
+   "qlk_library": "64c877d2230759fce97978ab51aa9dfbb8b806bbe6d591b4643aa454d9ab2219"
+  },
+  {
+   "source": "TORAX 2.0.0 + official Fortran QuaLiKiz 2.8.7",
+   "driver": "qlk_yield",
+   "all_spectra_from_scratch": true,
+   "mpi_dispatch": "Fortran PMPI_Test releases the dispatcher CPU after 14 unsuccessful polls. Original 14-rank physics library and input parameters.",
+   "step_planning": "Dyadic check intervals from 1/16 s up to 2 s. The minimum aligns every checkpoint with a six-significant-digit filename. Ratio up to 1.5, same strict 1% comparison and 1e-8 residual.",
+   "actual_executable": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770",
+   "scheme": "variable-step stabilized IMEX BDF2 with implicit mass, step 1 stabilized IMEX Euler",
+   "theta_note": "theta=0.5 asks TORAX for the full old-time discrete coefficients. Actual integration is in sbdf.py.",
+   "names": [
+    "T_i",
+    "T_e",
+    "psi",
+    "n_e"
+   ],
+   "tolerance_linearized_mass_solve": 1e-08,
+   "time_validation": "volume weighted relative RMS T_i, T_e, n_e vs independent half step",
+   "contour_period": 1,
+   "power_MW": 21.0,
+   "cap_dt": "0.0033536585365853662",
+   "hold_until": "26.25",
+   "startup_schedule": [
+    [
+     0.002,
+     5
+    ],
+    [
+     0.0032,
+     2
+    ],
+    [
+     0.006,
+     4
+    ],
+    [
+     0.014,
+     8
+    ],
+    [
+     0.02,
+     4
+    ],
+    [
+     0.03,
+     5
+    ],
+    [
+     0.062,
+     14
+    ],
+    [
+     0.076,
+     5
+    ],
+    [
+     0.126,
+     12
+    ],
+    [
+     0.25,
+     20
+    ],
+    [
+     0.32,
+     8
+    ],
+    [
+     0.5,
+     18
+    ],
+    [
+     1.0,
+     40
+    ],
+    [
+     1.5,
+     32
+    ],
+    [
+     2.0,
+     28
+    ]
+   ],
+   "adaptive": "post-startup accepted-error controller, independently advanced paired branches, thresholds unchanged",
+   "physical_seconds": 80,
+   "coarse_multiplier": 1,
+   "cores": 14,
+   "code": {
+    "base.py": "24ac9766d6176bd9c767d003c90e3218f9568293447df69d8010e62fb8a79d0c",
+    "sbdf.py": "8e7223c900370f695cf3469619d423e8dd8ac162db9ed77e871f067e247139ab",
+    "worker.py": "4f5787d95c806299298263744ecfa81188ee953b1df141067b832773d03c098c",
+    "compare_verified.py": "79050e3c414a7ec44700294799ca66b102f15bd2ad12f6e8fdb1e90cb64276d9",
+    "advance_series.py": "ccb474df41e9e2b3fd0a39c39e927f7c6c64aa320f140c83ddff664b047670d3",
+    "advance_retry.py": "5064c8e60e500da99b251033991fe1f7dbef120d9df9650daad035706d33f49c",
+    "advance_paced.py": "23b2be3ff802ddb512b9ebf563c163eff02e8eded4453b72821513abcc1a1b7e",
+    "power_sweep_paced.py": "b4aa768cd4ee750e5fbf5c6578b74265dac18ffe746bb175b74e228f523ece7e",
+    "advance_paced_sd2.py": "ac99f0d75ca0ca900a576be17a673ae133985eb63b179ebdd6e8e265f5006aba",
+    "power_sweep_paced_sd2.py": "deba90eb4df7424ce7e52a21d365f2de38f76d516eef74031979e7ee1ea22592",
+    "single_paced_sd2.py": "1b73a75e3e2386d880c5e62307a0129de73e83ea8ac27f3b0af94a5d386f8972",
+    "../config/performance/sd_dyadic_bounds.py": "6e1d84560cf0610876ed7e59233075628dedf0966680320185723211b9bab30c",
+    "cross_power_paced.py": "2bca996b7084744ad31a71504128d0b7b5527c9bfb4a7ccc64cc9f573e6e5c5d",
+    "../config/performance/qlk_yield": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770",
+    "../config/performance/yield_idle.f90": "62643a3505c5c519e9db8af578e810d5a48ca74d7a3ed120bdb26f7325ffb9a3",
+    "../config/performance/build_yield.py": "7a8107100bb07cd5854648eb1e5a5e10f1ba0b7bb36d3c6ac23af5fd9014369f",
+    "../config/performance/build.json": "53373129dc8ea91d811597047d02ad77ea791b70f4b48d3b0bb3a49363085d56",
+    "../config/performance/timing_qlk_yield.json": "fb450f0a2f474ea5d3670418a4bb3550b38fe838feda0736b9782fe4475118a4",
+    "retry_cubature.py": "ee3114dcf1989712892f4651a741d1aec70f3f50d4d572ee733317cc3b2f786f",
+    "guard_cubature.py": "876a8a1b084fb7a45b592e5de535e31de90b8623e7e8a84b5edeba31e246370c",
+    "qlk_repeat": "6bdc0725f80bd0296feffcd543a037047cbb3643ecb7ce516c5be93730591f5b",
+    "qlk_repeat.f90": "b31933b07b351f4f18b7490cc27e39c3f5b1a031c211045003a1a5e91a3ee46a"
+   },
+   "geometry": "11d43613bf3b508b1b3d41c63ddefe642d725bf9de8dc0da230ffd3223400e08",
+   "qlk_library": "64c877d2230759fce97978ab51aa9dfbb8b806bbe6d591b4643aa454d9ab2219"
+  },
+  {
+   "source": "TORAX 2.0.0 + official Fortran QuaLiKiz 2.8.7",
+   "driver": "qlk_yield",
+   "all_spectra_from_scratch": true,
+   "mpi_dispatch": "Fortran PMPI_Test releases the dispatcher CPU after 14 unsuccessful polls. Original 14-rank physics library and input parameters.",
+   "step_planning": "Dyadic check intervals from 1/16 s up to 2 s. The minimum aligns every checkpoint with a six-significant-digit filename. Ratio up to 1.5, same strict 1% comparison and 1e-8 residual.",
+   "actual_executable": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770",
+   "scheme": "variable-step stabilized IMEX BDF2 with implicit mass, step 1 stabilized IMEX Euler",
+   "theta_note": "theta=0.5 asks TORAX for the full old-time discrete coefficients. Actual integration is in sbdf.py.",
+   "names": [
+    "T_i",
+    "T_e",
+    "psi",
+    "n_e"
+   ],
+   "tolerance_linearized_mass_solve": 1e-08,
+   "time_validation": "volume weighted relative RMS T_i, T_e, n_e vs independent half step",
+   "contour_period": 1,
+   "power_MW": 21.0,
+   "cap_dt": "0.0009868421052631577",
+   "hold_until": "26.25",
+   "startup_schedule": [
+    [
+     0.002,
+     5
+    ],
+    [
+     0.0032,
+     2
+    ],
+    [
+     0.006,
+     4
+    ],
+    [
+     0.014,
+     8
+    ],
+    [
+     0.02,
+     4
+    ],
+    [
+     0.03,
+     5
+    ],
+    [
+     0.062,
+     14
+    ],
+    [
+     0.076,
+     5
+    ],
+    [
+     0.126,
+     12
+    ],
+    [
+     0.25,
+     20
+    ],
+    [
+     0.32,
+     8
+    ],
+    [
+     0.5,
+     18
+    ],
+    [
+     1.0,
+     40
+    ],
+    [
+     1.5,
+     32
+    ],
+    [
+     2.0,
+     28
+    ]
+   ],
+   "adaptive": "post-startup accepted-error controller, independently advanced paired branches, thresholds unchanged",
+   "physical_seconds": 80,
+   "coarse_multiplier": 1,
+   "cores": 14,
+   "code": {
+    "base.py": "24ac9766d6176bd9c767d003c90e3218f9568293447df69d8010e62fb8a79d0c",
+    "sbdf.py": "8e7223c900370f695cf3469619d423e8dd8ac162db9ed77e871f067e247139ab",
+    "worker.py": "4f5787d95c806299298263744ecfa81188ee953b1df141067b832773d03c098c",
+    "compare_verified.py": "79050e3c414a7ec44700294799ca66b102f15bd2ad12f6e8fdb1e90cb64276d9",
+    "advance_series.py": "ccb474df41e9e2b3fd0a39c39e927f7c6c64aa320f140c83ddff664b047670d3",
+    "advance_retry.py": "5064c8e60e500da99b251033991fe1f7dbef120d9df9650daad035706d33f49c",
+    "advance_paced.py": "23b2be3ff802ddb512b9ebf563c163eff02e8eded4453b72821513abcc1a1b7e",
+    "power_sweep_paced.py": "b4aa768cd4ee750e5fbf5c6578b74265dac18ffe746bb175b74e228f523ece7e",
+    "advance_paced_sd2.py": "ac99f0d75ca0ca900a576be17a673ae133985eb63b179ebdd6e8e265f5006aba",
+    "power_sweep_paced_sd2.py": "deba90eb4df7424ce7e52a21d365f2de38f76d516eef74031979e7ee1ea22592",
+    "single_paced_sd2.py": "1b73a75e3e2386d880c5e62307a0129de73e83ea8ac27f3b0af94a5d386f8972",
+    "../config/performance/sd_dyadic_bounds.py": "6e1d84560cf0610876ed7e59233075628dedf0966680320185723211b9bab30c",
+    "cross_power_paced.py": "2bca996b7084744ad31a71504128d0b7b5527c9bfb4a7ccc64cc9f573e6e5c5d",
+    "../config/performance/qlk_yield": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770",
+    "../config/performance/yield_idle.f90": "62643a3505c5c519e9db8af578e810d5a48ca74d7a3ed120bdb26f7325ffb9a3",
+    "../config/performance/build_yield.py": "7a8107100bb07cd5854648eb1e5a5e10f1ba0b7bb36d3c6ac23af5fd9014369f",
+    "../config/performance/build.json": "53373129dc8ea91d811597047d02ad77ea791b70f4b48d3b0bb3a49363085d56",
+    "../config/performance/timing_qlk_yield.json": "fb450f0a2f474ea5d3670418a4bb3550b38fe838feda0736b9782fe4475118a4",
+    "retry_cubature.py": "ee3114dcf1989712892f4651a741d1aec70f3f50d4d572ee733317cc3b2f786f",
+    "guard_cubature.py": "876a8a1b084fb7a45b592e5de535e31de90b8623e7e8a84b5edeba31e246370c",
+    "qlk_repeat": "6bdc0725f80bd0296feffcd543a037047cbb3643ecb7ce516c5be93730591f5b",
+    "qlk_repeat.f90": "b31933b07b351f4f18b7490cc27e39c3f5b1a031c211045003a1a5e91a3ee46a"
+   },
+   "geometry": "11d43613bf3b508b1b3d41c63ddefe642d725bf9de8dc0da230ffd3223400e08",
+   "qlk_library": "64c877d2230759fce97978ab51aa9dfbb8b806bbe6d591b4643aa454d9ab2219"
+  },
+  {
+   "source": "TORAX 2.0.0 + official Fortran QuaLiKiz 2.8.7",
+   "driver": "qlk_yield",
+   "all_spectra_from_scratch": true,
+   "mpi_dispatch": "Fortran PMPI_Test releases the dispatcher CPU after 14 unsuccessful polls. Original 14-rank physics library and input parameters.",
+   "step_planning": "Dyadic check intervals from 1/16 s up to 2 s. The minimum aligns every checkpoint with a six-significant-digit filename. Ratio up to 1.5, same strict 1% comparison and 1e-8 residual.",
+   "actual_executable": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770",
+   "scheme": "variable-step stabilized IMEX BDF2 with implicit mass, step 1 stabilized IMEX Euler",
+   "theta_note": "theta=0.5 asks TORAX for the full old-time discrete coefficients. Actual integration is in sbdf.py.",
+   "names": [
+    "T_i",
+    "T_e",
+    "psi",
+    "n_e"
+   ],
+   "tolerance_linearized_mass_solve": 1e-08,
+   "time_validation": "volume weighted relative RMS T_i, T_e, n_e vs independent half step",
+   "contour_period": 1,
+   "power_MW": 21.0,
+   "cap_dt": "0.0040178571428571425",
+   "hold_until": "26.8125",
+   "startup_schedule": [
+    [
+     0.002,
+     5
+    ],
+    [
+     0.0032,
+     2
+    ],
+    [
+     0.006,
+     4
+    ],
+    [
+     0.014,
+     8
+    ],
+    [
+     0.02,
+     4
+    ],
+    [
+     0.03,
+     5
+    ],
+    [
+     0.062,
+     14
+    ],
+    [
+     0.076,
+     5
+    ],
+    [
+     0.126,
+     12
+    ],
+    [
+     0.25,
+     20
+    ],
+    [
+     0.32,
+     8
+    ],
+    [
+     0.5,
+     18
+    ],
+    [
+     1.0,
+     40
+    ],
+    [
+     1.5,
+     32
+    ],
+    [
+     2.0,
+     28
+    ]
+   ],
+   "adaptive": "post-startup accepted-error controller, independently advanced paired branches, thresholds unchanged",
+   "physical_seconds": 80,
+   "coarse_multiplier": 1,
+   "cores": 14,
+   "code": {
+    "base.py": "24ac9766d6176bd9c767d003c90e3218f9568293447df69d8010e62fb8a79d0c",
+    "sbdf.py": "8e7223c900370f695cf3469619d423e8dd8ac162db9ed77e871f067e247139ab",
+    "worker.py": "4f5787d95c806299298263744ecfa81188ee953b1df141067b832773d03c098c",
+    "compare_verified.py": "79050e3c414a7ec44700294799ca66b102f15bd2ad12f6e8fdb1e90cb64276d9",
+    "advance_series.py": "ccb474df41e9e2b3fd0a39c39e927f7c6c64aa320f140c83ddff664b047670d3",
+    "advance_retry.py": "5064c8e60e500da99b251033991fe1f7dbef120d9df9650daad035706d33f49c",
+    "advance_paced.py": "23b2be3ff802ddb512b9ebf563c163eff02e8eded4453b72821513abcc1a1b7e",
+    "power_sweep_paced.py": "b4aa768cd4ee750e5fbf5c6578b74265dac18ffe746bb175b74e228f523ece7e",
+    "advance_paced_sd2.py": "ac99f0d75ca0ca900a576be17a673ae133985eb63b179ebdd6e8e265f5006aba",
+    "power_sweep_paced_sd2.py": "deba90eb4df7424ce7e52a21d365f2de38f76d516eef74031979e7ee1ea22592",
+    "single_paced_sd2.py": "1b73a75e3e2386d880c5e62307a0129de73e83ea8ac27f3b0af94a5d386f8972",
+    "../config/performance/sd_dyadic_bounds.py": "6e1d84560cf0610876ed7e59233075628dedf0966680320185723211b9bab30c",
+    "cross_power_paced.py": "2bca996b7084744ad31a71504128d0b7b5527c9bfb4a7ccc64cc9f573e6e5c5d",
+    "../config/performance/qlk_yield": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770",
+    "../config/performance/yield_idle.f90": "62643a3505c5c519e9db8af578e810d5a48ca74d7a3ed120bdb26f7325ffb9a3",
+    "../config/performance/build_yield.py": "7a8107100bb07cd5854648eb1e5a5e10f1ba0b7bb36d3c6ac23af5fd9014369f",
+    "../config/performance/build.json": "53373129dc8ea91d811597047d02ad77ea791b70f4b48d3b0bb3a49363085d56",
+    "../config/performance/timing_qlk_yield.json": "fb450f0a2f474ea5d3670418a4bb3550b38fe838feda0736b9782fe4475118a4",
+    "retry_cubature.py": "ee3114dcf1989712892f4651a741d1aec70f3f50d4d572ee733317cc3b2f786f",
+    "guard_cubature.py": "876a8a1b084fb7a45b592e5de535e31de90b8623e7e8a84b5edeba31e246370c",
+    "qlk_repeat": "6bdc0725f80bd0296feffcd543a037047cbb3643ecb7ce516c5be93730591f5b",
+    "qlk_repeat.f90": "b31933b07b351f4f18b7490cc27e39c3f5b1a031c211045003a1a5e91a3ee46a"
+   },
+   "geometry": "11d43613bf3b508b1b3d41c63ddefe642d725bf9de8dc0da230ffd3223400e08",
+   "qlk_library": "64c877d2230759fce97978ab51aa9dfbb8b806bbe6d591b4643aa454d9ab2219"
+  },
+  {
+   "source": "TORAX 2.0.0 + official Fortran QuaLiKiz 2.8.7",
+   "driver": "qlk_yield",
+   "all_spectra_from_scratch": true,
+   "mpi_dispatch": "Fortran PMPI_Test releases the dispatcher CPU after 14 unsuccessful polls. Original 14-rank physics library and input parameters.",
+   "step_planning": "Dyadic check intervals from 1/16 s up to 2 s. The minimum aligns every checkpoint with a six-significant-digit filename. Ratio up to 1.5, same strict 1% comparison and 1e-8 residual.",
+   "actual_executable": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770",
+   "scheme": "variable-step stabilized IMEX BDF2 with implicit mass, step 1 stabilized IMEX Euler",
+   "theta_note": "theta=0.5 asks TORAX for the full old-time discrete coefficients. Actual integration is in sbdf.py.",
+   "names": [
+    "T_i",
+    "T_e",
+    "psi",
+    "n_e"
+   ],
+   "tolerance_linearized_mass_solve": 1e-08,
+   "time_validation": "volume weighted relative RMS T_i, T_e, n_e vs independent half step",
+   "contour_period": 1,
+   "power_MW": 21.0,
+   "cap_dt": "0.045000000000000005",
+   "hold_until": "42.0",
+   "startup_schedule": [
+    [
+     0.002,
+     5
+    ],
+    [
+     0.0032,
+     2
+    ],
+    [
+     0.006,
+     4
+    ],
+    [
+     0.014,
+     8
+    ],
+    [
+     0.02,
+     4
+    ],
+    [
+     0.03,
+     5
+    ],
+    [
+     0.062,
+     14
+    ],
+    [
+     0.076,
+     5
+    ],
+    [
+     0.126,
+     12
+    ],
+    [
+     0.25,
+     20
+    ],
+    [
+     0.32,
+     8
+    ],
+    [
+     0.5,
+     18
+    ],
+    [
+     1.0,
+     40
+    ],
+    [
+     1.5,
+     32
+    ],
+    [
+     2.0,
+     28
+    ]
+   ],
+   "adaptive": "post-startup accepted-error controller, independently advanced paired branches, thresholds unchanged",
+   "physical_seconds": 80,
+   "coarse_multiplier": 1,
+   "cores": 14,
+   "code": {
+    "base.py": "24ac9766d6176bd9c767d003c90e3218f9568293447df69d8010e62fb8a79d0c",
+    "sbdf.py": "8e7223c900370f695cf3469619d423e8dd8ac162db9ed77e871f067e247139ab",
+    "worker.py": "4f5787d95c806299298263744ecfa81188ee953b1df141067b832773d03c098c",
+    "compare_verified.py": "79050e3c414a7ec44700294799ca66b102f15bd2ad12f6e8fdb1e90cb64276d9",
+    "advance_series.py": "ccb474df41e9e2b3fd0a39c39e927f7c6c64aa320f140c83ddff664b047670d3",
+    "advance_retry.py": "5064c8e60e500da99b251033991fe1f7dbef120d9df9650daad035706d33f49c",
+    "advance_paced.py": "23b2be3ff802ddb512b9ebf563c163eff02e8eded4453b72821513abcc1a1b7e",
+    "power_sweep_paced.py": "b4aa768cd4ee750e5fbf5c6578b74265dac18ffe746bb175b74e228f523ece7e",
+    "advance_paced_sd2.py": "ac99f0d75ca0ca900a576be17a673ae133985eb63b179ebdd6e8e265f5006aba",
+    "power_sweep_paced_sd2.py": "deba90eb4df7424ce7e52a21d365f2de38f76d516eef74031979e7ee1ea22592",
+    "single_paced_sd2.py": "1b73a75e3e2386d880c5e62307a0129de73e83ea8ac27f3b0af94a5d386f8972",
+    "../config/performance/sd_dyadic_bounds.py": "6e1d84560cf0610876ed7e59233075628dedf0966680320185723211b9bab30c",
+    "cross_power_paced.py": "2bca996b7084744ad31a71504128d0b7b5527c9bfb4a7ccc64cc9f573e6e5c5d",
+    "../config/performance/qlk_yield": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770",
+    "../config/performance/yield_idle.f90": "62643a3505c5c519e9db8af578e810d5a48ca74d7a3ed120bdb26f7325ffb9a3",
+    "../config/performance/build_yield.py": "7a8107100bb07cd5854648eb1e5a5e10f1ba0b7bb36d3c6ac23af5fd9014369f",
+    "../config/performance/build.json": "53373129dc8ea91d811597047d02ad77ea791b70f4b48d3b0bb3a49363085d56",
+    "../config/performance/timing_qlk_yield.json": "fb450f0a2f474ea5d3670418a4bb3550b38fe838feda0736b9782fe4475118a4",
+    "retry_cubature.py": "ee3114dcf1989712892f4651a741d1aec70f3f50d4d572ee733317cc3b2f786f",
+    "guard_cubature.py": "876a8a1b084fb7a45b592e5de535e31de90b8623e7e8a84b5edeba31e246370c",
+    "qlk_repeat": "6bdc0725f80bd0296feffcd543a037047cbb3643ecb7ce516c5be93730591f5b",
+    "qlk_repeat.f90": "b31933b07b351f4f18b7490cc27e39c3f5b1a031c211045003a1a5e91a3ee46a"
+   },
+   "geometry": "11d43613bf3b508b1b3d41c63ddefe642d725bf9de8dc0da230ffd3223400e08",
+   "qlk_library": "64c877d2230759fce97978ab51aa9dfbb8b806bbe6d591b4643aa454d9ab2219"
+  },
+  {
+   "source": "TORAX 2.0.0 + official Fortran QuaLiKiz 2.8.7",
+   "driver": "qlk_yield",
+   "all_spectra_from_scratch": true,
+   "adaptive_plateau": "For small steps below 5.3 ms with flat or decreasing terminal error <=0.81% and last peak <0.865%, permit a 1.25x proposal. Same 1% hard limit and half-step check at each pair.",
+   "mpi_dispatch": "Fortran PMPI_Test releases the dispatcher CPU after 14 unsuccessful polls. Original 14-rank physics library and input parameters.",
+   "step_planning": "Dyadic check intervals from 1/16 s up to 2 s. The minimum aligns every checkpoint with a six-significant-digit filename. Ratio up to 1.5, same strict 1% comparison and 1e-8 residual.",
+   "actual_executable": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770",
+   "scheme": "variable-step stabilized IMEX BDF2 with implicit mass, step 1 stabilized IMEX Euler",
+   "theta_note": "theta=0.5 asks TORAX for the full old-time discrete coefficients. Actual integration is in sbdf.py.",
+   "names": [
+    "T_i",
+    "T_e",
+    "psi",
+    "n_e"
+   ],
+   "tolerance_linearized_mass_solve": 1e-08,
+   "time_validation": "volume weighted relative RMS T_i, T_e, n_e vs independent half step",
+   "contour_period": 1,
+   "power_MW": 21.0,
+   "cap_dt": "0.0125",
+   "hold_until": "56.0",
+   "startup_schedule": [
+    [
+     0.002,
+     5
+    ],
+    [
+     0.0032,
+     2
+    ],
+    [
+     0.006,
+     4
+    ],
+    [
+     0.014,
+     8
+    ],
+    [
+     0.02,
+     4
+    ],
+    [
+     0.03,
+     5
+    ],
+    [
+     0.062,
+     14
+    ],
+    [
+     0.076,
+     5
+    ],
+    [
+     0.126,
+     12
+    ],
+    [
+     0.25,
+     20
+    ],
+    [
+     0.32,
+     8
+    ],
+    [
+     0.5,
+     18
+    ],
+    [
+     1.0,
+     40
+    ],
+    [
+     1.5,
+     32
+    ],
+    [
+     2.0,
+     28
+    ]
+   ],
+   "adaptive": "post-startup accepted-error controller, independently advanced paired branches, thresholds unchanged",
+   "physical_seconds": 80,
+   "coarse_multiplier": 1,
+   "cores": 14,
+   "code": {
+    "base.py": "24ac9766d6176bd9c767d003c90e3218f9568293447df69d8010e62fb8a79d0c",
+    "sbdf.py": "8e7223c900370f695cf3469619d423e8dd8ac162db9ed77e871f067e247139ab",
+    "worker.py": "4f5787d95c806299298263744ecfa81188ee953b1df141067b832773d03c098c",
+    "compare_verified.py": "79050e3c414a7ec44700294799ca66b102f15bd2ad12f6e8fdb1e90cb64276d9",
+    "advance_series.py": "ccb474df41e9e2b3fd0a39c39e927f7c6c64aa320f140c83ddff664b047670d3",
+    "advance_retry.py": "5064c8e60e500da99b251033991fe1f7dbef120d9df9650daad035706d33f49c",
+    "advance_paced.py": "23b2be3ff802ddb512b9ebf563c163eff02e8eded4453b72821513abcc1a1b7e",
+    "power_sweep_paced.py": "b4aa768cd4ee750e5fbf5c6578b74265dac18ffe746bb175b74e228f523ece7e",
+    "advance_paced_sd2.py": "ac99f0d75ca0ca900a576be17a673ae133985eb63b179ebdd6e8e265f5006aba",
+    "power_sweep_paced_sd2.py": "deba90eb4df7424ce7e52a21d365f2de38f76d516eef74031979e7ee1ea22592",
+    "single_paced_sd2.py": "1b73a75e3e2386d880c5e62307a0129de73e83ea8ac27f3b0af94a5d386f8972",
+    "../config/performance/sd_dyadic_bounds.py": "6e1d84560cf0610876ed7e59233075628dedf0966680320185723211b9bab30c",
+    "advance_plateau_sd.py": "1729d6f282e15e685a257ace50fc493725b051bd868f2c37bab2584112ecba5f",
+    "power_sweep_plateau_sd.py": "1b675eec401402a7969aecdeff6413678e3c40369e0daf1e9250eb5f7b75557c",
+    "single_plateau_sd.py": "d1b8d39118eb6b78a984f96162ab9506ac97c99701b0b21ba9532722c3a3dab9",
+    "../config/performance/restore_growth.py": "4e1c1179dc6a9d3f40509cdfade4e89ffb5f2f898e6536db65e9a51df1b4d4d7",
+    "cross_power_paced.py": "2bca996b7084744ad31a71504128d0b7b5527c9bfb4a7ccc64cc9f573e6e5c5d",
+    "../config/performance/qlk_yield": "0bbdd1101fe48f2eac1e0a3c8299282b309d4dede0f7ea111d851b0b2da96770",
+    "../config/performance/yield_idle.f90": "62643a3505c5c519e9db8af578e810d5a48ca74d7a3ed120bdb26f7325ffb9a3",
+    "../config/performance/build_yield.py": "7a8107100bb07cd5854648eb1e5a5e10f1ba0b7bb36d3c6ac23af5fd9014369f",
+    "../config/performance/build.json": "53373129dc8ea91d811597047d02ad77ea791b70f4b48d3b0bb3a49363085d56",
+    "../config/performance/timing_qlk_yield.json": "fb450f0a2f474ea5d3670418a4bb3550b38fe838feda0736b9782fe4475118a4",
+    "retry_cubature.py": "ee3114dcf1989712892f4651a741d1aec70f3f50d4d572ee733317cc3b2f786f",
+    "guard_cubature.py": "876a8a1b084fb7a45b592e5de535e31de90b8623e7e8a84b5edeba31e246370c",
+    "qlk_repeat": "6bdc0725f80bd0296feffcd543a037047cbb3643ecb7ce516c5be93730591f5b",
+    "qlk_repeat.f90": "b31933b07b351f4f18b7490cc27e39c3f5b1a031c211045003a1a5e91a3ee46a"
+   },
+   "geometry": "11d43613bf3b508b1b3d41c63ddefe642d725bf9de8dc0da230ffd3223400e08",
+   "qlk_library": "64c877d2230759fce97978ab51aa9dfbb8b806bbe6d591b4643aa454d9ab2219"
+  }
+ ],
+ "spectra_including_retries": 12873,
+ "spectrum_log_hash": "c95889be42782dc26bcd64869b0338ea31b335ad1511adc187c6c16f1ab65036",
+ "standalone": [
+  {
+   "time_s": 0.0,
+   "source_input": 1,
+   "standalone_binary_sha256": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+   "max_absolute_difference_GB": {
+    "efi_GB": 0.0,
+    "efe_GB": 0.0,
+    "pfe_GB": 0.0
+   },
+   "all_identical": true
+  },
+  {
+   "time_s": 0.25,
+   "source_input": 238,
+   "standalone_binary_sha256": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+   "max_absolute_difference_GB": {
+    "efi_GB": 0.0,
+    "efe_GB": 0.0,
+    "pfe_GB": 0.0
+   },
+   "all_identical": true
+  },
+  {
+   "time_s": 1.5,
+   "source_input": 532,
+   "standalone_binary_sha256": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+   "max_absolute_difference_GB": {
+    "efi_GB": 0.0,
+    "efe_GB": 0.0,
+    "pfe_GB": 0.0
+   },
+   "all_identical": true
+  },
+  {
+   "time_s": 6.0,
+   "source_input": 1003,
+   "standalone_binary_sha256": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+   "max_absolute_difference_GB": {
+    "efi_GB": 0.0,
+    "efe_GB": 0.0,
+    "pfe_GB": 0.0
+   },
+   "all_identical": true
+  },
+  {
+   "time_s": 12.0,
+   "source_input": 1579,
+   "standalone_binary_sha256": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+   "max_absolute_difference_GB": {
+    "efi_GB": 0.0,
+    "efe_GB": 0.0,
+    "pfe_GB": 0.0
+   },
+   "all_identical": true
+  },
+  {
+   "time_s": 20.0,
+   "source_input": 3255,
+   "standalone_binary_sha256": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+   "max_absolute_difference_GB": {
+    "efi_GB": 0.0,
+    "efe_GB": 0.0,
+    "pfe_GB": 0.0
+   },
+   "all_identical": true
+  },
+  {
+   "time_s": 40.0,
+   "source_input": 6660,
+   "standalone_binary_sha256": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+   "max_absolute_difference_GB": {
+    "efi_GB": 0.0,
+    "efe_GB": 0.0,
+    "pfe_GB": 0.0
+   },
+   "all_identical": true
+  },
+  {
+   "time_s": 60.0,
+   "source_input": 10353,
+   "standalone_binary_sha256": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+   "max_absolute_difference_GB": {
+    "efi_GB": 0.0,
+    "efe_GB": 0.0,
+    "pfe_GB": 0.0
+   },
+   "all_identical": true
+  },
+  {
+   "time_s": 80.0,
+   "source_input": 12873,
+   "standalone_binary_sha256": "9445622b94407c349d32bd93c86b7240657127684b121b97dff94c19d274f727",
+   "max_absolute_difference_GB": {
+    "efi_GB": 0.0,
+    "efe_GB": 0.0,
+    "pfe_GB": 0.0
+   },
+   "all_identical": true
+  }
+ ],
+ "physical_flux_sample_count": 10714,
+ "n_rejected_comparisons": 49,
+ "n_accepted_intervals": 518,
+ "matched_geometry": true,
+ "meanings": {
+  "nominal_dt_s": "interval between stored target profiles only",
+  "numeric_difference": "relative volume-weighted RMS between h and h/2 branches"
+ }
+}
