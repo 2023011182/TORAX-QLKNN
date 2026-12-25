@@ -9,6 +9,7 @@ import numpy as np
 
 import audit_experiment as audit
 import boundary_flux
+import check_conversion
 import check_development
 import check_figures
 import check_receipts
@@ -56,6 +57,9 @@ def reproduce(out):
         "cpu_evaluation_receipts": check_receipts.check(grid),
         "independent_flux": check_scans.check(grid),
         "transport_error_history": check_replays.check("transport"),
+        "flux_error_history": check_replays.check("flux"),
+        "coupled_first_steps": check_replays.check("live"),
+        "snapshot_conversions": check_conversion.check(),
         "reference": {
             "spatial_frame_comparisons": check_supplement.spatial_masks(),
             "refinement": check_supplement.refinements(),

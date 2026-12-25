@@ -253,28 +253,119 @@ python tools/boundary_flux.py --export ../live22-extra ../new-boundaries.json
 
 ### B. Recompute the conversion of spectral fluxes
 
+To separate the flux conversion itself from the effect of propagating a changing state, start with **one independent conversion at each original frame**.
+
+```bash
+python tools/check_conversion.py --strict
+python tools/check_conversion.py ../my-conversion.npz --run --strict
+```
+
+The first command only needs NumPy and checks the [independent coefficient arrays](provenance/reference/conversion.npz). The second needs the Linux physics environment and calls TORAX on every saved state with its recorded QuaLiKiz ion heat, electron heat and particle flux. The test compares the total thermal diffusivities, particle diffusion and convection at all 26 faces with the original coefficients. Here **all 29,848 entries** (7 powers × 41 frames × 4 channels × 26 faces) were exactly equal. The elementwise test uses `rtol=1e-7` and `atol=1e-9`. No trajectory is propagated during this test.
+
+The next command advances the state continuously.
+
 ```bash
 python tools/replay_reference.py ../flux20 --recorded-flux --power 20 --grid fine --full
 ```
 
-This supplies the recorded ion heat, electron heat and electron particle fluxes to the TORAX conversion routine. The recorded flux does not respond to the evolving simulated state. At 20 MW the coarse-grid maximum difference was about 1.8 × 10⁻⁸. The fine-grid density difference reached about **2.65%**. The latter fails the strict comparison despite a small linear solve residual. These runs are sensitivity tests. Do not substitute their outputs for the training targets.
+This supplies the recorded ion heat, electron heat and electron particle fluxes to the TORAX conversion routine. The applied flux no longer responds to the evolving simulated state. Recompute the [full comparison](provenance/reference/flux.csv) on all 14 grids in Bash.
+
+```bash
+for p in {17..23}; do
+  for g in coarse fine; do
+    python tools/replay_reference.py "../flux-$p-$g" --power "$p" --grid "$g" --recorded-flux --full
+  done
+done
+python tools/check_replays.py flux ../flux-{17..23}-{coarse,fine} --output ../flux-errors
+```
+
+Across 70,881 internal steps, nine grids passed the 10⁻⁷ profile criterion. The coarse grids at 19, 22 and 23 MW and the fine grids at 20 and 22 MW exceeded it. At 20 MW the fine-grid electron density difference reached **2.65% at 59.88 s** despite a small linear solve residual. A residual measures how well one linear system is solved. It cannot establish that a fixed sequence of fluxes will remain consistent with the evolved state. These are sensitivity tests. Keep the original targets for training. To inspect the stored time series with NumPy alone, run `python tools/check_replays.py flux`.
 
 <a id="build"></a>
 ### C. Rebuild QuaLiKiz and evaluate the coupled model
 
-On Debian or Ubuntu install GNU Fortran and Open MPI. Use the CPU environment in Section 1. The build links the archived MPI driver, 24 core modules and 16 library sources from the same [upstream revision](https://gitlab.com/qualikiz-group/QuaLiKiz/-/tree/c4c85108fbc9a39695e29f74b179e209e6cd034d). The default build omits machine-specific `-march=native` flags. [Library hashes](provenance/qualikiz-libraries.sha256) and `build.json` identify the source files. Prefer a local build. The original binary can fail with an illegal instruction on another CPU.
+On Debian or Ubuntu install GNU Fortran and Open MPI. Use the CPU environment in Section 1. The build links the archived MPI driver, 24 core modules and 16 library sources from the same [upstream revision](https://gitlab.com/qualikiz-group/QuaLiKiz/-/tree/c4c85108fbc9a39695e29f74b179e209e6cd034d). The default build omits machine-specific `-march=native` flags. [Library hashes](provenance/qualikiz-libraries.sha256) and `build.json` identify the source files. Build on the target machine. The archived `qlk_repeat` driver contains AVX-512 instructions. The i9-13900HX used for the Linux CPU checks here reports AVX2 and no AVX-512. Running the cloud binary can cause an illegal instruction. Use the default build on such machines and avoid `--use-archived`. The recorded-coefficient and recorded-flux modes do not execute this binary.
 
 ```bash
 sudo apt-get install gfortran libopenmpi-dev openmpi-bin
 python tools/build_qualikiz.py --output ../qlk-build
 python tools/check_qualikiz.py --build ../qlk-build --cores 2
 python tools/replay_reference.py ../live20-short --power 20 --grid coarse \
-  --steps 2 --cores 2 --build ../qlk-build --strict
+  --steps 7 --cores 2 --build ../qlk-build --strict
 ```
 
-The standalone check compares three flux channels at 17 radial faces. The final command advances **two internal steps**. At 20 MW this reaches 0.0008 s. Use `--full` in place of `--steps 2` and choose a new folder for a complete 80 s trajectory. Repeat for each grid and power as needed. The full seven-power coupled rerun is a separate computational campaign. The recorded-coefficient checks and the independent scans below are much cheaper.
+The standalone check compares three flux channels at 17 radial faces. The final command advances **seven internal steps**. At 20 MW this reaches 0.0033333333 s. Use `--full` in place of `--steps 7` and choose a new folder for a complete 80 s trajectory. Repeat for each grid and power as needed. The full seven-power coupled rerun is a separate computational campaign. The recorded-coefficient checks and the independent scans below are much cheaper.
 
 Each integration writes `states.npz` and `comparison.json`. Check the end time, step count, residuals and maximum relative L2 differences in ion temperature, electron temperature, electron density, poloidal flux and face safety factor. A live run on a different machine may accumulate numerical differences. For the original training and testing protocol, the archived `torax_states_2s.pkl` files contain complete states and post-processing objects. For optional native restarts and their limitations, see [Section 2](#evaluate).
+
+The [seven-step comparison](provenance/reference/live.csv) covers both grids at all seven powers. It stores all five profiles at the initial state and after each step. To check these 14,112 entries without running MPI, use `python tools/check_replays.py live`. Repeat the live experiment with the compiled driver as follows.
+
+```bash
+for p in {17..23}; do
+  for g in coarse fine; do
+    python tools/replay_reference.py "../direct-$p-$g" --power "$p" --grid "$g" \
+      --steps 7 --cores 2 --build ../qlk-build
+  done
+done
+python tools/check_replays.py live ../direct-{17..23}-{coarse,fine} --output ../live-summary
+```
+
+The profiles matched exactly for 13 of 14 grids. The 17 MW fine-grid electron density differed by up to 2.28 × 10⁻⁵ in relative L2 norm at 0.0008 s, above the 10⁻⁷ replay criterion. Each seven-step check reached only 0.0033333 s on the coarse grid or 0.0014 s on the fine grid. It checks startup with the actual coupling, and should be interpreted separately from the full-length tests using stored coefficients.
+
+<a id="paired-start"></a>
+#### Compare the two grid orders
+
+The paired check covers the first 0.002 s at **17 and 20 MW**. The archived spectrum IDs determine the order of five coarse steps and ten fine steps after a shared initial state. At 17 MW each coarse step precedes two fine steps. At 20 MW all five coarse steps come first. Each branch advances from its own previous state. The [bundled files](provenance/reference/start) include both starts and two additional 17 MW controls.
+
+```bash
+# Inspect the saved paired starts with NumPy.
+python tools/paired_start.py --suite
+# Optional Linux rerun with a locally built solver and a new output directory.
+python tools/paired_start.py --run ../paired17 --build ../qlk-build --power 17 --cores 2
+python tools/paired_start.py --check ../paired17/paired_17MW.npz
+```
+
+For the 17 MW fine grid the first flux discrepancy occurred at 0.0006 s and ρ = 0.56. Keeping the recorded order, using 14 MPI ranks instead of two, or enabling the [host-specific build flags](provenance/reference/start/optimized-build.json) did not remove the discrepancy. These controls do not establish the cause. To inspect all seven powers with the grids advanced independently, use `python tools/check_replays.py live` as above. To generate a new paired start for any power from 17 to 23 MW, set `--power` and choose a fresh directory with `--run`.
+
+<a id="resume"></a>
+#### Restart a long live run
+
+For a restartable integration use [live_segments.py](tools/live_segments.py). It uses the same archived time coordinates, full-contour MPI driver and SBDF update as the direct live mode. A fresh MPI worker and scratch directory are created for every distinct state. This costs more than keeping one worker alive. The launcher stores simulation states, the history for the variable-step formula, and the last newly computed spectrum. This allows the original solver to reuse the result when the previous output is evaluated again as the next step's input. Only the final comparison reads the saved target profiles.
+
+```bash
+# One continuous call, then four invocations in a separate directory.
+opts=(--build ../qlk-build --power 20 --grid coarse --cores 2)
+python tools/live_segments.py ../continuous20 "${opts[@]}" --steps 7
+python tools/live_segments.py ../live20 "${opts[@]}" --steps 1
+python tools/live_segments.py ../live20 "${opts[@]}" --resume --steps 2
+python tools/live_segments.py ../live20 "${opts[@]}" --resume --steps 5 --block-size 2
+python tools/live_segments.py ../live20 "${opts[@]}" --resume --steps 7
+python - <<'PY'
+import numpy as np
+with np.load("../continuous20/through_000007/states.npz") as x, np.load("../live20/through_000007/states.npz") as y:
+    assert set(x.files) == set(y.files)
+    for field in x.files:
+        np.testing.assert_array_equal(x[field], y[field])
+    print("Identical entries including time", sum(x[k].size for k in x.files))
+PY
+```
+
+To take the segmented run to 80 s, replace `--steps 7` by `--full` in the last `--resume` command. Use a different directory for each power and grid. Only resume your own trusted local checkpoints. The launcher checks the grid, driver, package versions, scripts, MPI rank count and checkpoint chain. Leave these unchanged and keep a single writer per directory. Each completed block is published by renaming a temporary directory. By default, blocks contain 25 internal steps or the shorter tail of the request. Reduce `--block-size` to save more frequently. If an invocation is interrupted, repeat it with `--resume`. Work in an unfinished block must be recomputed.
+
+Complete blocks are under `block_*/`. The combined arrays and comparison for seven steps are in `through_000007/states.npz` and `through_000007/comparison.json`. A completed solver process can still exceed a numerical tolerance. Use `--strict` to make a relative L2 difference above 10⁻⁷ return a nonzero exit code.
+
+On the 20 MW coarse grid, [the independent continuous and resumed runs](provenance/reference/live20/check.json) matched all **1,008 profile entries** in the initial state and seven steps, plus eight times. The final time is 0.0033333333 s. These values also match the archived profiles and the direct live run. The test crosses a step-size change. It gives no bound on restart errors over 80 s.
+
+**Why isolate workers?** In a preliminary attempt that kept a worker alive within each process, a restart after step 2 reproduced the profiles through step 4. At step 4 (0.0016 s), all 20 recorded input channels agreed at the 17 active faces, yet three fluxes differed at ρ = 0.32. The relative L2 difference in ion temperature at step 5 was 6.32 × 10⁻⁵. The [control arrays](provenance/reference/live20/worker_history.npz) preserve this discrepancy. To test whether evaluation order explains it, repeat the sequences `[0,1,2,3,4]`, `[0,3,4]` and `[4]`, where indices refer to the initial state and the first four coarse-grid outputs.
+
+```bash
+# Read the recorded comparison using only NumPy.
+python tools/check_worker_history.py --check provenance/reference/live20
+# Repeat nine solves using your own executable in the Linux environment.
+python tools/check_worker_history.py --run ../order --build ../qlk-build --cores 2
+```
+
+The [53 binary inputs](provenance/reference/live20/order.json) for the final scan were byte-identical across the three repeat sequences. All three repeats returned the uninterrupted run's flux. The original discrepancy could not be attributed to order alone. In the report, `exact_control.restart=false` means the repeat did not reproduce the earlier discrepant spectrum.
 
 <a id="flux"></a>
 ### D. Recheck the 287 snapshots independently

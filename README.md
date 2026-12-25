@@ -53,6 +53,7 @@ py -3.13 -m venv .venv
 | [重做逐点样本](REPRODUCING.md#points) | `python tools/rebuild_points.py` | 近邻选择、分组、质量筛选与标签匹配，可另用原始公开数据库 |
 | [重新积分参考轨迹](REPRODUCING.md#reference) | `python tools/replay_reference.py ../ref --recorded-transport --full` | 默认 20 MW 粗网格，从初始条件和归档输运系数推进到 80 秒。也可改用通量或实时调用 QuaLiKiz |
 | [独立核查物理通量](REPRODUCING.md#flux) | `python tools/recheck_fluxes.py ../scans` | 从 287 帧完整物理状态重建局部输入。编译求解器后加 `--run --build ../qlk-build` 重算通量 |
+| [实时耦合与断点续算](REPRODUCING.md#resume) | `python tools/live_segments.py ../live20 --build ../qlk-build --steps 7` | 编译后逐步执行 TORAX 和 QuaLiKiz，用 `--resume` 续算。这里的 7 步指求解器内部步数 |
 | [重新出图](REPRODUCING.md#figures) | `python tools/render_figures.py` 和 [figures](figures) | 11 张原始分析图和中英文各 14 张论文图 |
 | [复现早期一维实验](legacy/reduced_transport/README.md) | `python tools/reduced_study.py ../reduced` | 独立简化模型的参考轨迹、训练与对照 |
 | [早期求解器与逐点训练](legacy/solver_development/README.md) | `python tools/check_development.py`，重跑用 `python tools/replay_development.py ../development` | 首轮逐点拟合、验证分组、求解器校准和 [233 条迭代记录](legacy/solver_development/iterations/residuals.csv) |
@@ -101,6 +102,10 @@ py -3.13 -m venv .venv
 | 从头在 Linux CPU 上重新拟合 | 逐点选中第 975 步。逐点微调后的多步相对改善仍为 1.263849%。相同 128 步上限下的 24 项中有 15 项满足原容差，9 项超差，详情见下文 |
 | [同机独立训练两次](provenance/cpu/repeats.json) | 两轮重新初始化并训练，42 对候选参数的校验值、42 对验证记录、8 个模型的选取步数及参数校验值，以及梯度检查均一致 |
 | [原输运系数回放](provenance/reference/transport.csv) | 14 套粗细网格共 70,881 步。22 MW 细网格另外使用 4 次补算的边界通量，所有网格的 5 个剖面量最大相对 L2 差异为 9.22 × 10⁻⁸，低于 10⁻⁷ |
+| [逐帧重新转换通量](tools/check_conversion.py) | 直接采用原始状态和通量，不推进时间。7 个工况 × 41 帧 × 4 个系数 × 26 个界面的 29,848 个数值全部与归档逐值相同 |
+| [固定原始通量并连续推进](provenance/reference/flux.csv) | 14 套网格中 9 套符合 10⁻⁷ 容差。20 MW 细网格的电子密度偏差最大，在 59.88 秒达到 2.65%。这项检查关闭了通量对演化状态的反馈，结果仅用于分析敏感性 |
+| [逐步实时调用 QuaLiKiz](provenance/reference/live.csv) | 每套网格复算起始 7 步。14 套中 13 套与原记录逐值一致。17 MW 细网格在 0.0008 秒的电子密度相对 L2 差异为 2.28 × 10⁻⁵，超过 10⁻⁷ 容差 |
+| [按原调用顺序推进粗细网格](REPRODUCING.md#paired-start) | 额外保存了 17、20 MW 前 0.002 秒的成对结果和 17 MW 的两项对照。执行 `python tools/paired_start.py --suite` 可直接核查现成文件 |
 | [从原始状态重算局部通量](provenance/independent_flux/comparison.csv) | 287 帧输入的 SHA-256 全部一致。通用编译版下，222 帧通量逐值一致，224 帧通过原数值容差。最大单通道相对 L2 差异为 1.99%，出现在 22 MW 第 70 秒 |
 | 独立一维模型 | 重做参考轨迹、从头训练和成对续训，30 条剖面均满足预设容差 |
 
@@ -116,7 +121,7 @@ py -3.13 -m venv .venv
 
 **通量差异对评分的影响。** 在 17、21、23 MW 上分别从头推进两次至 80 秒。两次都固定模型预测及非采样步的输运系数，只改变每 2 秒采样点的通量来源。逐点微调后的多步相对改善从 1.263849% 变为 1.263907%，相差 0.000058 个百分点。这个结果只适用于这次[采样点替换检查](REPRODUCING.md#sampled)。
 
-**参考轨迹的复现范围。** 逐步回放使用已记录的输运系数。重编译的 QuaLiKiz 已通过单次径向扫描和 20 MW 前两个内部步的实时耦合检查。七个工况全部 70,881 步的实时耦合重算仍需单独执行。[复现指南](REPRODUCING.md#reference)列出了三种积分方式和各自的判据。
+**参考轨迹的复现范围。** 20 MW 粗网格按原版程序连续求解 7 个内部步，结果与原始记录逐值一致。新工具为每个不同的状态单独启动 MPI 进程，连续计算和分四段恢复得到的 1,008 个剖面数值也全部相同。该检查只覆盖最初 0.00333 秒。[首次续算的通量差异及后续对照](REPRODUCING.md#resume)单独保留。14 套网格的 70,881 步已用归档系数全部回放，尚未在本机逐步重新调用 QuaLiKiz 完成全程。
 
 **一项旧网格分析有额外限制。** 17 MW 早期计算在 72 秒后未通过验收。旧网格 68、70、72 秒的逐模型评分和文件校验值有记录，这三帧的旧剖面原件尚未取回。正式 17 MW 轨迹及所有盲测所用的状态均完整。`tools/history17.py` 提供按历史网格独立复算的方法。
 

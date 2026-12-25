@@ -133,6 +133,50 @@ def check_preliminary(report):
             "standalone_17MW_relative_percent": cold["relative_percent"]}
 
 
+def check_live(build):
+    from live_segments import FIELDS
+    import check_worker_history as worker
+
+    home = ROOT / "provenance/reference/live20"
+    log = data(home / "check.json")
+    grid = SOURCE / "qlk_reference/deliverables/20MW/coarse_all_steps.npz"
+    require((log["power_MW"], log["grid"], log["mpi_ranks"]) == (20, "coarse", 2)
+            and log["grid_sha256"] == digest(grid)
+            and log["driver_sha256"] == build["binaries"]["qlk_repeat"]
+            and log["block_ends"] == [1, 2, 4, 5, 7] and log["forward_runs"] == [[0, 1], [1, 2], [2, 5], [5, 7]],
+            "Unexpected live solver record")
+    for k in ("live_segments.py", "replay_reference.py", "run_stage.py"):
+        require(log["scripts"][k] == digest(ROOT / "tools" / k), "Solver script changed")
+    for k in ("continuous", "resumed"):
+        require(digest(home / (k + ".npz")) == log["state_file_sha256"][k] and
+                0 <= log["maximum_residual"][k] <= 1e-8, "Invalid live replay")
+    meta = data(home / "order.json")
+    require(meta["driver_sha256"] == log["driver_sha256"] and meta["cores"] == log["mpi_ranks"],
+            "Changed worker build or core count")
+    record, _ = worker.read_control()
+    require(record["driver"].item() == log["driver_sha256"], "Different control executable")
+    order = worker.check_probe(home)
+    count = 0
+    errors = {}
+    with (np.load(home / "continuous.npz", allow_pickle=False) as a,
+          np.load(home / "resumed.npz", allow_pickle=False) as b,
+          np.load(grid, allow_pickle=False) as ref):
+        np.testing.assert_array_equal(a["t_s"], ref["t_s"][:8])
+        np.testing.assert_array_equal(a["t_s"], log["time_s"])
+        for k in ("t_s", *FIELDS):
+            np.testing.assert_array_equal(a[k], b[k])
+            require(np.isfinite(a[k]).all() and log["max_abs_delta"][k] == 0, f"Bad values: {k}")
+            if k == "t_s":
+                continue
+            y = ref[k][:8]
+            count += y.size
+            errors[k] = float((np.linalg.norm(a[k]-y, axis=1) / np.linalg.norm(y, axis=1)).max())
+            np.testing.assert_allclose(errors[k], log["max_relative_l2_vs_archive"][k], rtol=1e-8, atol=1e-15)
+    require(count == log["profile_values"] == 1008, "Incomplete live record")
+    return {"identical_profile_values": count, "max_relative_l2_vs_archive": max(errors.values()),
+            "through_s": log["time_s"][-1], "worker_control": order}
+
+
 def check(grid):
     report = data(ROOT / "provenance/reproduction.json")
     require(report["archive_manifest_sha256"] == digest(ROOT / "provenance/coursework.sha256"),
@@ -154,6 +198,7 @@ def check(grid):
     results["training_repeat"] = check_training(report)
     results["additional_diagnostics"] = {k: check_diagnostics(report, k) for k in ("frozen", "retrain")}
     results["development"] = check_preliminary(report)
+    results["live_restart"] = check_live(report["build"])
     return results
 
 

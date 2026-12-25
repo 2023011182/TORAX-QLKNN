@@ -1,4 +1,4 @@
-"""Retain the five relative L2 error histories for a suite of 14 complete replays."""
+"""Check full recorded replays or the first seven coupled steps for each of 14 grids."""
 import argparse
 import json
 from pathlib import Path
@@ -76,14 +76,77 @@ def summarize(traces):
     return result, text
 
 
-def collect(mode, runs, out):
-    traces = {}
+def live_summary(records):
+    """Compare freshly coupled profiles at the start of every power and grid."""
+    rows, matched, exact, count = [], [], [], 0
+    require(set(records) == {"driver", "grid_hashes", "residual", "t_s", *FIELDS}, "Bad live fields")
+    for field in ("grid_hashes", "residual", "t_s", *FIELDS):
+        require(len(records[field]) == len(CASES), f"Bad grid count: {field}")
+    require(len(records["driver"].item()) == 64, "Missing driver hash")
+    for i, (p, g) in enumerate(CASES):
+        src = archive(p, g)
+        residual = float(records["residual"][i])
+        require(digest(src) == records["grid_hashes"][i] and 0 <= residual <= 1e-8, "Unexpected grid or residual")
+        errors = []
+        with np.load(src, allow_pickle=False) as ref:
+            t = ref["t_s"][:8]
+            np.testing.assert_array_equal(records["t_s"][i], t)
+            for k in FIELDS:
+                a, b = records[k][i], ref[k][:8]
+                require(a.shape == b.shape and np.isfinite(a).all(), f"Unexpected {k}")
+                np.testing.assert_array_equal(a[0], b[0])
+                errors.append(float(np.max(np.linalg.norm(a-b, axis=1) / np.maximum(np.linalg.norm(b, axis=1), 1e-30))))
+                count += a.size
+        if max(errors) == 0:
+            exact.append(f"{p}/{g}")
+        if max(errors) <= LIMIT:
+            matched.append(f"{p}/{g}")
+        rows.append([p, g, len(t)-1, float(t[-1]), residual, *errors, int(max(errors) <= LIMIT)])
+    summary = {"total": len(rows), "exact": len(exact), "passed": len(matched), "steps": sum(r[2] for r in rows),
+               "outside_tolerance": [f"{p}/{g}" for p, g in CASES if f"{p}/{g}" not in matched],
+               "largest_relative_l2": max(max(r[5:-1]) for r in rows), "profile_values": count,
+               "driver_sha256": records["driver"].item()}
+    header = "MW grid steps end_s max_residual " + " ".join("max_rel_L2_" + k for k in FIELDS) + " passed"
+    return summary, csv_text(header, rows)
+
+
+def collect_live(runs):
+    require(len(runs) == len(CASES), "Provide all fourteen seven-step runs")
+    pending = {}
     for path in runs:
-        (p, g), errors, residual = inspect(path, mode)
-        require(f"l2_{p}_{g}" not in traces, f"Repeated replay: {p}/{g}")
-        traces[f"l2_{p}_{g}"] = errors
-        traces[f"residual_{p}_{g}"] = np.asarray(residual)
-    result, csv = summarize(traces)
+        report = json.loads((path / "comparison.json").read_bytes())
+        key = report["power_MW"], report["grid"]
+        require(key in CASES and key not in pending and report["mode"] == "live QuaLiKiz"
+                and report["integrated_steps"] == 7 and report["transport_inputs"] >= 8
+                and report["flux_file_sha256"] is None and report["boundary_file_sha256"] is None,
+                f"Expected a distinct fully coupled seven-step run at {path}")
+        pending[key] = path, report
+    drivers = {r["driver_sha256"] for _, r in pending.values()}
+    require(len(drivers) == 1 and None not in drivers, "Use the same live solver for all runs")
+    values = {k: [] for k in ("t_s", "grid_hashes", "residual", *FIELDS)}
+    for key in CASES:
+        path, r = pending[key]
+        values["grid_hashes"].append(r["input_grid_sha256"])
+        values["residual"].append(r["max_residual"])
+        with np.load(path / "states.npz", allow_pickle=False) as state:
+            require(state["t_s"][-1] == r["end_s"], "Wrong end time")
+            for k in ("t_s", *FIELDS):
+                values[k].append(state[k])
+    return {"driver": np.asarray(drivers.pop()), **{k: np.stack(v) for k, v in values.items()}}
+
+
+def collect(mode, runs, out):
+    if mode == "live":
+        traces = collect_live(runs)
+        result, csv = live_summary(traces)
+    else:
+        traces = {}
+        for path in runs:
+            (p, g), errors, residual = inspect(path, mode)
+            require(f"l2_{p}_{g}" not in traces, f"Repeated replay: {p}/{g}")
+            traces[f"l2_{p}_{g}"] = errors
+            traces[f"residual_{p}_{g}"] = np.asarray(residual)
+        result, csv = summarize(traces)
     require(not out.resolve().is_relative_to(ROOT / "coursework"), "Keep original records unchanged")
     out.mkdir(parents=True, exist_ok=False)
     with (out / f"{mode}.npz").open("xb") as stream:
@@ -95,15 +158,15 @@ def collect(mode, runs, out):
 
 def check(mode, directory=DEFAULT):
     with np.load(directory / f"{mode}.npz", allow_pickle=False) as traces:
-        result, csv = summarize(traces)
+        result, csv = live_summary(traces) if mode == "live" else summarize(traces)
     require((directory / f"{mode}.csv").read_text(encoding="utf-8") == csv, "Incorrect error summary")
     return result
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("mode", choices=("transport", "flux"))
-    parser.add_argument("runs", type=Path, nargs="*", help="One complete 80 s run directory per grid")
+    parser.add_argument("mode", choices=("transport", "flux", "live"))
+    parser.add_argument("runs", type=Path, nargs="*", help="One run per grid, 7 steps for live or 80 s otherwise")
     parser.add_argument("--output", type=Path, help="New directory, used only when collecting fresh runs")
     args = parser.parse_args()
     if args.runs:

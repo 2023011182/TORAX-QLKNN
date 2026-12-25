@@ -6,6 +6,7 @@ from pathlib import Path
 import re
 import sys
 from tempfile import TemporaryDirectory
+from types import SimpleNamespace
 import unittest
 from urllib.parse import unquote
 from xml.etree import ElementTree
@@ -18,6 +19,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 sys.path.insert(0, str(ROOT / "examples"))
 
 import iter_rampup
+import live_segments
 
 import audit_experiment as audit
 import build_qualikiz
@@ -30,6 +32,7 @@ import replay_reference
 from saved_flux import SavedFlux
 from recorded_transport import RecordedTransport
 import check_standalone
+import check_conversion
 import check_supplement
 import check_development
 import check_figures
@@ -336,10 +339,93 @@ class Release(unittest.TestCase):
         self.assertAlmostEqual(result["fixed_predictions"]["independent"]["point_gain_percent"], 1.263907, places=6)
         self.assertAlmostEqual(result["gain_change_percentage_points"], 5.787607e-5, places=10)
 
+    def test_spectral_conversion_isolated_from_rollout(self):
+        report = check_conversion.check()
+        self.assertEqual(report["passed_frames"], 287)
+        self.assertEqual(report["passed_values"], 29848)
+        self.assertEqual(max(x["max_abs"] for x in report["fields"].values()), 0.)
+        with TemporaryDirectory() as td:
+            with np.load(check_conversion.DEFAULT, allow_pickle=False) as handle:
+                content = dict(handle)
+            content["values"][3, 22, 1, 9] += 0.1
+            bad = Path(td) / "changed.npz"
+            np.savez_compressed(bad, **content)
+            result = check_conversion.check(bad)
+            self.assertEqual(result["passed_frames"], 286)
+            self.assertEqual(result["passed_values"], 29847)
+            case = result["fields"]["chi_e_m2s"]
+            self.assertEqual((case["power_MW"], case["time_s"], case["face"]), (20, 44, 9))
+
+    def test_isolated_spectrum_lifetimes(self):
+        seen = []
+
+        class Stub:
+            def __init__(self, cores):
+                self.cores = cores
+                self.closed = False
+                seen.append(self)
+
+            def evaluate(self, plan, maxruns):
+                self.output, self.elapsed, self.count, self.mode = b"", 0., 1, maxruns
+                if plan is None:
+                    raise ArithmeticError()
+                return plan
+
+            def close(self):
+                self.closed = True
+
+        worker = live_segments.IndependentSpectra(Stub, 2)
+        for val in (72, 64):
+            self.assertEqual(worker.evaluate(val), val)
+        with self.assertRaises(ArithmeticError):
+            worker.evaluate(None)
+        with self.assertRaisesRegex(ValueError, "full contour"):
+            worker.evaluate(54, maxruns=2)
+        self.assertEqual((worker.count, len(seen)), (2, 3))
+        self.assertTrue(all(w.closed and w.cores == 2 for w in seen))
+
+    def test_live_solver_restart_validation(self):
+        with TemporaryDirectory() as tmp:
+            root = Path(tmp).resolve()
+            times = np.array([0., 0.1, 0.3, 0.4])
+            metadata = {"power_MW": 20, "grid": "coarse", "driver_sha256": "test"}
+            live_segments.write(root / "run.json", metadata)
+            states = [tuple(np.full(size, t) for size in [25, 25, 25, 25, 26]) for t in times]
+            target = root / "target.npz"
+            np.savez(target, **dict(zip(live_segments.FIELDS, map(np.stack, zip(*states)))))
+            start, folders, parent = live_segments.chain(root, metadata, times)
+            self.assertEqual((start, folders), (0, []))
+            for i, j in [(0, 1), (1, 3)]:
+                block = states[i + int(i>0):j+1]
+                parent = live_segments.save(root, i, j, times, block, (SimpleNamespace(t=times[j]),),
+                                            {}, 1e-12, parent)
+            self.assertEqual(live_segments.chain(root, metadata, times)[0], 3)
+            report = live_segments.compare(root, target, times, metadata)
+            self.assertEqual((report["integrated_steps"], report["blocks"]), (3, 2))
+            self.assertEqual(max(report["max_relative_l2"].values()), 0.)
+            with self.assertRaisesRegex(ValueError, "original power"):
+                live_segments.chain(root, dict(metadata, power_MW=22), times)
+            (root / "block_000001/state.pkl").write_bytes(b"changed")
+            with self.assertRaisesRegex(ValueError, "Checkpoint mismatch"):
+                live_segments.chain(root, metadata, times)
+
     def test_integrated_reference_errors(self):
         report = check_replays.check("transport")
         self.assertEqual((report["passed"], report["steps"]), (14, 70881))
         self.assertLess(report["largest_relative_l2"], check_replays.LIMIT)
+        flux = check_replays.check("flux")
+        self.assertEqual((flux["passed"], flux["steps"]), (9, 70881))
+        self.assertEqual(flux["outside_tolerance"],
+                         ["19/coarse", "20/fine", "22/coarse", "22/fine", "23/coarse"])
+        self.assertEqual(flux["worst_case"], [20, "fine", "n_e_m3"])
+        self.assertAlmostEqual(flux["largest_relative_l2"], 0.02651500564, places=9)
+        live = check_replays.check("live")
+        self.assertEqual((live["steps"], live["profile_values"]), (98, 14112))
+        self.assertEqual((live["exact"], live["passed"]), (13, 13))
+        self.assertEqual(live["outside_tolerance"], ["17/fine"])
+        self.assertAlmostEqual(live["largest_relative_l2"], 2.2820785535e-5, places=13)
+        self.assertEqual(live["driver_sha256"],
+                         audit.data(ROOT / "provenance/reproduction.json")["build"]["binaries"]["qlk_repeat"])
         times = np.arange(3.)
         self.assertIsNone(check_replays.first_exceedance(times, np.full(3, check_replays.LIMIT)))
         self.assertEqual(check_replays.first_exceedance(times, np.array([0., 1e-6, 1e-14])), 1.)
@@ -380,6 +466,14 @@ class Release(unittest.TestCase):
         self.assertAlmostEqual(frozen["point_relative_gain_percent"], 1.263849, places=6)
         self.assertAlmostEqual(fresh["point_relative_gain_percent"], 1.263849, places=6)
         self.assertEqual(checks["development"]["validation_fields"], 54)
+        live = checks["live_restart"]
+        self.assertEqual(live["identical_profile_values"], 1008)
+        self.assertEqual(live["max_relative_l2_vs_archive"], 0.)
+        worker = live["worker_control"]
+        self.assertEqual(worker["binary_input_files"], 53)
+        self.assertEqual(worker["exact_control"], {"full": True, "restart": False})
+        self.assertGreater(worker["relative_l2_at_step_5"]["T_i_keV"], 1e-7)
+        self.assertEqual(worker["max_abs_vs_full"], {"fresh": [0.]*3, "restart": [0.]*3})
         repeat = checks["training_repeat"]
         self.assertTrue(repeat["cpu_vs_cpu"]["matched"])
         self.assertEqual(repeat["cpu_vs_cpu"]["equal_parameters"], 42)
