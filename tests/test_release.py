@@ -3,9 +3,11 @@ import csv
 import io
 import json
 from pathlib import Path
+import re
 import sys
 from tempfile import TemporaryDirectory
 import unittest
+from urllib.parse import unquote
 from xml.etree import ElementTree
 from unittest.mock import patch
 
@@ -13,6 +15,9 @@ import numpy as np
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
+sys.path.insert(0, str(ROOT / "examples"))
+
+import iter_rampup
 
 import audit_experiment as audit
 import build_qualikiz
@@ -20,17 +25,26 @@ import cpu_qlknn
 import prepare_training as train
 import rebuild_tables
 import render_feedback
+import report_run
 import replay_reference
 from saved_flux import SavedFlux
 from recorded_transport import RecordedTransport
+import check_standalone
 import check_supplement
 import check_development
 import check_figures
+import check_plot_data
 import check_receipts
+import check_replays
+import check_scans
+import prediction_bundle
+import check_training_repeat
 import boundary_flux
 import history17
 import check_flux_response
 import compare_run
+import compare_diagnostics
+import replay_development
 import setup_environment
 import verify
 
@@ -58,6 +72,21 @@ class Release(unittest.TestCase):
         self.assertNotIn("nvidia-", pins)
         self.assertNotIn("jax-cuda", pins)
         self.assertIn("jax[cuda12]", setup_environment.dependencies("cuda12")[0])
+
+    def test_initial_case_on_the_profile_grid(self):
+        case = iter_rampup.read_case()
+        self.assertEqual(case["time_step_calculator"]["t_final"], 80)
+        self.assertEqual(case["sources"]["generic_heat"]["P_total"], 20e6)
+        sample = ROOT / "examples/iter_rampup_cpu.npz"
+        with np.load(sample, allow_pickle=False) as handle:
+            data = dict(handle)
+        np.testing.assert_array_equal(data["time"], np.arange(0., 81., 2.))
+        self.assertEqual(data["chi_turb_i"].shape, (41, 26))
+        self.assertEqual(data["n_e"].shape, (41, 27))
+        self.assertEqual(iter_rampup.compare_profiles(data), 5494)
+        data["T_e"][8, 17] += 0.1
+        with self.assertRaises(AssertionError):
+            iter_rampup.compare_profiles(data)
 
     def test_figures_and_earlier_study(self):
         plots = ROOT / "figures"
@@ -179,6 +208,24 @@ class Release(unittest.TestCase):
         self.assertEqual(summary["models"], 8)
         self.assertEqual(summary["revised_17MW_frames_recomputed"], 36)
 
+    def test_standalone_spectrum(self):
+        cold = check_standalone.checks()
+        self.assertEqual((cold["input_channels"], cold["faces"], cold["active"]), (20, 26, 17))
+        self.assertEqual((cold["changed_channel"], cold["rho"]), ("efe_GB", 0.72))
+        self.assertAlmostEqual(cold["relative_percent"], 0.002931524474)
+
+    def test_original_history_rejects_unverified_files(self):
+        with TemporaryDirectory() as d:
+            home = Path(d)
+            out = home / "extracted"
+            (home / "check_68.json").write_bytes(b"{}")
+            (home / "interval_68.pkl").write_bytes(b"unverified")
+            with patch.object(history17.pickle, "loads") as decode:
+                with self.assertRaisesRegex(ValueError, "hashes differ"):
+                    history17.original(home, out)
+                decode.assert_not_called()
+                self.assertFalse(out.exists())
+
     def test_supplementary_17_grid(self):
         blocks = history17.schedule()
         self.assertEqual((len(blocks), sum(len(t) for _, t in blocks)), (41, 1628))
@@ -221,6 +268,9 @@ class Release(unittest.TestCase):
     def test_earlier_fit_and_preliminary_status(self):
         edition = check_development.check()
         self.assertEqual(edition["checked_files"], 63)
+        self.assertEqual(edition["nonlinear"]["iterations"], 233)
+        self.assertEqual(edition["nonlinear"]["snapshots"], 34)
+        self.assertEqual(edition["nonlinear"]["last_below_threshold"], 10)
         self.assertEqual(edition["selection"]["step"], 975)
         self.assertEqual(edition["preliminary_reference_status"], "incomplete_quality_not_accepted")
 
@@ -233,6 +283,95 @@ class Release(unittest.TestCase):
         self.assertFalse(report["differences"])
         self.assertEqual(sum(line[3] < 80 for line in rows), 4)
 
+    def test_auxiliary_diagnostics(self):
+        report = compare_diagnostics.compare(self.ex)
+        self.assertTrue(report["matched"])
+        self.assertEqual(report["groups"]["gradient_windows"]["common"], 351)
+        self.assertEqual(report["groups"]["profiles"]["common"], 264)
+        self.assertEqual(report["groups"]["horizon_arrays"]["checked"], 64)
+        mismatch = compare_diagnostics.compare_rows({"a": [0.1, 0.2]}, {"a": [0.1, 0.8], "b": []})
+        self.assertFalse(mismatch["matched"])
+        self.assertEqual(mismatch["different"], ["a"])
+        self.assertEqual(mismatch["only_in_original"], ["b"])
+
+    def test_preliminary_inputs_are_isolated(self):
+        result = replay_development.calibration(replay_development.FIRST)
+        self.assertEqual(result["jacobian_shape"], [100, 100])
+        self.assertFalse(result["anderson_success"])
+        with TemporaryDirectory() as tmp:
+            run = Path(tmp).resolve() / "earlier"
+            replay_development.prepare(run)
+            self.assertTrue((run / "data/point_val.npz").is_file())
+            self.assertFalse((run / "data/point_test.npz").exists())
+            self.assertFalse((run / "weights/B.pkl").exists())
+            cfg = json.loads((run / "configs/baseline.json").read_bytes())
+            self.assertEqual(Path(cfg["geometry"]["geometry_directory"]), run / "vendor")
+
+    def test_paired_snapshot_comparison(self):
+        left = check_training_repeat.collect(self.src)
+        right = json.loads(json.dumps(left))
+        rerun = check_training_repeat.compare(left, right)
+        self.assertTrue(rerun["matched"])
+        self.assertEqual(rerun["equal_parameters"], 42)
+        right["candidates"]["random_multi/20"]["parameters"] = "0" * 64
+        right["candidates"]["point_single/40"]["score"] += 1e-10
+        changed = check_training_repeat.compare(left, right)
+        self.assertFalse(changed["matched"])
+        self.assertEqual(changed["differences"]["parameters"], ["random_multi/20"])
+        self.assertEqual(changed["differences"]["validation"], ["point_single/40"])
+        del right["candidates"]["point_single/0"]
+        with self.assertRaisesRegex(ValueError, "42 candidates"):
+            check_training_repeat.compare(left, right)
+
+    def test_independent_flux_inputs_and_errors(self):
+        result = check_scans.check(self.grid)
+        self.assertEqual(result["inputs"]["identical_sha256"], 287)
+        self.assertEqual(result["inputs"]["different_MW_s"], [])
+        stats = result["spectra"]
+        self.assertEqual((stats["scans"], stats["exact"], stats["close"]), (287, 222, 224))
+        self.assertEqual(stats["historical_identical_count"], 282)
+        self.assertEqual(len(stats["relative_l2_above_1e_minus_4"]), 12)
+        self.assertAlmostEqual(stats["max_difference_from_original_exception_maxima"], 1e-6)
+        self.assertAlmostEqual(result["fixed_predictions"]["published"]["point_gain_percent"], 1.263849, places=6)
+        self.assertAlmostEqual(result["fixed_predictions"]["independent"]["point_gain_percent"], 1.263907, places=6)
+        self.assertAlmostEqual(result["gain_change_percentage_points"], 5.787607e-5, places=10)
+
+    def test_integrated_reference_errors(self):
+        report = check_replays.check("transport")
+        self.assertEqual((report["passed"], report["steps"]), (14, 70881))
+        self.assertLess(report["largest_relative_l2"], check_replays.LIMIT)
+        times = np.arange(3.)
+        self.assertIsNone(check_replays.first_exceedance(times, np.full(3, check_replays.LIMIT)))
+        self.assertEqual(check_replays.first_exceedance(times, np.array([0., 1e-6, 1e-14])), 1.)
+
+    def test_check_file_list(self):
+        with TemporaryDirectory() as tmp:
+            dest = Path(tmp)
+            example = dest / "fields.csv"
+            example.write_bytes(b"example\n")
+            checksum = verify.digest(example)
+            listed = f"{checksum}  fields.csv\n"
+            f = dest / "inventory"
+            f.write_text(listed, encoding="ascii")
+            values, size = verify.verify_entries(dest, f)
+            self.assertEqual((values, size), ({"fields.csv": checksum}, 8))
+            for lines in (listed + listed, listed.replace("fields.csv", "../fields.csv")):
+                f.write_text(lines, encoding="ascii")
+                with self.assertRaisesRegex(ValueError, "Unsafe or repeated"):
+                    verify.verify_entries(dest, f)
+            f.write_text(listed, encoding="ascii")
+            example.write_bytes(b"changed\n")
+            with self.assertRaisesRegex(ValueError, "SHA-256 mismatch"):
+                verify.verify_entries(dest, f)
+
+    def test_cpu_predictions(self):
+        for name, complete in (("frozen", 20), ("retrain", 18)):
+            location = verify.ROOT / "provenance/cpu" / name
+            stats = prediction_bundle.check(location, self.grid)
+            self.assertEqual(stats["primary_completed"], complete)
+            self.assertEqual(sum(x == 80 for x in stats["primary_valid_until_s"].values()), complete)
+            self.assertEqual(stats["point_outputs"]["n_values"], 256000)
+
     def test_cpu_reports(self):
         checks = check_receipts.check(self.grid)
         fresh, frozen = (checks[k]["fixed"] for k in ("retrain", "frozen"))
@@ -240,12 +379,76 @@ class Release(unittest.TestCase):
         self.assertEqual(fresh["matching_cases"], 15)
         self.assertAlmostEqual(frozen["point_relative_gain_percent"], 1.263849, places=6)
         self.assertAlmostEqual(fresh["point_relative_gain_percent"], 1.263849, places=6)
+        self.assertEqual(checks["development"]["validation_fields"], 54)
+        repeat = checks["training_repeat"]
+        self.assertTrue(repeat["cpu_vs_cpu"]["matched"])
+        self.assertEqual(repeat["cpu_vs_cpu"]["equal_parameters"], 42)
+        self.assertEqual(repeat["cpu_vs_cpu"]["equal_selections"], 8)
+        self.assertEqual(repeat["original_vs_cpu"]["equal_parameters"], 4)
+        for name in ("frozen", "retrain"):
+            tables = checks[name]["printed_tables"]
+            self.assertEqual(tables["frames"], 960)
+            self.assertEqual(tables["different_except_timing"], 0 if name == "frozen" else 68)
+            self.assertEqual(tables["by_table"]["feedback_20s"]["changed_cells"], 0)
+            d = checks["additional_diagnostics"][name]
+            self.assertEqual(d["gradient_windows"]["out_of_tolerance"], 2)
+            self.assertEqual(d["horizon_arrays"]["compared"], 64)
+
+    def test_new_run_tables_separate_timings(self):
+        tables = {p.stem: p.read_text(encoding="utf-8-sig") for p in (ROOT / "results/paper").glob("*.csv")}
+        totals, changes = report_run.compare_cells(tables)
+        self.assertFalse(changes)
+        self.assertEqual(sum(v["rows"] for v in totals.values()), 55)
+        rows = list(csv.reader(io.StringIO(tables["test_16_by_power"])))
+        rows[1][-1] = "10.22"
+        rows[2][3] = "4.2050"
+        tables["test_16_by_power"] = rebuild_tables.csv_text(" ".join(rows[0]), rows[1:])
+        counts, changes = report_run.compare_cells(tables)
+        self.assertEqual(counts["test_16_by_power"]["changed_cells"], 1)
+        self.assertEqual([c[-1] for c in changes], ["timing", "result"])
+
+    def test_new_run_plot_limits(self):
+        old = [-1., 0., 1.]
+        self.assertEqual(render_feedback.limits([0., 0.1], old), old)
+        for values in ([-4., 0.01], [1.2, 5.2], [-11., -4.]):
+            ticks = render_feedback.limits(values, old)
+            self.assertLessEqual(ticks[0], min(values))
+            self.assertGreaterEqual(ticks[-1], max(values))
+            self.assertIn(0., ticks)
+
+    def test_guide_links(self):
+        guides = [ROOT / "README.md", ROOT / "REPRODUCING.md", *sorted((ROOT / "legacy").glob("*/README.md"))]
+        self.assertEqual(len(guides), 4)
+        for page in guides:
+            body = page.read_text(encoding="utf-8")
+            for link in re.findall(r"\]\((?!https?://)([^)\n]+)\)", body):
+                target, _, anchor = unquote(link).partition("#")
+                file = (page.parent / target if target else page).resolve()
+                self.assertTrue(file.is_relative_to(ROOT) and file.exists(), f"{page.name}: missing {link}")
+                if anchor:
+                    self.assertIn(f'id="{anchor}"', file.read_text(encoding="utf-8"))
 
     def test_plot_sources_and_labels(self):
         report = check_figures.check(self.grid)
         self.assertEqual(report["common_scans"], {"ITG": 79, "TEM": 18, "ETG": 76})
         self.assertEqual(len(report["vector_source_hashes_verified"]), 9)
         self.assertEqual(report["languages"], ["en", "zh"])
+        for lang in ("en", "zh"):
+            series = [v for k, v in report["plotted_curves"].items() if k.startswith(lang + "/")]
+            self.assertEqual(sum(v["series"] for v in series), 218)
+            self.assertEqual(sum(v["source_points"] for v in series), 8345)
+            self.assertEqual(sum(v["simplified_paths"] for v in series), 7)
+            self.assertEqual(sum(v["medians"] for v in series), 6)
+
+    def test_plot_check_rejects_changed_vertex(self):
+        text = (ROOT / "figures/en/05_profiles_21MW.tex").read_text(encoding="utf-8")
+        altered = text.replace("(44.02,289.422)", "(44.02,291.422)", 1)
+        self.assertNotEqual(text, altered)
+        panels = check_plot_data.source_curves(self.grid)[5]
+        with self.assertRaisesRegex(ValueError, "Figure 5 panel 1"):
+            check_plot_data.compare_figure(5, altered, panels)
+        unsimplified = np.array([[0., 0.], [1., 1.], [2., 0.]])
+        self.assertAlmostEqual(check_plot_data.difference(unsimplified, unsimplified[[0, 2]], True), 1.)
 
     def test_all_point_predictions(self):
         rows, worst = cpu_qlknn.run(self.src)

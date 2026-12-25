@@ -12,6 +12,9 @@ import boundary_flux
 import check_development
 import check_figures
 import check_receipts
+import check_replays
+import check_scans
+import check_standalone
 import check_supplement
 import cpu_qlknn
 import rebuild_tables
@@ -51,10 +54,13 @@ def reproduce(out):
     extra = {
         "manuscript_galleries": check_figures.check(grid),
         "cpu_evaluation_receipts": check_receipts.check(grid),
+        "independent_flux": check_scans.check(grid),
+        "transport_error_history": check_replays.check("transport"),
         "reference": {
             "spatial_frame_comparisons": check_supplement.spatial_masks(),
             "refinement": check_supplement.refinements(),
             "flux_checks": check_supplement.flux_comparisons(),
+            "standalone_17MW": check_standalone.checks(),
             "additional_22MW_spectra": boundary_flux.compare_check(),
             "history": check_supplement.history(),
         },

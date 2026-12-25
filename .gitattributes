@@ -11,6 +11,7 @@ inputs/qlknn10d/README.txt -text diff whitespace=cr-at-eol,-blank-at-eol
 *.npz binary
 *.npy binary
 *.nc binary
+provenance/standalone17/** -text -whitespace
 provenance/TORAX-LICENSE -text diff -whitespace
 provenance/QLKNN-develop-LICENSE -text diff -whitespace
 # Archives keep byte-for-byte equivalence with the SHA-256 evidence.

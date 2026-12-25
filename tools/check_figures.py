@@ -5,6 +5,7 @@ import re
 import numpy as np
 
 from audit_experiment import POWERS, audit_grid, data
+import check_plot_data
 from compare_run import FIXED, extended
 from prepare_training import EXP, SOURCE
 from verify import ROOT, digest, require
@@ -84,7 +85,8 @@ def check(grid):
     en, zh = (check_language(PLOTS / lang, bars, gains, scans) for lang in ("en", "zh"))
     require(en == zh and len(set(en.values())) == 9, "Language editions use different sources")
     return {"languages": ["en", "zh"], "numerical_labels_per_language": 29,
-            "schematics": [1, 2], "data_checks": [3, 7, 10], "vector_source_hashes_verified": en,
+            "schematics": [1, 2], "label_and_position_checks": [3, 7, 10], "vector_source_hashes_verified": en,
+            "plotted_curves": check_plot_data.check(grid),
             "common_scans": {ch: n for ch, n, _ in scans}}
 
 

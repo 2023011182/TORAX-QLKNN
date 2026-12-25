@@ -30,10 +30,33 @@ def read_case():
     return case
 
 
+FIELDS = ("T_i", "T_e", "n_e", "psi", "chi_turb_i")
+COORDS = ("time", "rho_norm", "rho_face_norm")
+
+
+def compare_profiles(actual):
+    """Compare total transport on the faces and all four fields on the saved grid."""
+    import numpy as np
+
+    if set(actual) != set(COORDS + FIELDS):
+        raise ValueError("Expected the time, two radial coordinates and five profile arrays")
+    with np.load(HERE / "iter_rampup_cpu.npz", allow_pickle=False) as benchmark:
+        for key in COORDS:
+            np.testing.assert_allclose(actual[key], benchmark[key], atol=1e-14, rtol=0)
+        for key in FIELDS:
+            np.testing.assert_equal(actual[key].shape, benchmark[key].shape)
+            np.testing.assert_allclose(actual[key], benchmark[key], rtol=1e-7, atol=1e-9,
+                                       equal_nan=False, err_msg=key)
+    return sum(actual[k].size for k in FIELDS)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, help="Simulate and save profiles to a new directory")
+    parser.add_argument("--check", action="store_true", help="Compare the saved profiles to the Linux CPU run")
     options = parser.parse_args()
+    if options.check and options.output is None:
+        parser.error("--check requires --output DIR")
     data = read_case()
     import torax
 
@@ -48,6 +71,8 @@ def main():
     import xarray as xr
 
     dest = options.output.resolve()
+    if dest.is_relative_to(ROOT / "coursework"):
+        raise ValueError("Choose a new directory outside the archive")
     dest.mkdir(parents=True, exist_ok=False)
     history = torax.run_simulation(config, progress_bar=False, log_timestep_info=False)
     if history.sim_error != torax.SimError.NO_ERROR:
@@ -57,7 +82,7 @@ def main():
     if not (len(times) > 1 and np.isclose(times[0], 0) and np.isclose(times[-1], 80)
             and np.all(np.diff(times) > 0)):
         raise ValueError("Incomplete simulation or non-increasing time")
-    required = {"T_i", "T_e", "n_e", "psi", "chi_turb_i"}
+    required = set(FIELDS)
     for node in tree.subtree:
         for key in set(node.data_vars).intersection(required):
             if not np.isfinite(node[key].values).all():
@@ -79,6 +104,11 @@ def main():
         for node in tree.subtree:
             for key in node.data_vars:
                 np.testing.assert_array_equal(saved[node.path][key].values, node[key].values, err_msg=key)
+        if options.check:
+            current = {k: saved.coords[k].values for k in COORDS}
+            current.update({k: saved["profiles"][k].values for k in FIELDS})
+            n = compare_profiles(current)
+            print(f"Matched {n:,} Linux CPU profile values over {len(times)} frames")
     print(f"Wrote {len(times)} times to {target}")
 
 

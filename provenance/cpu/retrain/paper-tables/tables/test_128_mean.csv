@@ -1,0 +1,9 @@
+path,completed,ti_kev,te_kev,ne_1e19_m3,score
+Pretrained,3/3,0.62059,0.62129,0.24418,0.219134
+Pretrained + pointwise,3/3,0.33992,0.55145,0.15943,0.074877
+Pretrained + single-step,3/3,0.55433,0.52181,0.26922,0.177962
+Pretrained + multi-step,3/3,0.55276,0.52553,0.26666,0.177024
+Pretrained + pointwise + single-step,3/3,0.29179,0.45478,0.17682,0.056725
+Pretrained + pointwise + multi-step,3/3,0.29034,0.45001,0.17507,0.056008
+Random + single-step,3/3,0.51263,7.75507,1.36875,3.132847
+Random + multi-step,3/3,0.50411,6.74380,1.29459,2.443283

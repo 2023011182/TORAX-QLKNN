@@ -68,6 +68,16 @@ def check_source(plan, spec, mw, keep):
     return maximum
 
 
+def compare_spectrum(row, flux, target):
+    """Use the same channel-wise statistics for live and saved spectra."""
+    row["exact"] = bool(np.array_equal(flux, target))
+    row["close"] = bool(np.allclose(flux, target, rtol=1e-7, atol=1e-9))
+    for name, a, b in zip(CHANNELS, flux, target):
+        row[name + "_max_abs"] = float(np.max(np.abs(a-b)))
+        row[name + "_relative_l2"] = float(np.linalg.norm(a-b) / max(1e-30, np.linalg.norm(b)))
+    return row
+
+
 def execute_case(mw, times, out, build, worker):
     record = DELIVERY / f"{mw}MW"
     src = record / "torax_states_2s.pkl"
@@ -75,7 +85,7 @@ def execute_case(mw, times, out, build, worker):
         data = pickle.load(f)
     require(data["complete"] and data["verified"] and data["power_MW"] == mw, f"Wrong states: {mw}")
     require(data["metadata"]["config_sha256"] == digest(record / "configuration.json"), "Config mismatch")
-    scans, report, values = [], [], []
+    scans, full_inputs, report, values = [], [], [], []
     with np.load(record / "reference_2s.npz", allow_pickle=False) as states, \
          np.load(record / "physical_fluxes.npz", allow_pickle=False) as saved:
         np.testing.assert_array_equal(states["t_s"], np.arange(0., 81., 2.))
@@ -95,6 +105,9 @@ def execute_case(mw, times, out, build, worker):
             np.testing.assert_array_equal(raw["rho"][keep], saved["rho_face"])
             spec = int(ids[i])
             checked_delta = check_source(plan, spec, mw, keep)
+            full_inputs.append({name: np.asarray(profile).copy() for name, profile in raw.items()})
+            require(len(raw) == 20 and all(v.shape == (26,) and np.isfinite(v).all()
+                                           for v in full_inputs[-1].values()), "Invalid full scan")
             for name, profile in raw.items():
                 raw[name] = np.asarray(profile)[keep].copy()
                 require(raw[name].shape == (17,) and np.isfinite(raw[name]).all(), f"Invalid scan: {name}")
@@ -109,16 +122,14 @@ def execute_case(mw, times, out, build, worker):
                 values.append(flux)
                 print(f"{mw} MW, {sec} s: finished spectrum {spec}", flush=True)
             report.append(row)
+    packed = {k: np.stack([x[k] for x in full_inputs]) for k in full_inputs[0]}
+    np.savez_compressed(out / f"inputs_{mw}MW.npz", t_s=times, spectrum_id=ids, **packed)
     arrays = {k: np.stack([x[k] for x in scans]) for k in scans[0]}
     if worker is not None:
         generated = np.stack(values)
         arrays["flux_GB"] = generated
         for row, flux, target in zip(report, generated, targets):
-            row["exact"] = bool(np.array_equal(flux, target))
-            row["close"] = bool(np.allclose(flux, target, rtol=1e-7, atol=1e-9))
-            for name, a, b in zip(CHANNELS, flux, target):
-                row[name + "_max_abs"] = float(np.max(np.abs(a-b)))
-                row[name + "_relative_l2"] = float(np.linalg.norm(a-b) / max(1e-30, np.linalg.norm(b)))
+            compare_spectrum(row, flux, target)
     np.savez_compressed(out / f"scans_{mw}MW.npz", t_s=times, spectrum_id=ids, **arrays)
     return report
 
@@ -142,6 +153,10 @@ def main(args):
         args.recorded_transport, args.recorded_flux, args.use_archived = not args.run, False, False
         conf = prepare_driver(Path(tmp), args, DELIVERY / f"{args.power}MW")
         import advance_series as engine
+        if args.run:
+            driver_digest = digest(Path(tmp) / "qlk_reference/src/qlk_repeat")
+            build_record = json.loads((args.build / "build.json").read_bytes())
+            require(driver_digest == build_record["binaries"]["qlk_repeat"], "Wrong MPI driver")
         build = get_plan_builder(engine, conf)
         worker = engine.Worker(args.cores) if args.run else None
         try:
@@ -166,6 +181,8 @@ def main(args):
                "direct_scan_input_comparisons": len(checked), "max_input_difference": max(checked, default=None),
                "live": args.run}
     if args.run:
+        summary.update({"driver_sha256": driver_digest, "compiler": build_record["compiler"],
+                        "flags": build_record["flags"], "mpi_ranks": args.cores})
         summary.update({"exact": sum(r["exact"] for r in report),
                         "close": sum(r["close"] for r in report),
                         "max_relative_l2": {k: max(r[k+"_relative_l2"] for r in report) for k in CHANNELS}})

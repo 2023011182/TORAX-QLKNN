@@ -82,7 +82,7 @@ def probe(cores, build):
                                "max_abs_delta": float(np.max(np.abs(value - truth)))}
                 np.testing.assert_allclose(value, truth, atol=1e-9, rtol=1e-7, err_msg=key)
     print(json.dumps(report, indent=2))
-    print("OK  Standalone QuaLiKiz scan, 17 radial faces. No time integration.")
+    print("OK  QuaLiKiz scan with the repeated-call driver, 17 radial faces. No time integration.")
 
 
 if __name__ == "__main__":

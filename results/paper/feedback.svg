@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="524" viewBox="0 0 1280 524" role="img" aria-labelledby="title desc">
 <title id="title">Effect of one state feedback on the 80-second rollout</title>
-<desc id="desc">For the pointwise-tuned networks the multi-step gain is concentrated in the first twenty seconds. The two panels use different scales.</desc>
+<desc id="desc">Paired score differences at three test powers. Positive values favor multi-step training. Each panel uses its own scale.</desc>
 <rect width="1280" height="524" fill="#fff"/>
 <g font-family="Arial, Helvetica, Liberation Sans, sans-serif">
 <text x="38.00" y="45.00" text-anchor="start" font-size="32" font-weight="700" fill="#112d40">When does multi-step training help?</text>
@@ -125,5 +125,5 @@
 <path d="M1197.48,257.80 l5,9 h-10 Z" stroke="#6446a0" stroke-width="2.4" fill="white"/>
 <path d="M1237.00,391.46 l5,9 h-10 Z" stroke="#6446a0" stroke-width="2.4" fill="white"/>
 <text x="950.50" y="476.00" text-anchor="middle" font-size="18" font-weight="400" fill="#435f73">Simulation time (s)</text>
-<text x="640.00" y="510.00" text-anchor="middle" font-size="17" font-weight="400" fill="#435f73">Positive values favor multi-step training. The right panel uses an expanded vertical scale.</text>
+<text x="640.00" y="510.00" text-anchor="middle" font-size="17" font-weight="400" fill="#435f73">Positive values favor multi-step training. Each panel uses its own vertical scale.</text>
 </g></svg>

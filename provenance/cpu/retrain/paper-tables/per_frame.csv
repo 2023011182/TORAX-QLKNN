@@ -1,0 +1,961 @@
+power_mw,path,time_s,score
+17,Pretrained,2,1.02954609745522
+17,Pretrained,4,0.657713505773533
+17,Pretrained,6,0.52434340839125
+17,Pretrained,8,0.44047123873242
+17,Pretrained,10,0.369715445782542
+17,Pretrained,12,0.302180106707094
+17,Pretrained,14,0.30475481241515
+17,Pretrained,16,0.290774936232543
+17,Pretrained,18,0.272510110457882
+17,Pretrained,20,0.249853435839854
+17,Pretrained,22,0.221011792661291
+17,Pretrained,24,0.190158400958468
+17,Pretrained,26,0.170579043571275
+17,Pretrained,28,0.155446295657002
+17,Pretrained,30,0.142808948803993
+17,Pretrained,32,0.131033672737693
+17,Pretrained,34,0.120740993132881
+17,Pretrained,36,0.110822529473867
+17,Pretrained,38,0.0992990409693751
+17,Pretrained,40,0.0944595162028717
+17,Pretrained,42,0.0857711568717185
+17,Pretrained,44,0.0769435710865641
+17,Pretrained,46,0.0706610634384322
+17,Pretrained,48,0.0638021382497903
+17,Pretrained,50,0.0587063944349708
+17,Pretrained,52,0.0553103412123338
+17,Pretrained,54,0.0501664517619104
+17,Pretrained,56,0.0478958303427064
+17,Pretrained,58,0.046828253476944
+17,Pretrained,60,0.0446045913552338
+17,Pretrained,62,0.0457489878565087
+17,Pretrained,64,0.0481122596466761
+17,Pretrained,66,0.0491333371095516
+17,Pretrained,68,0.0515236968171491
+17,Pretrained,70,0.0548427509344469
+17,Pretrained,72,0.0594818861598981
+17,Pretrained,74,0.062631700393603
+17,Pretrained,76,0.0578013016219276
+17,Pretrained,78,0.0619079774943443
+17,Pretrained,80,0.0670034961346625
+17,Pretrained + pointwise,2,0.619581582602432
+17,Pretrained + pointwise,4,0.18782057766469
+17,Pretrained + pointwise,6,0.0969085440646837
+17,Pretrained + pointwise,8,0.0807146181781462
+17,Pretrained + pointwise,10,0.0867360695095086
+17,Pretrained + pointwise,12,0.0845605587759406
+17,Pretrained + pointwise,14,0.0816255683094794
+17,Pretrained + pointwise,16,0.0723079827408035
+17,Pretrained + pointwise,18,0.0673574719127867
+17,Pretrained + pointwise,20,0.0679364081850773
+17,Pretrained + pointwise,22,0.0679206684944983
+17,Pretrained + pointwise,24,0.0628197252578266
+17,Pretrained + pointwise,26,0.0601847607332997
+17,Pretrained + pointwise,28,0.0584302177132567
+17,Pretrained + pointwise,30,0.0559720971916286
+17,Pretrained + pointwise,32,0.0529136067557031
+17,Pretrained + pointwise,34,0.0504433019115849
+17,Pretrained + pointwise,36,0.0471308117112247
+17,Pretrained + pointwise,38,0.041853307149033
+17,Pretrained + pointwise,40,0.0420956839035908
+17,Pretrained + pointwise,42,0.0394519749342388
+17,Pretrained + pointwise,44,0.036417881314888
+17,Pretrained + pointwise,46,0.035895914894318
+17,Pretrained + pointwise,48,0.0341150857508123
+17,Pretrained + pointwise,50,0.0336948210117447
+17,Pretrained + pointwise,52,0.0343012954431564
+17,Pretrained + pointwise,54,0.0326752017280931
+17,Pretrained + pointwise,56,0.0330836613613717
+17,Pretrained + pointwise,58,0.0341234551427555
+17,Pretrained + pointwise,60,0.0333425908378316
+17,Pretrained + pointwise,62,0.0350018095821573
+17,Pretrained + pointwise,64,0.0370581019460421
+17,Pretrained + pointwise,66,0.0387348762384223
+17,Pretrained + pointwise,68,0.0403006109164981
+17,Pretrained + pointwise,70,0.0412211074818078
+17,Pretrained + pointwise,72,0.0431171301198764
+17,Pretrained + pointwise,74,0.0463215610314222
+17,Pretrained + pointwise,76,0.0470028232368796
+17,Pretrained + pointwise,78,0.0530547217386701
+17,Pretrained + pointwise,80,0.0549495057432398
+17,Pretrained + single-step,2,0.920441866798095
+17,Pretrained + single-step,4,0.560827805202269
+17,Pretrained + single-step,6,0.436553324645856
+17,Pretrained + single-step,8,0.359153185691097
+17,Pretrained + single-step,10,0.29234224595154
+17,Pretrained + single-step,12,0.252634990320804
+17,Pretrained + single-step,14,0.252735421565319
+17,Pretrained + single-step,16,0.237436166089009
+17,Pretrained + single-step,18,0.217717054628628
+17,Pretrained + single-step,20,0.197303104133475
+17,Pretrained + single-step,22,0.173572066043141
+17,Pretrained + single-step,24,0.14833382719882
+17,Pretrained + single-step,26,0.132620009399049
+17,Pretrained + single-step,28,0.119579568104164
+17,Pretrained + single-step,30,0.108524102093915
+17,Pretrained + single-step,32,0.0979823708706305
+17,Pretrained + single-step,34,0.0889522879550913
+17,Pretrained + single-step,36,0.0800137142258758
+17,Pretrained + single-step,38,0.0696754391934094
+17,Pretrained + single-step,40,0.0652019109347195
+17,Pretrained + single-step,42,0.0581536611556475
+17,Pretrained + single-step,44,0.0515331145713819
+17,Pretrained + single-step,46,0.0465118116199602
+17,Pretrained + single-step,48,0.0411233572671866
+17,Pretrained + single-step,50,0.0369225793460371
+17,Pretrained + single-step,52,0.0345748236360014
+17,Pretrained + single-step,54,0.0312608879265062
+17,Pretrained + single-step,56,0.0300485913246878
+17,Pretrained + single-step,58,0.0302083005503258
+17,Pretrained + single-step,60,0.0297004552689303
+17,Pretrained + single-step,62,0.0309260534936828
+17,Pretrained + single-step,64,0.034027706499744
+17,Pretrained + single-step,66,0.037309034274034
+17,Pretrained + single-step,68,0.0414586855338776
+17,Pretrained + single-step,70,0.0454297438214386
+17,Pretrained + single-step,72,0.050568735335044
+17,Pretrained + single-step,74,0.0554711774856635
+17,Pretrained + single-step,76,0.047909586245504
+17,Pretrained + single-step,78,0.0481842422462293
+17,Pretrained + single-step,80,0.0535015436986692
+17,Pretrained + multi-step,2,0.916011485239856
+17,Pretrained + multi-step,4,0.555854699664762
+17,Pretrained + multi-step,6,0.433203572438994
+17,Pretrained + multi-step,8,0.356356760812947
+17,Pretrained + multi-step,10,0.289323117603383
+17,Pretrained + multi-step,12,0.250193527991376
+17,Pretrained + multi-step,14,0.250678399776882
+17,Pretrained + multi-step,16,0.236014076847752
+17,Pretrained + multi-step,18,0.216506962472176
+17,Pretrained + multi-step,20,0.196293395472199
+17,Pretrained + multi-step,22,0.172726443782285
+17,Pretrained + multi-step,24,0.147638271993155
+17,Pretrained + multi-step,26,0.132067775575099
+17,Pretrained + multi-step,28,0.119227800412899
+17,Pretrained + multi-step,30,0.108313822163309
+17,Pretrained + multi-step,32,0.0978580734717713
+17,Pretrained + multi-step,34,0.0888850817274343
+17,Pretrained + multi-step,36,0.0800118410960389
+17,Pretrained + multi-step,38,0.0697086740134829
+17,Pretrained + multi-step,40,0.0652453579046487
+17,Pretrained + multi-step,42,0.0581932032569948
+17,Pretrained + multi-step,44,0.0515466330793629
+17,Pretrained + multi-step,46,0.0465166960363783
+17,Pretrained + multi-step,48,0.0411165963872208
+17,Pretrained + multi-step,50,0.03691480205774
+17,Pretrained + multi-step,52,0.0345574233242884
+17,Pretrained + multi-step,54,0.0312294373759706
+17,Pretrained + multi-step,56,0.0299990947122589
+17,Pretrained + multi-step,58,0.030134287586679
+17,Pretrained + multi-step,60,0.0295988092548122
+17,Pretrained + multi-step,62,0.0307950191776642
+17,Pretrained + multi-step,64,0.0338509952217392
+17,Pretrained + multi-step,66,0.0370844499242375
+17,Pretrained + multi-step,68,0.0411905684126583
+17,Pretrained + multi-step,70,0.045142920899261
+17,Pretrained + multi-step,72,0.0502963756353011
+17,Pretrained + multi-step,74,0.0551956820306785
+17,Pretrained + multi-step,76,0.0476833916556507
+17,Pretrained + multi-step,78,0.0478589674420572
+17,Pretrained + multi-step,80,0.0533259511285342
+17,Pretrained + pointwise + single-step,2,0.588865878825248
+17,Pretrained + pointwise + single-step,4,0.169489653571674
+17,Pretrained + pointwise + single-step,6,0.0837655746265439
+17,Pretrained + pointwise + single-step,8,0.069472102982086
+17,Pretrained + pointwise + single-step,10,0.0760253130389887
+17,Pretrained + pointwise + single-step,12,0.0742870016622069
+17,Pretrained + pointwise + single-step,14,0.070642420032562
+17,Pretrained + pointwise + single-step,16,0.0603404593337611
+17,Pretrained + pointwise + single-step,18,0.0550148641419484
+17,Pretrained + pointwise + single-step,20,0.0540241606364588
+17,Pretrained + pointwise + single-step,22,0.0530231808490345
+17,Pretrained + pointwise + single-step,24,0.0474861193803035
+17,Pretrained + pointwise + single-step,26,0.0442918114754169
+17,Pretrained + pointwise + single-step,28,0.0417746600171165
+17,Pretrained + pointwise + single-step,30,0.0391216877084374
+17,Pretrained + pointwise + single-step,32,0.0352292302227691
+17,Pretrained + pointwise + single-step,34,0.0315220460700482
+17,Pretrained + pointwise + single-step,36,0.0279723643247386
+17,Pretrained + pointwise + single-step,38,0.0236706392884775
+17,Pretrained + pointwise + single-step,40,0.0236958798556996
+17,Pretrained + pointwise + single-step,42,0.0215889751267965
+17,Pretrained + pointwise + single-step,44,0.0193767303272408
+17,Pretrained + pointwise + single-step,46,0.018353643076594
+17,Pretrained + pointwise + single-step,48,0.016792227376433
+17,Pretrained + pointwise + single-step,50,0.0161355720352575
+17,Pretrained + pointwise + single-step,52,0.0163794257764189
+17,Pretrained + pointwise + single-step,54,0.0154546722909657
+17,Pretrained + pointwise + single-step,56,0.0162240681392073
+17,Pretrained + pointwise + single-step,58,0.0175024123732953
+17,Pretrained + pointwise + single-step,60,0.0178569949335653
+17,Pretrained + pointwise + single-step,62,0.0194355797922651
+17,Pretrained + pointwise + single-step,64,0.0220570276720873
+17,Pretrained + pointwise + single-step,66,0.0248975996502332
+17,Pretrained + pointwise + single-step,68,0.027737282396464
+17,Pretrained + pointwise + single-step,70,0.0293974551929242
+17,Pretrained + pointwise + single-step,72,0.0327218781192562
+17,Pretrained + pointwise + single-step,74,0.0364857430004707
+17,Pretrained + pointwise + single-step,76,0.0318361422631913
+17,Pretrained + pointwise + single-step,78,0.0341901869920921
+17,Pretrained + pointwise + single-step,80,0.0367135112828075
+17,Pretrained + pointwise + multi-step,2,0.58400986098865
+17,Pretrained + pointwise + multi-step,4,0.164418414621026
+17,Pretrained + pointwise + multi-step,6,0.0801028088193313
+17,Pretrained + pointwise + multi-step,8,0.0663854618162381
+17,Pretrained + pointwise + multi-step,10,0.0732022506401231
+17,Pretrained + pointwise + multi-step,12,0.0721039446501145
+17,Pretrained + pointwise + multi-step,14,0.0691895304741005
+17,Pretrained + pointwise + multi-step,16,0.0596566548598309
+17,Pretrained + pointwise + multi-step,18,0.054666177348343
+17,Pretrained + pointwise + multi-step,20,0.0539297531589857
+17,Pretrained + pointwise + multi-step,22,0.0530177710295133
+17,Pretrained + pointwise + multi-step,24,0.0475227355525209
+17,Pretrained + pointwise + multi-step,26,0.044305607695486
+17,Pretrained + pointwise + multi-step,28,0.041817539570167
+17,Pretrained + pointwise + multi-step,30,0.0391720008049361
+17,Pretrained + pointwise + multi-step,32,0.0353048664026906
+17,Pretrained + pointwise + multi-step,34,0.0316028057818252
+17,Pretrained + pointwise + multi-step,36,0.0280595609542484
+17,Pretrained + pointwise + multi-step,38,0.0237438807611115
+17,Pretrained + pointwise + multi-step,40,0.0237829043713219
+17,Pretrained + pointwise + multi-step,42,0.0216746106501235
+17,Pretrained + pointwise + multi-step,44,0.019450627506195
+17,Pretrained + pointwise + multi-step,46,0.01842756042555
+17,Pretrained + pointwise + multi-step,48,0.0168609133557004
+17,Pretrained + pointwise + multi-step,50,0.0162113073482696
+17,Pretrained + pointwise + multi-step,52,0.0164787922537219
+17,Pretrained + pointwise + multi-step,54,0.0155343648094069
+17,Pretrained + pointwise + multi-step,56,0.0163343692786206
+17,Pretrained + pointwise + multi-step,58,0.0175828303232093
+17,Pretrained + pointwise + multi-step,60,0.0179290691065457
+17,Pretrained + pointwise + multi-step,62,0.0194588776477165
+17,Pretrained + pointwise + multi-step,64,0.0220948702398935
+17,Pretrained + pointwise + multi-step,66,0.0249328096511438
+17,Pretrained + pointwise + multi-step,68,0.0276644710153311
+17,Pretrained + pointwise + multi-step,70,0.0293636955367088
+17,Pretrained + pointwise + multi-step,72,0.0326955549695199
+17,Pretrained + pointwise + multi-step,74,0.0364525343789252
+17,Pretrained + pointwise + multi-step,76,0.0317670479829196
+17,Pretrained + pointwise + multi-step,78,0.0341403173692773
+17,Pretrained + pointwise + multi-step,80,0.0366836521442114
+17,Random + single-step,2,0.854056624014821
+17,Random + single-step,4,0.716115230240666
+17,Random + single-step,6,2.20711133744777
+17,Random + single-step,8,4.41491478955769
+17,Random + single-step,10,6.30125130810333
+17,Random + single-step,12,7.24350180939167
+17,Random + single-step,14,7.20305072306461
+17,Random + single-step,16,6.2722186100847
+17,Random + single-step,18,5.0697384578672
+17,Random + single-step,20,4.04758086145776
+17,Random + single-step,22,3.22689417815532
+17,Random + single-step,24,2.60785676116789
+17,Random + single-step,26,2.18086997824594
+17,Random + single-step,28,1.90075953867688
+17,Random + single-step,30,1.68000186042308
+17,Random + single-step,32,1.49329517843327
+17,Random + single-step,34,1.34078782659079
+17,Random + single-step,36,1.1640271586728
+17,Random + single-step,38,1.01645767213085
+17,Random + single-step,40,0.901505829827402
+17,Random + single-step,42,0.825653452834465
+17,Random + single-step,44,0.771313521161075
+17,Random + single-step,46,0.740710764161301
+17,Random + single-step,48,0.71755622211717
+17,Random + single-step,50,0.688736728325936
+17,Random + single-step,52,0.679746331020218
+17,Random + single-step,54,0.686492602526035
+17,Random + single-step,56,0.696596607148114
+17,Random + single-step,58,0.70122385408999
+17,Random + single-step,60,0.717201670162235
+17,Random + single-step,62,0.736703953452721
+17,Random + single-step,64,0.755426146664356
+17,Random + single-step,66,0.781977624287765
+17,Random + single-step,68,0.801657421240802
+17,Random + single-step,70,0.842420571066539
+17,Random + single-step,72,0.885718934904305
+17,Random + single-step,74,0.939164405019622
+17,Random + single-step,76,1.05139713246621
+17,Random + single-step,78,1.12172264255067
+17,Random + single-step,80,1.18374023952901
+17,Random + multi-step,2,0.853680960920599
+17,Random + multi-step,4,0.676182916510889
+17,Random + multi-step,6,1.92459761625209
+17,Random + multi-step,8,3.76299398560277
+17,Random + multi-step,10,5.18977005318155
+17,Random + multi-step,12,5.75671089291358
+17,Random + multi-step,14,5.5453291597865
+17,Random + multi-step,16,4.75704229292773
+17,Random + multi-step,18,3.68363333391344
+17,Random + multi-step,20,2.82491049994327
+17,Random + multi-step,22,2.18142496292683
+17,Random + multi-step,24,1.73171985385318
+17,Random + multi-step,26,1.45029987746541
+17,Random + multi-step,28,1.28254129092689
+17,Random + multi-step,30,1.15277601049944
+17,Random + multi-step,32,1.03881418788402
+17,Random + multi-step,34,0.942980935151674
+17,Random + multi-step,36,0.862212398428225
+17,Random + multi-step,38,0.776708759352887
+17,Random + multi-step,40,0.679655338353671
+17,Random + multi-step,42,0.617775272079961
+17,Random + multi-step,44,0.579259726577956
+17,Random + multi-step,46,0.563489043589166
+17,Random + multi-step,48,0.557707370525033
+17,Random + multi-step,50,0.553283040503024
+17,Random + multi-step,52,0.553691277933558
+17,Random + multi-step,54,0.567264446122099
+17,Random + multi-step,56,0.581819228882668
+17,Random + multi-step,58,0.595543409331524
+17,Random + multi-step,60,0.613335955285331
+17,Random + multi-step,62,0.634659821575065
+17,Random + multi-step,64,0.653963574332876
+17,Random + multi-step,66,0.680861085971316
+17,Random + multi-step,68,0.701055379751388
+17,Random + multi-step,70,0.740652254761519
+17,Random + multi-step,72,0.782426856934388
+17,Random + multi-step,74,0.83276642947889
+17,Random + multi-step,76,0.9370384618774
+17,Random + multi-step,78,0.999402014921801
+17,Random + multi-step,80,1.0568947822043
+21,Pretrained,2,1.21295203978477
+21,Pretrained,4,0.805349678331031
+21,Pretrained,6,0.666089209444769
+21,Pretrained,8,0.603133797474061
+21,Pretrained,10,0.530636281503287
+21,Pretrained,12,0.462827939906895
+21,Pretrained,14,0.391796686979978
+21,Pretrained,16,0.339421890441595
+21,Pretrained,18,0.32452092534135
+21,Pretrained,20,0.311828086692633
+21,Pretrained,22,0.295415077105924
+21,Pretrained,24,0.273586899018886
+21,Pretrained,26,0.244779886199984
+21,Pretrained,28,0.216999383646068
+21,Pretrained,30,0.19816292917561
+21,Pretrained,32,0.186271350077212
+21,Pretrained,34,0.171396746261833
+21,Pretrained,36,0.156712373769871
+21,Pretrained,38,0.143523775732618
+21,Pretrained,40,0.131974809099882
+21,Pretrained,42,0.124083396672282
+21,Pretrained,44,0.113446359338953
+21,Pretrained,46,0.105219908345997
+21,Pretrained,48,0.0950114313388395
+21,Pretrained,50,0.0846060656088457
+21,Pretrained,52,0.0795187261242756
+21,Pretrained,54,0.0727511370884366
+21,Pretrained,56,0.0673715679789248
+21,Pretrained,58,0.0625706347958319
+21,Pretrained,60,0.0583708958644301
+21,Pretrained,62,0.0566823870141019
+21,Pretrained,64,0.056190259456852
+21,Pretrained,66,0.0537712995897109
+21,Pretrained,68,0.0530775001132437
+21,Pretrained,70,0.0530137793182817
+21,Pretrained,72,0.0576989429996932
+21,Pretrained,74,0.0613437430916539
+21,Pretrained,76,0.0667529884908931
+21,Pretrained,78,0.0712312700725452
+21,Pretrained,80,0.0580758908010277
+21,Pretrained + pointwise,2,0.472958482575144
+21,Pretrained + pointwise,4,0.176733559724698
+21,Pretrained + pointwise,6,0.100097461493081
+21,Pretrained + pointwise,8,0.0922354038828246
+21,Pretrained + pointwise,10,0.0989346690311847
+21,Pretrained + pointwise,12,0.10976407796304
+21,Pretrained + pointwise,14,0.104464344959931
+21,Pretrained + pointwise,16,0.0918529955001285
+21,Pretrained + pointwise,18,0.0829107521393304
+21,Pretrained + pointwise,20,0.0815392786386184
+21,Pretrained + pointwise,22,0.0802529006425052
+21,Pretrained + pointwise,24,0.0784051841639053
+21,Pretrained + pointwise,26,0.0769886043613841
+21,Pretrained + pointwise,28,0.0716154652336852
+21,Pretrained + pointwise,30,0.0694947415249793
+21,Pretrained + pointwise,32,0.0706354406870874
+21,Pretrained + pointwise,34,0.0673874933919242
+21,Pretrained + pointwise,36,0.0627337033341561
+21,Pretrained + pointwise,38,0.0587851792976906
+21,Pretrained + pointwise,40,0.0568429207266442
+21,Pretrained + pointwise,42,0.0554128626517443
+21,Pretrained + pointwise,44,0.051110332246349
+21,Pretrained + pointwise,46,0.0489708371905438
+21,Pretrained + pointwise,48,0.0458504408801283
+21,Pretrained + pointwise,50,0.0419575379754293
+21,Pretrained + pointwise,52,0.0418955971717809
+21,Pretrained + pointwise,54,0.040350133594909
+21,Pretrained + pointwise,56,0.0392130263997132
+21,Pretrained + pointwise,58,0.0373967997898448
+21,Pretrained + pointwise,60,0.0365819334230961
+21,Pretrained + pointwise,62,0.0377778896998822
+21,Pretrained + pointwise,64,0.0391706169387464
+21,Pretrained + pointwise,66,0.0375253264678121
+21,Pretrained + pointwise,68,0.037271450689381
+21,Pretrained + pointwise,70,0.0364402668687604
+21,Pretrained + pointwise,72,0.0426559579038449
+21,Pretrained + pointwise,74,0.0458078268881139
+21,Pretrained + pointwise,76,0.0499161790094588
+21,Pretrained + pointwise,78,0.0519786086070585
+21,Pretrained + pointwise,80,0.0479279664151012
+21,Pretrained + single-step,2,1.09149364391855
+21,Pretrained + single-step,4,0.70418377105173
+21,Pretrained + single-step,6,0.572786749757627
+21,Pretrained + single-step,8,0.508090388274646
+21,Pretrained + single-step,10,0.437777635600695
+21,Pretrained + single-step,12,0.379884850919683
+21,Pretrained + single-step,14,0.313167567354611
+21,Pretrained + single-step,16,0.283466151673336
+21,Pretrained + single-step,18,0.271031023631632
+21,Pretrained + single-step,20,0.256209397736391
+21,Pretrained + single-step,22,0.23950084376655
+21,Pretrained + single-step,24,0.215119701928774
+21,Pretrained + single-step,26,0.190005860262664
+21,Pretrained + single-step,28,0.168913531522602
+21,Pretrained + single-step,30,0.153351223418894
+21,Pretrained + single-step,32,0.143594787973003
+21,Pretrained + single-step,34,0.131155631818111
+21,Pretrained + single-step,36,0.118575485727017
+21,Pretrained + single-step,38,0.107044317002763
+21,Pretrained + single-step,40,0.0967560160655663
+21,Pretrained + single-step,42,0.0898687516405163
+21,Pretrained + single-step,44,0.0807630031239155
+21,Pretrained + single-step,46,0.0733293038406944
+21,Pretrained + single-step,48,0.0644579548975112
+21,Pretrained + single-step,50,0.0566844010271169
+21,Pretrained + single-step,52,0.0531872081063327
+21,Pretrained + single-step,54,0.0481462948468982
+21,Pretrained + single-step,56,0.0437198673230324
+21,Pretrained + single-step,58,0.0407169263012846
+21,Pretrained + single-step,60,0.0377176928742475
+21,Pretrained + single-step,62,0.0375117923797812
+21,Pretrained + single-step,64,0.0383412886438601
+21,Pretrained + single-step,66,0.037904599372117
+21,Pretrained + single-step,68,0.0385578350982751
+21,Pretrained + single-step,70,0.0406512428923224
+21,Pretrained + single-step,72,0.045652923685189
+21,Pretrained + single-step,74,0.0494739707058691
+21,Pretrained + single-step,76,0.0551168230176127
+21,Pretrained + single-step,78,0.0612357188335041
+21,Pretrained + single-step,80,0.0438318955747713
+21,Pretrained + multi-step,2,1.08518695113575
+21,Pretrained + multi-step,4,0.698167961801691
+21,Pretrained + multi-step,6,0.569384596771768
+21,Pretrained + multi-step,8,0.504918108194363
+21,Pretrained + multi-step,10,0.434925438255241
+21,Pretrained + multi-step,12,0.376772268260539
+21,Pretrained + multi-step,14,0.310160029276873
+21,Pretrained + multi-step,16,0.282133141460082
+21,Pretrained + multi-step,18,0.269501856809416
+21,Pretrained + multi-step,20,0.255124932446041
+21,Pretrained + multi-step,22,0.238579679725203
+21,Pretrained + multi-step,24,0.21429040675675
+21,Pretrained + multi-step,26,0.189393812173314
+21,Pretrained + multi-step,28,0.168239238575263
+21,Pretrained + multi-step,30,0.152834263458945
+21,Pretrained + multi-step,32,0.143216552615568
+21,Pretrained + multi-step,34,0.130867870973754
+21,Pretrained + multi-step,36,0.11836720176026
+21,Pretrained + multi-step,38,0.106867985658762
+21,Pretrained + multi-step,40,0.0966402509355818
+21,Pretrained + multi-step,42,0.0897843246758973
+21,Pretrained + multi-step,44,0.0807038439054064
+21,Pretrained + multi-step,46,0.0733079685095911
+21,Pretrained + multi-step,48,0.0644443407208223
+21,Pretrained + multi-step,50,0.0566554599225146
+21,Pretrained + multi-step,52,0.0531497885466276
+21,Pretrained + multi-step,54,0.0480976710664329
+21,Pretrained + multi-step,56,0.0436670188729286
+21,Pretrained + multi-step,58,0.0406400706151659
+21,Pretrained + multi-step,60,0.0376268770734381
+21,Pretrained + multi-step,62,0.0374035272282234
+21,Pretrained + multi-step,64,0.038204389271461
+21,Pretrained + multi-step,66,0.0377357409491163
+21,Pretrained + multi-step,68,0.0383576171850897
+21,Pretrained + multi-step,70,0.0403971749077379
+21,Pretrained + multi-step,72,0.0453761324322165
+21,Pretrained + multi-step,74,0.0491686907251935
+21,Pretrained + multi-step,76,0.0547844724737311
+21,Pretrained + multi-step,78,0.0609129141566917
+21,Pretrained + multi-step,80,0.0436325302026148
+21,Pretrained + pointwise + single-step,2,0.437968803254333
+21,Pretrained + pointwise + single-step,4,0.151770276761454
+21,Pretrained + pointwise + single-step,6,0.0813768680633843
+21,Pretrained + pointwise + single-step,8,0.0756266561928531
+21,Pretrained + pointwise + single-step,10,0.0832375223570804
+21,Pretrained + pointwise + single-step,12,0.0950410681038043
+21,Pretrained + pointwise + single-step,14,0.0912848996508032
+21,Pretrained + pointwise + single-step,16,0.0778783539722557
+21,Pretrained + pointwise + single-step,18,0.0701446421870811
+21,Pretrained + pointwise + single-step,20,0.0662194081837541
+21,Pretrained + pointwise + single-step,22,0.0641382438019553
+21,Pretrained + pointwise + single-step,24,0.0604354414629526
+21,Pretrained + pointwise + single-step,26,0.0577276374767989
+21,Pretrained + pointwise + single-step,28,0.0534748432122429
+21,Pretrained + pointwise + single-step,30,0.0511019129489251
+21,Pretrained + pointwise + single-step,32,0.0504998520651274
+21,Pretrained + pointwise + single-step,34,0.0470787340661514
+21,Pretrained + pointwise + single-step,36,0.0424628318614631
+21,Pretrained + pointwise + single-step,38,0.0379241927849683
+21,Pretrained + pointwise + single-step,40,0.0342729196105228
+21,Pretrained + pointwise + single-step,42,0.03248727700483
+21,Pretrained + pointwise + single-step,44,0.0291193500921471
+21,Pretrained + pointwise + single-step,46,0.0273112014543642
+21,Pretrained + pointwise + single-step,48,0.0244515239852879
+21,Pretrained + pointwise + single-step,50,0.0215033439905443
+21,Pretrained + pointwise + single-step,52,0.0212634546580852
+21,Pretrained + pointwise + single-step,54,0.0200530946639071
+21,Pretrained + pointwise + single-step,56,0.0190026575569024
+21,Pretrained + pointwise + single-step,58,0.018624308694655
+21,Pretrained + pointwise + single-step,60,0.0178904344286565
+21,Pretrained + pointwise + single-step,62,0.0188995812797766
+21,Pretrained + pointwise + single-step,64,0.0206801138787332
+21,Pretrained + pointwise + single-step,66,0.0203963647538302
+21,Pretrained + pointwise + single-step,68,0.021140633663988
+21,Pretrained + pointwise + single-step,70,0.022562586404076
+21,Pretrained + pointwise + single-step,72,0.0275344151353459
+21,Pretrained + pointwise + single-step,74,0.0304139100924413
+21,Pretrained + pointwise + single-step,76,0.0350424324493244
+21,Pretrained + pointwise + single-step,78,0.0390493114749492
+21,Pretrained + pointwise + single-step,80,0.0274834760149704
+21,Pretrained + pointwise + multi-step,2,0.431183517968268
+21,Pretrained + pointwise + multi-step,4,0.146775293050839
+21,Pretrained + pointwise + multi-step,6,0.0780527406083747
+21,Pretrained + pointwise + multi-step,8,0.0718048635671258
+21,Pretrained + pointwise + multi-step,10,0.0794816229706366
+21,Pretrained + pointwise + multi-step,12,0.0916926243492672
+21,Pretrained + pointwise + multi-step,14,0.0888398625758888
+21,Pretrained + pointwise + multi-step,16,0.0764544228274957
+21,Pretrained + pointwise + multi-step,18,0.0691319712223725
+21,Pretrained + pointwise + multi-step,20,0.0658511440505261
+21,Pretrained + pointwise + multi-step,22,0.0639749712390562
+21,Pretrained + pointwise + multi-step,24,0.0604752493285329
+21,Pretrained + pointwise + multi-step,26,0.0578893774821581
+21,Pretrained + pointwise + multi-step,28,0.0535105136304966
+21,Pretrained + pointwise + multi-step,30,0.0511506529079796
+21,Pretrained + pointwise + multi-step,32,0.0505653139607168
+21,Pretrained + pointwise + multi-step,34,0.0471394169385859
+21,Pretrained + pointwise + multi-step,36,0.042525643252383
+21,Pretrained + pointwise + multi-step,38,0.0380103741269647
+21,Pretrained + pointwise + multi-step,40,0.0343768188261677
+21,Pretrained + pointwise + multi-step,42,0.0325930836986588
+21,Pretrained + pointwise + multi-step,44,0.0292133464874571
+21,Pretrained + pointwise + multi-step,46,0.0274042763711162
+21,Pretrained + pointwise + multi-step,48,0.0245553267285583
+21,Pretrained + pointwise + multi-step,50,0.0215959116546913
+21,Pretrained + pointwise + multi-step,52,0.0213537444939444
+21,Pretrained + pointwise + multi-step,54,0.0201641854545436
+21,Pretrained + pointwise + multi-step,56,0.0190881541868502
+21,Pretrained + pointwise + multi-step,58,0.0187490105987237
+21,Pretrained + pointwise + multi-step,60,0.0179633963616307
+21,Pretrained + pointwise + multi-step,62,0.0189909369916104
+21,Pretrained + pointwise + multi-step,64,0.0206867432835722
+21,Pretrained + pointwise + multi-step,66,0.0204184368502107
+21,Pretrained + pointwise + multi-step,68,0.0211909780696947
+21,Pretrained + pointwise + multi-step,70,0.022596200360784
+21,Pretrained + pointwise + multi-step,72,0.027475307146489
+21,Pretrained + pointwise + multi-step,74,0.0303489952215034
+21,Pretrained + pointwise + multi-step,76,0.0350349606878179
+21,Pretrained + pointwise + multi-step,78,0.0390469492643526
+21,Pretrained + pointwise + multi-step,80,0.0274849537312678
+21,Random + single-step,2,1.09364174687172
+21,Random + single-step,4,1.1286257917009
+21,Random + single-step,6,3.71204605950114
+21,Random + single-step,8,7.33766245986147
+21,Random + single-step,10,10.7477327070604
+21,Random + single-step,12,12.6436138261271
+21,Random + single-step,14,13.180302526033
+21,Random + single-step,16,11.8007440235158
+21,Random + single-step,18,9.48911405813568
+21,Random + single-step,20,7.46810363903144
+21,Random + single-step,22,5.70053506317382
+21,Random + single-step,24,4.45701681981287
+21,Random + single-step,26,3.59904279810421
+21,Random + single-step,28,2.91474978919975
+21,Random + single-step,30,2.49743429248955
+21,Random + single-step,32,2.2107266002634
+21,Random + single-step,34,1.97627220467819
+21,Random + single-step,36,1.78461224723836
+21,Random + single-step,38,1.61520172169808
+21,Random + single-step,40,1.46490393903137
+21,Random + single-step,42,1.27228622138556
+21,Random + single-step,44,1.12381688643667
+21,Random + single-step,46,1.03308176144415
+21,Random + single-step,48,0.98283691613487
+21,Random + single-step,50,0.939890737028409
+21,Random + single-step,52,0.912827933932014
+21,Random + single-step,54,0.896129362336619
+21,Random + single-step,56,0.860134101070948
+21,Random + single-step,58,0.839782491310749
+21,Random + single-step,60,0.849762541469484
+21,Random + single-step,62,0.860294550654903
+21,Random + single-step,64,0.875373272773362
+21,Random + single-step,66,0.882494048295117
+21,Random + single-step,68,0.910175532357659
+21,Random + single-step,70,0.941370093879311
+21,Random + single-step,72,0.977033717575776
+21,Random + single-step,74,1.01885054243678
+21,Random + single-step,76,1.04778588069387
+21,Random + single-step,78,1.09334064529532
+21,Random + single-step,80,1.27214786137517
+21,Random + multi-step,2,1.01430479406819
+21,Random + multi-step,4,1.17041929974737
+21,Random + multi-step,6,3.99135875875282
+21,Random + multi-step,8,7.61364747871304
+21,Random + multi-step,10,10.2820390038111
+21,Random + multi-step,12,11.1625891543515
+21,Random + multi-step,14,10.6098334491834
+21,Random + multi-step,16,9.19504026794739
+21,Random + multi-step,18,6.98411714722974
+21,Random + multi-step,20,5.21926201440503
+21,Random + multi-step,22,3.79676219869471
+21,Random + multi-step,24,2.87932847514214
+21,Random + multi-step,26,2.30491349586818
+21,Random + multi-step,28,1.8743575044041
+21,Random + multi-step,30,1.63941459941557
+21,Random + multi-step,32,1.48838281432962
+21,Random + multi-step,34,1.36013611003368
+21,Random + multi-step,36,1.24919199657483
+21,Random + multi-step,38,1.14323903270938
+21,Random + multi-step,40,1.05689701154385
+21,Random + multi-step,42,0.97371599836452
+21,Random + multi-step,44,0.86741134437666
+21,Random + multi-step,46,0.783900880736728
+21,Random + multi-step,48,0.740352501157619
+21,Random + multi-step,50,0.709781591478109
+21,Random + multi-step,52,0.696945663499013
+21,Random + multi-step,54,0.696123153443626
+21,Random + multi-step,56,0.703684461942109
+21,Random + multi-step,58,0.689457040379521
+21,Random + multi-step,60,0.705400977521165
+21,Random + multi-step,62,0.719829309350677
+21,Random + multi-step,64,0.737838564444972
+21,Random + multi-step,66,0.764324836259792
+21,Random + multi-step,68,0.789856250969184
+21,Random + multi-step,70,0.819100084725955
+21,Random + multi-step,72,0.85113110904817
+21,Random + multi-step,74,0.890474638443067
+21,Random + multi-step,76,0.917945699420208
+21,Random + multi-step,78,0.961834573172245
+21,Random + multi-step,80,1.12922519604196
+23,Pretrained,2,1.28553700020189
+23,Pretrained,4,0.853772987059613
+23,Pretrained,6,0.726848999409072
+23,Pretrained,8,0.659627356706869
+23,Pretrained,10,0.611665349554033
+23,Pretrained,12,0.539127372810924
+23,Pretrained,14,0.457236091962229
+23,Pretrained,16,0.38452874269625
+23,Pretrained,18,0.347884898521645
+23,Pretrained,20,0.330277764242854
+23,Pretrained,22,0.314680985977606
+23,Pretrained,24,0.304573495320426
+23,Pretrained,26,0.280197891392917
+23,Pretrained,28,0.249841686004415
+23,Pretrained,30,0.225407831658515
+23,Pretrained,32,0.218439675164092
+23,Pretrained,34,0.200045271376625
+23,Pretrained,36,0.183750483385414
+23,Pretrained,38,0.170849776740685
+23,Pretrained,40,0.15779267660232
+23,Pretrained,42,0.145064157492749
+23,Pretrained,44,0.131110057404958
+23,Pretrained,46,0.12281550185636
+23,Pretrained,48,0.113107987437889
+23,Pretrained,50,0.104036027702338
+23,Pretrained,52,0.094644341958422
+23,Pretrained,54,0.0860798195809622
+23,Pretrained,56,0.0784362847113929
+23,Pretrained,58,0.0726108089107747
+23,Pretrained,60,0.0687351576202937
+23,Pretrained,62,0.0644595377446039
+23,Pretrained,64,0.061165915601067
+23,Pretrained,66,0.0600538447022922
+23,Pretrained,68,0.0575568588038283
+23,Pretrained,70,0.0573452340352541
+23,Pretrained,72,0.0596730081927776
+23,Pretrained,74,0.0613965256555182
+23,Pretrained,76,0.0660323401170679
+23,Pretrained,78,0.069611997759052
+23,Pretrained,80,0.0648123289749151
+23,Pretrained + pointwise,2,0.530785231188819
+23,Pretrained + pointwise,4,0.195810230772886
+23,Pretrained + pointwise,6,0.113393203700992
+23,Pretrained + pointwise,8,0.0995590175204428
+23,Pretrained + pointwise,10,0.108063368427595
+23,Pretrained + pointwise,12,0.118581483047544
+23,Pretrained + pointwise,14,0.116528100346293
+23,Pretrained + pointwise,16,0.0987485616479821
+23,Pretrained + pointwise,18,0.0904493419769963
+23,Pretrained + pointwise,20,0.0840557679646258
+23,Pretrained + pointwise,22,0.082199749877192
+23,Pretrained + pointwise,24,0.0859150410028208
+23,Pretrained + pointwise,26,0.079656976017259
+23,Pretrained + pointwise,28,0.0752331449351862
+23,Pretrained + pointwise,30,0.0719374660743114
+23,Pretrained + pointwise,32,0.0799778875578741
+23,Pretrained + pointwise,34,0.0770772281467004
+23,Pretrained + pointwise,36,0.073134184346773
+23,Pretrained + pointwise,38,0.0704334430554092
+23,Pretrained + pointwise,40,0.0660593520507786
+23,Pretrained + pointwise,42,0.0632956138384938
+23,Pretrained + pointwise,44,0.0580555700137868
+23,Pretrained + pointwise,46,0.0561255888841323
+23,Pretrained + pointwise,48,0.0532355293296354
+23,Pretrained + pointwise,50,0.0505192967957244
+23,Pretrained + pointwise,52,0.047380239964899
+23,Pretrained + pointwise,54,0.044207564586875
+23,Pretrained + pointwise,56,0.0417423005456313
+23,Pretrained + pointwise,58,0.0410353743963775
+23,Pretrained + pointwise,60,0.0402904684049722
+23,Pretrained + pointwise,62,0.0387687189725236
+23,Pretrained + pointwise,64,0.0388053744240807
+23,Pretrained + pointwise,66,0.0401380105052122
+23,Pretrained + pointwise,68,0.0385871685058973
+23,Pretrained + pointwise,70,0.0391726775174314
+23,Pretrained + pointwise,72,0.0412997692354278
+23,Pretrained + pointwise,74,0.0443414838019727
+23,Pretrained + pointwise,76,0.0496187483350075
+23,Pretrained + pointwise,78,0.0524305918452382
+23,Pretrained + pointwise,80,0.0495403412547134
+23,Pretrained + single-step,2,1.16547870631316
+23,Pretrained + single-step,4,0.754550012815554
+23,Pretrained + single-step,6,0.633008140764867
+23,Pretrained + single-step,8,0.567520087959768
+23,Pretrained + single-step,10,0.511526480974773
+23,Pretrained + single-step,12,0.438183342506263
+23,Pretrained + single-step,14,0.37138067424788
+23,Pretrained + single-step,16,0.306115244614905
+23,Pretrained + single-step,18,0.287489484168024
+23,Pretrained + single-step,20,0.273737501887953
+23,Pretrained + single-step,22,0.257715391546951
+23,Pretrained + single-step,24,0.246970210554793
+23,Pretrained + single-step,26,0.220434278541517
+23,Pretrained + single-step,28,0.195815422988353
+23,Pretrained + single-step,30,0.177491885523635
+23,Pretrained + single-step,32,0.168167880774351
+23,Pretrained + single-step,34,0.153061163831078
+23,Pretrained + single-step,36,0.139958207098486
+23,Pretrained + single-step,38,0.128949580092987
+23,Pretrained + single-step,40,0.118130467419378
+23,Pretrained + single-step,42,0.107408491341306
+23,Pretrained + single-step,44,0.0955857513893868
+23,Pretrained + single-step,46,0.0882673399786676
+23,Pretrained + single-step,48,0.0797451411980501
+23,Pretrained + single-step,50,0.0716382086097613
+23,Pretrained + single-step,52,0.0642621983144453
+23,Pretrained + single-step,54,0.0582514089360366
+23,Pretrained + single-step,56,0.0530968606498386
+23,Pretrained + single-step,58,0.048384542261986
+23,Pretrained + single-step,60,0.0458929761887493
+23,Pretrained + single-step,62,0.0434063292070594
+23,Pretrained + single-step,64,0.0412759921217525
+23,Pretrained + single-step,66,0.0418384695113323
+23,Pretrained + single-step,68,0.0413450581878394
+23,Pretrained + single-step,70,0.0421482053082891
+23,Pretrained + single-step,72,0.0453995823169485
+23,Pretrained + single-step,74,0.0482402694071488
+23,Pretrained + single-step,76,0.0525258943604397
+23,Pretrained + single-step,78,0.0561368762597126
+23,Pretrained + single-step,80,0.0495431097879718
+23,Pretrained + multi-step,2,1.15825966267132
+23,Pretrained + multi-step,4,0.749260396384631
+23,Pretrained + multi-step,6,0.630881171237593
+23,Pretrained + multi-step,8,0.56420722274301
+23,Pretrained + multi-step,10,0.508608531742487
+23,Pretrained + multi-step,12,0.434994481676348
+23,Pretrained + multi-step,14,0.368159185565877
+23,Pretrained + multi-step,16,0.303930597698189
+23,Pretrained + multi-step,18,0.286418144220343
+23,Pretrained + multi-step,20,0.272443498931083
+23,Pretrained + multi-step,22,0.256617574587897
+23,Pretrained + multi-step,24,0.246138526492445
+23,Pretrained + multi-step,26,0.219492499823159
+23,Pretrained + multi-step,28,0.194841414908089
+23,Pretrained + multi-step,30,0.176571426630394
+23,Pretrained + multi-step,32,0.167749596248727
+23,Pretrained + multi-step,34,0.152760121230355
+23,Pretrained + multi-step,36,0.139711149793502
+23,Pretrained + multi-step,38,0.128749834548901
+23,Pretrained + multi-step,40,0.117924234014654
+23,Pretrained + multi-step,42,0.107225541053314
+23,Pretrained + multi-step,44,0.0954453166587379
+23,Pretrained + multi-step,46,0.0881603425288288
+23,Pretrained + multi-step,48,0.0796835338110774
+23,Pretrained + multi-step,50,0.0716051604557228
+23,Pretrained + multi-step,52,0.0642146773952275
+23,Pretrained + multi-step,54,0.0581760284163945
+23,Pretrained + multi-step,56,0.05299376358323
+23,Pretrained + multi-step,58,0.0482828657970917
+23,Pretrained + multi-step,60,0.0457863010369511
+23,Pretrained + multi-step,62,0.0432746642559679
+23,Pretrained + multi-step,64,0.0411322731663603
+23,Pretrained + multi-step,66,0.0416750931521034
+23,Pretrained + multi-step,68,0.0411498325259027
+23,Pretrained + multi-step,70,0.0419313656134937
+23,Pretrained + multi-step,72,0.0451457162650922
+23,Pretrained + multi-step,74,0.0479538965542366
+23,Pretrained + multi-step,76,0.0522274955435201
+23,Pretrained + multi-step,78,0.0558234933822721
+23,Pretrained + multi-step,80,0.0492720947980441
+23,Pretrained + pointwise + single-step,2,0.492222080660553
+23,Pretrained + pointwise + single-step,4,0.166897727210839
+23,Pretrained + pointwise + single-step,6,0.0918140938051345
+23,Pretrained + pointwise + single-step,8,0.0800804431530909
+23,Pretrained + pointwise + single-step,10,0.089268899571492
+23,Pretrained + pointwise + single-step,12,0.101360862358097
+23,Pretrained + pointwise + single-step,14,0.101851538887159
+23,Pretrained + pointwise + single-step,16,0.0839159768846004
+23,Pretrained + pointwise + single-step,18,0.0759790452550867
+23,Pretrained + pointwise + single-step,20,0.0702003082750897
+23,Pretrained + pointwise + single-step,22,0.066523339889704
+23,Pretrained + pointwise + single-step,24,0.0683271411023968
+23,Pretrained + pointwise + single-step,26,0.0617810625578742
+23,Pretrained + pointwise + single-step,28,0.0580341501505786
+23,Pretrained + pointwise + single-step,30,0.055739024884876
+23,Pretrained + pointwise + single-step,32,0.0585279853030321
+23,Pretrained + pointwise + single-step,34,0.0539106742154965
+23,Pretrained + pointwise + single-step,36,0.0499937147575808
+23,Pretrained + pointwise + single-step,38,0.0468805011893781
+23,Pretrained + pointwise + single-step,40,0.043139823141225
+23,Pretrained + pointwise + single-step,42,0.0394119260806832
+23,Pretrained + pointwise + single-step,44,0.0343188149839367
+23,Pretrained + pointwise + single-step,46,0.0323023651096922
+23,Pretrained + pointwise + single-step,48,0.0295081731286416
+23,Pretrained + pointwise + single-step,50,0.0272551913113165
+23,Pretrained + pointwise + single-step,52,0.0249524356255685
+23,Pretrained + pointwise + single-step,54,0.0229428349753273
+23,Pretrained + pointwise + single-step,56,0.021049418017748
+23,Pretrained + pointwise + single-step,58,0.0200400990630066
+23,Pretrained + pointwise + single-step,60,0.0205795232012081
+23,Pretrained + pointwise + single-step,62,0.019697429850948
+23,Pretrained + pointwise + single-step,64,0.0196943191287923
+23,Pretrained + pointwise + single-step,66,0.0209716261033614
+23,Pretrained + pointwise + single-step,68,0.0207615992122047
+23,Pretrained + pointwise + single-step,70,0.0220069790181512
+23,Pretrained + pointwise + single-step,72,0.0253266983793379
+23,Pretrained + pointwise + single-step,74,0.0276655691200035
+23,Pretrained + pointwise + single-step,76,0.0319777810261224
+23,Pretrained + pointwise + single-step,78,0.0351925594907573
+23,Pretrained + pointwise + single-step,80,0.0294998228697123
+23,Pretrained + pointwise + multi-step,2,0.484339689450549
+23,Pretrained + pointwise + multi-step,4,0.162032671058759
+23,Pretrained + pointwise + multi-step,6,0.0887462581447501
+23,Pretrained + pointwise + multi-step,8,0.0761512809486851
+23,Pretrained + pointwise + multi-step,10,0.0850999035309481
+23,Pretrained + pointwise + multi-step,12,0.0974758218313193
+23,Pretrained + pointwise + multi-step,14,0.0987616603493503
+23,Pretrained + pointwise + multi-step,16,0.0821313367082718
+23,Pretrained + pointwise + multi-step,18,0.0748368495971464
+23,Pretrained + pointwise + multi-step,20,0.0693762859560861
+23,Pretrained + pointwise + multi-step,22,0.0661450438022386
+23,Pretrained + pointwise + multi-step,24,0.0681739774832123
+23,Pretrained + pointwise + multi-step,26,0.0617336345657521
+23,Pretrained + pointwise + multi-step,28,0.0579269210474877
+23,Pretrained + pointwise + multi-step,30,0.055594779486057
+23,Pretrained + pointwise + multi-step,32,0.0586515959932826
+23,Pretrained + pointwise + multi-step,34,0.0540515113511699
+23,Pretrained + pointwise + multi-step,36,0.0501066329372317
+23,Pretrained + pointwise + multi-step,38,0.0469940431565338
+23,Pretrained + pointwise + multi-step,40,0.0432491070636135
+23,Pretrained + pointwise + multi-step,42,0.0395137595026013
+23,Pretrained + pointwise + multi-step,44,0.034420905931906
+23,Pretrained + pointwise + multi-step,46,0.0324043453153586
+23,Pretrained + pointwise + multi-step,48,0.0296150932688065
+23,Pretrained + pointwise + multi-step,50,0.0273555327371447
+23,Pretrained + pointwise + multi-step,52,0.0250511755302568
+23,Pretrained + pointwise + multi-step,54,0.0230558673354469
+23,Pretrained + pointwise + multi-step,56,0.0211268461510511
+23,Pretrained + pointwise + multi-step,58,0.0201849247949575
+23,Pretrained + pointwise + multi-step,60,0.0205932678735173
+23,Pretrained + pointwise + multi-step,62,0.0197586728384069
+23,Pretrained + pointwise + multi-step,64,0.0197967248259487
+23,Pretrained + pointwise + multi-step,66,0.0210022878423484
+23,Pretrained + pointwise + multi-step,68,0.0207874650381432
+23,Pretrained + pointwise + multi-step,70,0.0220819038755883
+23,Pretrained + pointwise + multi-step,72,0.0253590757882767
+23,Pretrained + pointwise + multi-step,74,0.0276084006812974
+23,Pretrained + pointwise + multi-step,76,0.031919535424868
+23,Pretrained + pointwise + multi-step,78,0.035205264210654
+23,Pretrained + pointwise + multi-step,80,0.0300055767018399
+23,Random + single-step,2,1.09833158377562
+23,Random + single-step,4,1.63215982394165
+23,Random + single-step,6,5.52156502152606
+23,Random + single-step,8,10.8820099678642
+23,Random + single-step,10,15.6817600246846
+23,Random + single-step,12,18.2354356704397
+23,Random + single-step,14,18.7741982743712
+23,Random + single-step,16,17.0506168684839
+23,Random + single-step,18,13.9726580718664
+23,Random + single-step,20,10.6663382635989
+23,Random + single-step,22,8.02499800310284
+23,Random + single-step,24,6.0603718205451
+23,Random + single-step,26,4.63595939911411
+23,Random + single-step,28,3.63688784706496
+23,Random + single-step,30,2.97758493048374
+23,Random + single-step,32,2.67844960524508
+23,Random + single-step,34,2.38139322992816
+23,Random + single-step,36,2.12852131498823
+23,Random + single-step,38,1.93096197303351
+23,Random + single-step,40,1.73452474664407
+23,Random + single-step,42,1.57962601440442
+23,Random + single-step,44,1.37668052308445
+23,Random + single-step,46,1.22280562523455
+23,Random + single-step,48,1.12579376468168
+23,Random + single-step,50,1.0714585368867
+23,Random + single-step,52,1.02852847364291
+23,Random + single-step,54,0.996773787817969
+23,Random + single-step,56,0.975630878398968
+23,Random + single-step,58,0.95689291149561
+23,Random + single-step,60,0.925182529494891
+23,Random + single-step,62,0.915367707524315
+23,Random + single-step,64,0.933418466256721
+23,Random + single-step,66,0.952160654423542
+23,Random + single-step,68,0.981581117466797
+23,Random + single-step,70,0.99752654648543
+23,Random + single-step,72,1.02123005832702
+23,Random + single-step,74,1.06260333637196
+23,Random + single-step,76,1.11237458985677
+23,Random + single-step,78,1.16622709848224
+23,Random + single-step,80,1.25635956168439
+23,Random + multi-step,2,1.18319904002851
+23,Random + multi-step,4,1.33950301979963
+23,Random + multi-step,6,4.85831476815748
+23,Random + multi-step,8,9.45499100040958
+23,Random + multi-step,10,13.2098379375921
+23,Random + multi-step,12,14.7734954926795
+23,Random + multi-step,14,14.3257296246885
+23,Random + multi-step,16,12.7258335901128
+23,Random + multi-step,18,9.93277091658449
+23,Random + multi-step,20,7.21422926426658
+23,Random + multi-step,22,5.21345960705809
+23,Random + multi-step,24,3.8336824140797
+23,Random + multi-step,26,2.89207550859454
+23,Random + multi-step,28,2.27535275320967
+23,Random + multi-step,30,1.89730371177076
+23,Random + multi-step,32,1.76693522337545
+23,Random + multi-step,34,1.61487733457802
+23,Random + multi-step,36,1.47515872129958
+23,Random + multi-step,38,1.36070017276683
+23,Random + multi-step,40,1.23281047112099
+23,Random + multi-step,42,1.12999466010877
+23,Random + multi-step,44,1.05071287139915
+23,Random + multi-step,46,0.953959310756095
+23,Random + multi-step,48,0.861101602449906
+23,Random + multi-step,50,0.80958671379553
+23,Random + multi-step,52,0.777538360732975
+23,Random + multi-step,54,0.760371117875625
+23,Random + multi-step,56,0.754539563315983
+23,Random + multi-step,58,0.764041821767918
+23,Random + multi-step,60,0.75823504715295
+23,Random + multi-step,62,0.756292941975117
+23,Random + multi-step,64,0.779008738014683
+23,Random + multi-step,66,0.800869473160147
+23,Random + multi-step,68,0.833015878836819
+23,Random + multi-step,70,0.857936356369266
+23,Random + multi-step,72,0.883678085861475
+23,Random + multi-step,74,0.923386541417084
+23,Random + multi-step,76,0.96987270224848
+23,Random + multi-step,78,1.02146996113898
+23,Random + multi-step,80,1.10758894905024

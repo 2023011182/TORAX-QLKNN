@@ -15,9 +15,8 @@ SPLITS = {"train": (18, 20, 22), "val": (19,), "test": (17, 21, 23)}
 ARCHIVE = ROOT / "coursework"
 
 
-def rebuild(out):
-    verify_manifest()
-    require(sys.platform == "linux" and not sys.flags.optimize, "Use Linux without -O")
+def stage_baseline(out):
+    """Make an empty run tree with the original geometry and pretrained models."""
     out = out.resolve()
     require(not out.exists() and not out.is_relative_to(ROOT / "coursework"), "Use a new output folder")
     out.mkdir(parents=True)
@@ -30,6 +29,13 @@ def rebuild(out):
     config["geometry"]["geometry_directory"] = str(out / "vendor")
     config["transport"]["core_transport_models"]["qlknn"]["model_path"] = str(out / "weights/A")
     (out / "configs/baseline.json").write_text(json.dumps(config, indent=2), encoding="utf-8")
+    return out
+
+
+def rebuild(out):
+    verify_manifest()
+    require(sys.platform == "linux" and not sys.flags.optimize, "Use Linux without -O")
+    out = stage_baseline(out)
     os.environ.update(JAX_ENABLE_X64="true", XLA_PYTHON_CLIENT_PREALLOCATE="false")
     os.environ.pop("COURSEWORK_FP_ITERATIONS", None)
     sys.dont_write_bytecode = True

@@ -1,0 +1,7 @@
+path,completed,best_score,accepted_training_steps
+Pretrained + single-step,7/7,0.163172,339
+Pretrained + multi-step,7/7,0.162274,290
+Pretrained + pointwise + single-step,7/7,0.050052,267
+Pretrained + pointwise + multi-step,7/7,0.049408,260
+Random + single-step,7/7,2.115308,726
+Random + multi-step,7/7,1.965312,622

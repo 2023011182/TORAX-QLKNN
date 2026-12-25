@@ -4,6 +4,8 @@ import json
 
 import numpy as np
 
+import prediction_bundle
+import report_run
 from audit_experiment import LABELS, POWERS, audit_grid, data
 from compare_run import ATOL, RTOL, FIXED, RETEST, ORDER, close, extended
 from prepare_training import EXP, SOURCE
@@ -16,7 +18,7 @@ def check_run(name, summary, references):
             "Unexpected comparison tolerances")
     require(summary["original_model_lock"] == digest(SOURCE / EXP / "checks/locked_models.json"),
             "CPU report has a different baseline")
-    for table in ("comparison.csv", "profile_comparison.csv"):
+    for table in ("comparison.csv", "profile_comparison.csv", "predictions.npz"):
         path = location / table
         require(summary["tables"][path.relative_to(ROOT).as_posix()] == digest(path), f"Changed: {path}")
     inverse = {LABELS[key]: key for key in ORDER}
@@ -67,6 +69,70 @@ def check_run(name, summary, references):
     return counts
 
 
+def check_training(report):
+    import check_training_repeat as repeat
+
+    table = ROOT / "provenance/cpu/repeats.json"
+    require(report["training_repeat"]["digest"] == digest(table), "Training repeat report changed")
+    receipts = data(table)
+    original = repeat.collect(SOURCE)
+    first, second = receipts["runs"]
+    require(first["model_lock"] == report["retrain"]["new_model_lock"], "Different first CPU fit")
+    require(first["selected"] == report["selected_parameters"]["cpu"] and
+            original["selected"] == report["selected_parameters"]["published"], "Unexpected selections")
+    observed = repeat.compare(first, second)
+    require(observed == receipts["summary"] == report["training_repeat"]["cpu_vs_cpu"],
+            "CPU repeat comparison differs from receipt")
+    earlier = repeat.compare(original, first)
+    require(earlier == report["training_repeat"]["original_vs_cpu"], "Original comparison changed")
+    return {"original_vs_cpu": earlier, "cpu_vs_cpu": observed}
+
+
+def check_diagnostics(report, name):
+    diagnostics = report["additional_diagnostics"][name]
+    require(diagnostics["published_model_lock"] == report[name]["original_model_lock"] and
+            diagnostics["current_model_lock"] == report[name]["new_model_lock"] and
+            (diagnostics["atol"], diagnostics["rtol"]) == (ATOL, RTOL),
+            "Unexpected weights or tolerances in the diagnostic comparison")
+    groups = diagnostics["groups"]
+    for key, total in {"gradient_windows": 351, "gradient_statistics": 3, "profiles": 264,
+                       "sensitivity": 42, "crossings": 3, "horizons": 24}.items():
+        r = groups[key]
+        require(r["original"] == total == r["common"] + len(r["only_in_original"]) and
+                r["current"] == r["common"] + len(r["only_in_current"]) and
+                len(set(r["different"])) == len(r["different"]) <= r["common"],
+                f"Incorrect diagnostic counts: {key}")
+        require(r["matched"] == (total == r["current"] == r["common"] and not r["different"]),
+                f"Unexpected match status: {key}")
+    require(groups["horizon_arrays"]["checked"] == 64 and
+            diagnostics["matched"] == all(r["matched"] for r in groups.values()),
+            "Mismatched diagnostic summary")
+    return {k: {"compared": v.get("common", v.get("checked")), "out_of_tolerance": len(v["different"]),
+                "only_in_original": len(v.get("only_in_original", [])),
+                "only_in_current": len(v.get("only_in_current", []))}
+            for k, v in groups.items()}
+
+
+def check_preliminary(report):
+    import check_standalone
+    import replay_development
+
+    cold = report["standalone_17MW_6s"]
+    require(all(cold[k] == v for k, v in check_standalone.checks().items())
+            and cold["input_sha256"] == digest(check_standalone.COLD / "parameters.json")
+            and cold["binary_sha256"] == report["build"]["binaries"]["QuaLiKiz"],
+            "Incorrect standalone 17 MW record")
+    proof = report["preliminary_calibration"]
+    point = proof["point"]
+    require(point["validation_fields"] == 54 and point["close"]
+            and point["selection"]["selected_update"] == 975 and
+            not point["selection"]["test_labels_used"], "Incomplete validation of preliminary fit")
+    require(proof["calibration"]["archived"] == replay_development.calibration(replay_development.FIRST),
+            "Different calibration baseline")
+    return {"validation_fields": point["validation_fields"], "max_validation_delta": point["maximum_validation_delta"],
+            "standalone_17MW_relative_percent": cold["relative_percent"]}
+
+
 def check(grid):
     report = data(ROOT / "provenance/reproduction.json")
     require(report["archive_manifest_sha256"] == digest(ROOT / "provenance/coursework.sha256"),
@@ -81,6 +147,13 @@ def check(grid):
             all(x["end_s"] == 80 and x["close_at_1e_minus_7"] and
                 len(x["max_relative_l2"]) == 5 and max(x["max_relative_l2"].values()) < 1e-7
                 for x in grids), "Missing or incorrect transport replay record")
+    for name in ("frozen", "retrain"):
+        details = prediction_bundle.confirm(ROOT / "provenance/cpu" / name, grid, report[name])
+        results[name]["primary_valid_until_s"] = details["primary_valid_until_s"]
+        results[name]["printed_tables"] = report_run.check_saved(ROOT / "provenance/cpu" / name, grid, report[name])
+    results["training_repeat"] = check_training(report)
+    results["additional_diagnostics"] = {k: check_diagnostics(report, k) for k in ("frozen", "retrain")}
+    results["development"] = check_preliminary(report)
     return results
 
 

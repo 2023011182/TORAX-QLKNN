@@ -1,0 +1,7 @@
+power_mw,method,original_last_scored_s,original_stop_s,original_target_s,peak_steps,final_s,score
+17,single-step,46,47.950,48,20,80,1.95418
+17,multi-step,48,49.290,50,17,80,1.52192
+21,single-step,38,39.769,40,18,80,3.16029
+21,multi-step,14,14.807,16,19,80,2.55459
+23,single-step,12,12.879,14,17,80,4.28407
+23,multi-step,44,45.324,46,20,80,3.25334

@@ -24,6 +24,7 @@ git clone --depth 1 https://github.com/2023011182/TORAX-QLKNN.git
 cd TORAX-QLKNN
 python3.13 -m venv .venv
 source .venv/bin/activate
+python tools/verify.py --release
 python -m pip install -r requirements.txt
 python tools/reproduce.py
 ```
@@ -32,6 +33,7 @@ Windows PowerShell 中，进入仓库后可以直接使用虚拟环境内的解�
 
 ```powershell
 py -3.13 -m venv .venv
+.\.venv\Scripts\python.exe tools\verify.py --release
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 .\.venv\Scripts\python.exe tools\reproduce.py
 ```
@@ -44,17 +46,18 @@ py -3.13 -m venv .venv
 
 | 目标 | 入口 | 会实际重算的内容 |
 | --- | --- | --- |
-| 只查文件有无缺漏 | `python tools/verify.py` | 仅用标准库核验原始文件、几何和预训练模型 |
+| 只查文件有无缺漏 | `python tools/verify.py --release` | 仅用标准库核验整份原始发布包，包括数据、权重、源码、图稿和复现工具。请在改动文件前运行 |
 | [从原权重运行 TORAX](REPRODUCING.md#evaluate) | `python tools/pipeline.py frozen ../frozen --strict` | 8 条路径在 3 个功率下的原盲测、放宽内部步数上限的复测、重选权重复测 |
 | [从初始权重重训](REPRODUCING.md#train) | `python tools/pipeline.py retrain ../fit --diagnostics` | 逐点微调、梯度核验、三对单步与多步训练、验证选模、测试及事后分析 |
+| 用自己跑出的预测生成论文表格 | `python tools/report_run.py ../fit` | 在 `../fit/paper-tables/` 中生成 6 张表、逐帧数据、反馈图和逐项差异。固定权重时把 `../fit` 换成 `../frozen` |
 | [重做逐点样本](REPRODUCING.md#points) | `python tools/rebuild_points.py` | 近邻选择、分组、质量筛选与标签匹配，可另用原始公开数据库 |
 | [重新积分参考轨迹](REPRODUCING.md#reference) | `python tools/replay_reference.py ../ref --recorded-transport --full` | 默认 20 MW 粗网格，从初始条件和归档输运系数推进到 80 秒。也可改用通量或实时调用 QuaLiKiz |
 | [独立核查物理通量](REPRODUCING.md#flux) | `python tools/recheck_fluxes.py ../scans` | 从 287 帧完整物理状态重建局部输入。编译求解器后加 `--run --build ../qlk-build` 重算通量 |
 | [重新出图](REPRODUCING.md#figures) | `python tools/render_figures.py` 和 [figures](figures) | 11 张原始分析图和中英文各 14 张论文图 |
 | [复现早期一维实验](legacy/reduced_transport/README.md) | `python tools/reduced_study.py ../reduced` | 独立简化模型的参考轨迹、训练与对照 |
-| [早期求解器与逐点训练](legacy/solver_development/README.md) | `python tools/check_development.py` | 核对首轮选模、参数和收敛诊断，另存未通过验收的数值试验记录 |
+| [早期求解器与逐点训练](legacy/solver_development/README.md) | `python tools/check_development.py`，重跑用 `python tools/replay_development.py ../development` | 首轮逐点拟合、验证分组、求解器校准和 [233 条迭代记录](legacy/solver_development/iterations/residuals.csv) |
 
-**运行上表的物理求解和训练命令前，先完成[环境安装](REPRODUCING.md#environment)。** 建议先用 `python examples/iter_rampup.py --output ../example20` 运行 20 MW 示例，再选需要的阶段。各项复算都写入新目录，保留原始数据。可对照[复现记录](provenance/reproduction.json)判断差异发生在哪一步。
+**运行上表的物理求解和训练命令前，先完成[环境安装](REPRODUCING.md#environment)。** 建议先用 `python examples/iter_rampup.py --output ../example20 --check` 运行 20 MW 示例。它会回读新生成的 NetCDF，逐个核对 41 帧中的 5,494 个场值。各项复算都写入新目录，保留原始数据。可对照[复现记录](provenance/reproduction.json)判断差异发生在哪一步。
 
 ## 数据和程序在哪里
 
@@ -62,7 +65,7 @@ py -3.13 -m venv .venv
 | --- | --- |
 | 参考轨迹 | [qlk_reference/deliverables](coursework/qlk_reference/deliverables) 下的 17 至 23 MW 子目录分别保存原始 TORAX 状态、物理通量、粗细步长结果、每 2 秒导出的剖面和收敛记录。可先看 [20 MW 的 CSV](coursework/qlk_reference/deliverables/20MW/profiles_2s.csv) |
 | 求解和复核 | [qlk_reference/src](coursework/qlk_reference/src) 汇集中卫和山东的求解与复核程序。[17 MW 局部检查](coursework/qlk_gridcheck17)及[最终计算](coursework/qlk_gridfinal17)单独保留，便于按原目录追溯 |
-| 逐点数据 | [data](coursework/data) 包含 6,653 个训练样本、3,247 个验证样本和 4,000 个测试样本，以及筛选索引和匹配记录。[prepare_points.py](coursework/src/prepare_points.py) 记录近邻选择与分组流程 |
+| 逐点数据 | [data](coursework/data) 保留了 [18,978 个候选点](coursework/data/public)的编号、标签与质量筛选量。筛选后包含 6,653 个训练样本、3,247 个验证样本和 4,000 个测试样本，以及筛选索引和匹配记录。[prepare_points.py](coursework/src/prepare_points.py) 记录近邻选择与分组流程 |
 | 原始训练程序 | [qlk_experiments/src](coursework/qlk_experiments/src) 中的 [train_offline.py](coursework/qlk_experiments/src/train_offline.py) 逐点微调，[paired_training.py](coursework/qlk_experiments/src/paired_training.py) 执行三对训练，[heldout.py](coursework/qlk_experiments/src/heldout.py) 做原始盲测 |
 | 模型与检查点 | [weights](coursework/qlk_experiments/weights) 保存预训练子网、逐点权重和三种初值。[runs](coursework/qlk_experiments/runs) 保存六条训练路径的 42 个检查点、历史记录和恢复状态。各路径实际选用的文件见 [locked_models.json](coursework/qlk_experiments/checks/locked_models.json) |
 | 预测与图表 | [metrics](coursework/qlk_experiments/metrics) 保存逐帧预测和误差，[validation](coursework/qlk_experiments/validation) 保存验证及重选结果，[figures_print](coursework/qlk_experiments/figures_print) 保存早期分析图。[figures](figures) 保存正式中英文论文的 TikZ 图源 |
@@ -92,16 +95,26 @@ py -3.13 -m venv .venv
 | 实际执行的核验 | 结果 |
 | --- | --- |
 | 重新选取逐点数据 | 七个功率的查询向量重算通过。近邻编号、数据分组、标签、过滤掩码和缩放量一致 |
-| 中英文图稿 | 两种语言各 14 张图。每种语言核对了 29 个数值标签、相应柱高与标记位置，另核验了 9 张矢量图的原始文件哈希 |
+| 中英文图稿 | 每种语言各有 14 张图。用实验数据核验 29 个数值标签及柱高或标记位置、218 组曲线和散点的 8,345 个源数据点，以及 6 个梯度中位数。另核验 9 张矢量图的来源 |
 | [从原始状态生成窗口](tools/check_restarts.py) | 287 对状态与后处理记录齐全。训练与验证使用的四份状态文件与验收后的轨迹逐字节一致 |
 | 固定论文权重，实际运行 TORAX | 16 步上限下的 24 个完成状态和停止时刻、128 步上限下的两轮 48 条完整预测均通过严格比较。72 条有效区间内的剖面、42 个验证候选和 256,000 个逐点输出均通过核对 |
 | 从头在 Linux CPU 上重新拟合 | 逐点选中第 975 步。逐点微调后的多步相对改善仍为 1.263849%。相同 128 步上限下的 24 项中有 15 项满足原容差，9 项超差，详情见下文 |
-| 原输运系数回放 | 14 套粗细网格共 70,881 步。22 MW 细网格另外使用 4 次补算的边界通量，所有网格的 5 个剖面量最大相对 L2 差异低于 10⁻⁷ |
+| [同机独立训练两次](provenance/cpu/repeats.json) | 两轮重新初始化并训练，42 对候选参数的校验值、42 对验证记录、8 个模型的选取步数及参数校验值，以及梯度检查均一致 |
+| [原输运系数回放](provenance/reference/transport.csv) | 14 套粗细网格共 70,881 步。22 MW 细网格另外使用 4 次补算的边界通量，所有网格的 5 个剖面量最大相对 L2 差异为 9.22 × 10⁻⁸，低于 10⁻⁷ |
+| [从原始状态重算局部通量](provenance/independent_flux/comparison.csv) | 287 帧输入的 SHA-256 全部一致。通用编译版下，222 帧通量逐值一致，224 帧通过原数值容差。最大单通道相对 L2 差异为 1.99%，出现在 22 MW 第 70 秒 |
 | 独立一维模型 | 重做参考轨迹、从头训练和成对续训，30 条剖面均满足预设容差 |
 
 **如果目标是核对论文结果，建议先运行 `frozen`。** 重新训练会引入不同的数值路径。CPU 重训时，预训练直接做多步训练的平均评分从 0.17702337 变为 0.17702377。随机初始化的单步组选中了第 80 步，原实验在没有完整候选时采用第 120 步。随机单步、多步两组的评分也发生变化。这三条路径各涉及三个测试功率。原权重和新结果分别报告，比较脚本会将超出容差的项目列出。
 
-逐个工况核对可查看[原权重结果](provenance/cpu/frozen/comparison.csv)和[重训结果](provenance/cpu/retrain/comparison.csv)。`archived_score` 是论文对应的原评分，`score` 是本次复算值，`delta_score` 是复算值减原值。先看 `evaluation` 为 `fixed` 的行，再看重新选模的 `reselected` 行。
+**如果目标是验证相同环境下能否重训出相同模型，** 可按[复现指南](REPRODUCING.md#train)各自从头运行两次，再执行 `python tools/check_training_repeat.py ../fit ../another --strict`。该命令逐项比对精确值，比论文评分采用的数值容差更严格。原云端与本地 CPU 重训在 8 个最终模型中有 7 个选中了相同的训练步数，只有未经训练的原始模型参数逐位相同。
+
+逐个工况核对可查看[原权重结果](provenance/cpu/frozen/comparison.csv)和[重训结果](provenance/cpu/retrain/comparison.csv)。`archived_score` 是论文对应的原评分，`score` 是本次复算值，`delta_score` 是复算值减原值。先看 `evaluation` 为 `fixed` 的行，再看重新选模的 `reselected` 行。两轮 CPU 的[原权重预测](provenance/cpu/frozen/predictions.npz)和[重训预测](provenance/cpu/retrain/predictions.npz)各含 72 组连续预测和 8 组逐点预测。运行 `python tools/check_receipts.py` 可以直接从数组重算评分并核对中断时刻。
+
+**从新预测重做论文表格。** [原权重复算](provenance/cpu/frozen/paper-tables/differences.csv)生成的 6 张表共 55 行，除了机器耗时，所有字段在论文显示精度下都相同。[重新训练](provenance/cpu/retrain/paper-tables/differences.csv)后有 68 个非计时字段发生变化，其中 28 个来自随机初始化的复测表。[逐点微调后的分段差值](provenance/cpu/retrain/paper-tables/tables/feedback_20s.csv)仍与论文一致。一个提前中断的预测可以影响多个字段。
+
+在自己的 `--diagnostics` 实验结束后，可用 `python tools/compare_diagnostics.py ../fit` 比较附加分析。结果按项目列出原来有而本次缺失的记录、新增记录，以及同一条记录中的数值差异。固定权重和重新训练两次检查中，初始梯度均有 349/351 个窗口符合原容差。两处例外都在随机初始化的 20 MW 工况，起点分别为 74 和 76 秒。主测试和[附加诊断](REPRODUCING.md#train)分别判定。
+
+**通量差异对评分的影响。** 在 17、21、23 MW 上分别从头推进两次至 80 秒。两次都固定模型预测及非采样步的输运系数，只改变每 2 秒采样点的通量来源。逐点微调后的多步相对改善从 1.263849% 变为 1.263907%，相差 0.000058 个百分点。这个结果只适用于这次[采样点替换检查](REPRODUCING.md#sampled)。
 
 **参考轨迹的复现范围。** 逐步回放使用已记录的输运系数。重编译的 QuaLiKiz 已通过单次径向扫描和 20 MW 前两个内部步的实时耦合检查。七个工况全部 70,881 步的实时耦合重算仍需单独执行。[复现指南](REPRODUCING.md#reference)列出了三种积分方式和各自的判据。
 

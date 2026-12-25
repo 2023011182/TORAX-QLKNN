@@ -1,0 +1,45 @@
+{
+  "lock_sha256": "97693823c09b3a25201217a231a8bec0b54d08a0a38b7e674f36a8be0fe9e680",
+  "primary_completed": 18,
+  "point_relative_gain_percent": 1.2638490146071102,
+  "table_differences_excluding_timing": 68,
+  "published_precision": {
+    "reference_grid_checks": {
+      "rows": 7,
+      "checked_cells": 56,
+      "changed_cells": 0,
+      "timing_changes": 0
+    },
+    "validation_19mw": {
+      "rows": 6,
+      "checked_cells": 24,
+      "changed_cells": 5,
+      "timing_changes": 0
+    },
+    "test_16_by_power": {
+      "rows": 24,
+      "checked_cells": 192,
+      "changed_cells": 24,
+      "timing_changes": 20
+    },
+    "random_128_retest": {
+      "rows": 6,
+      "checked_cells": 48,
+      "changed_cells": 28,
+      "timing_changes": 0
+    },
+    "test_128_mean": {
+      "rows": 8,
+      "checked_cells": 48,
+      "changed_cells": 11,
+      "timing_changes": 0
+    },
+    "feedback_20s": {
+      "rows": 4,
+      "checked_cells": 24,
+      "changed_cells": 0,
+      "timing_changes": 0
+    }
+  },
+  "numerical_and_selection_checks_pass": false
+}

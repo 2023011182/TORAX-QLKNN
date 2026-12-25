@@ -1,0 +1,77 @@
+{
+  "scope": "Diagnostic only. Fixed cap-128 predictions. Only the 41 spectral inputs at export times vary.",
+  "power_MW": 17,
+  "scans_sha256": "0a008b1ea92d657f6ecebc352ec1c47e94c70ae3b2caea897985514faf183d90",
+  "changed_times_s": [
+    2.0,
+    4.0,
+    6.0,
+    8.0,
+    32.0,
+    34.0,
+    42.0,
+    44.0,
+    66.0,
+    68.0
+  ],
+  "control_max_relative_l2_vs_published": 2.6418543638435568e-12,
+  "control_within_1e_minus_7": true,
+  "independent_max_relative_l2_vs_published": 0.0007159288587786036,
+  "sampled_profile_max_relative_l2_vs_control": {
+    "T_i_keV": 0.00014111641500271987,
+    "T_e_keV": 8.067078856937194e-05,
+    "n_e_m3": 0.00011691570151736251
+  },
+  "independent_minus_control_scores": {
+    "official": -2.470353058781072e-06,
+    "point": -9.694505273688536e-07,
+    "official_single": -2.5187354081857016e-06,
+    "official_multi": -2.500850073999805e-06,
+    "point_single": -1.1742078600412986e-06,
+    "point_multi": -1.1671985552866304e-06,
+    "random_single": 4.050521138720953e-06,
+    "random_multi": 3.6202695077314218e-06
+  },
+  "gain_change_percentage_points": 1.0596263955164886e-05,
+  "results": {
+    "published": {
+      "scores": {
+        "official": 0.17592751295889095,
+        "point": 0.06922944233048602,
+        "official_single": 0.1411606133644173,
+        "official_multi": 0.14035836523893952,
+        "point_single": 0.053521304396531424,
+        "point_multi": 0.052943320157338894,
+        "random_single": 1.65262152642878,
+        "random_multi": 1.521935291607814
+      },
+      "point_gain_percent": 1.0799143363740327
+    },
+    "control": {
+      "scores": {
+        "official": 0.17592751295890588,
+        "point": 0.06922944233047923,
+        "official_single": 0.14116061336445127,
+        "official_multi": 0.140358365238973,
+        "point_single": 0.05352130439654455,
+        "point_multi": 0.05294332015735177,
+        "random_single": 1.652621526428608,
+        "random_multi": 1.5219352916076465
+      },
+      "point_gain_percent": 1.0799143363742436
+    },
+    "independent": {
+      "scores": {
+        "official": 0.1759250426058471,
+        "point": 0.06922847287995186,
+        "official_single": 0.14115809462904308,
+        "official_multi": 0.140355864388899,
+        "point_single": 0.05352013018868451,
+        "point_multi": 0.052942152958796486,
+        "random_single": 1.6526255769497467,
+        "random_multi": 1.5219389118771542
+      },
+      "point_gain_percent": 1.0799249326381988
+    }
+  }
+}

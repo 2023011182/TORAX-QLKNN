@@ -52,7 +52,7 @@ def scores(power, targets, grid):
     return result
 
 
-def check(power, control, variant, scan):
+def check(power, control, variant, scan, samples=None):
     verify_manifest()
     reference = SOURCE / REF / f"{power}MW"
     grid = reference / "fine_all_steps.npz"
@@ -62,6 +62,11 @@ def check(power, control, variant, scan):
     fixed = audit_grid(SOURCE)
     a, err = read_run(control, "archive", power, grid, reference / "physical_fluxes.npz")
     b, err2 = read_run(variant, "independent", power, grid, scan)
+    if samples is not None:
+        require(not samples.resolve().is_relative_to(ROOT / "coursework"), "Protect the archive")
+        with samples.open("xb") as stream:
+            np.savez_compressed(stream, power_MW=power, t_s=np.arange(0., 81., 2.),
+                                fields=FIELDS[:3], control=a, independent=b)
     both = scores(power, {"published": fixed[0][power], "control": a, "independent": b}, fixed)
     effects = {k: both["independent"]["scores"][k] - both["control"]["scores"][k] for k in ORDER}
     delta = np.linalg.norm(b-a, axis=1) / np.maximum(np.linalg.norm(a, axis=1), 1e-30)
@@ -85,9 +90,12 @@ if __name__ == "__main__":
     p.add_argument("variant", type=Path, help="Run with --sampled-flux <file>")
     p.add_argument("scan", type=Path, help="Output scans_<power>MW.npz from recheck_fluxes.py --run")
     p.add_argument("output", type=Path)
+    p.add_argument("--save-samples", type=Path, help="Write both newly integrated 41-frame profile sets to NPZ")
     args = p.parse_args()
     require(not args.output.resolve().is_relative_to(ROOT / "coursework"), "Protect the archive")
-    report = check(args.power, args.control, args.variant, args.scan)
+    require(not args.output.exists() and (args.save_samples is None or
+            args.save_samples.resolve() != args.output.resolve()), "Use distinct new output files")
+    report = check(args.power, args.control, args.variant, args.scan, args.save_samples)
     with args.output.open("x", encoding="utf-8") as stream:
         json.dump(report, stream, indent=2, allow_nan=False)
         stream.write("\n")

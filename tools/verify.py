@@ -177,14 +177,14 @@ def check_sources(study, archive):
     print("OK  All 150 paths present. Original evidence manifest SHA-256 matches.")
 
 
-def verify_manifest(base=ROOT / "coursework"):
-    """Verify original bytes of every selected file, including the training drivers."""
+def verify_entries(base, manifest):
+    """Validate files relative to base, including the original line endings."""
     base = base.resolve(strict=True)
-    require(base.is_dir(), "No coursework directory")
+    require(base.is_dir(), f"Missing directory: {base}")
     records = {}
     total = 0
     parents = set()
-    for line in (ROOT / "provenance/coursework.sha256").read_text(encoding="utf-8").splitlines():
+    for line in manifest.read_text(encoding="utf-8").splitlines():
         expected, sep, name = line.partition("  ")
         require(sep and len(expected) == 64 and all(ch in "0123456789abcdef" for ch in expected),
                 "Invalid SHA-256 entry")
@@ -199,16 +199,38 @@ def verify_manifest(base=ROOT / "coursework"):
         require(digest(file) == expected, f"SHA-256 mismatch: {name}")
         total += file.stat().st_size
         records[name] = expected
-    require(records and all(r["path"] in records for r in rows("provenance/evidence.csv")),
+    require(records, f"Empty manifest: {manifest}")
+    return records, total
+
+
+def verify_manifest(base=ROOT / "coursework"):
+    """Verify original bytes of every selected file, including the training drivers."""
+    records, total = verify_entries(base, ROOT / "provenance/coursework.sha256")
+    require(all(r["path"] in records for r in rows("provenance/evidence.csv")),
             "The archive manifest does not cover the evidence index")
     print(f"OK  {len(records):,} archived files ({total:,} bytes) match the SHA-256 manifest")
     return records
 
 
+def verify_release():
+    """For pristine checkouts, also check the launchers, historical studies and evidence."""
+    extra, total = verify_entries(ROOT, ROOT / "provenance/checkout.sha256")
+    require(not any(p.startswith("coursework/") for p in extra) and
+            {"provenance/coursework.sha256", "tools/reproduce.py", "tools/verify.py",
+             "legacy/reduced_transport/manifest.json", "legacy/solver_development/SHA256SUMS",
+             "README.md", "REPRODUCING.md"} <= extra.keys(), "Incorrect release index")
+    print(f"OK  {len(extra):,} additional release files ({total:,} bytes) match the checkout manifest")
+    return extra
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--archive", type=Path, help="The coursework directory containing qlk_experiments and qlk_reference")
+    parser.add_argument("--release", action="store_true", help="Verify an unmodified full release, including the tools")
     options = parser.parse_args()
+    require(not (options.archive and options.release), "Use --release only for the complete checkout")
+    if options.release:
+        verify_release()
     config = json.loads((ROOT / "provenance/study.json").read_bytes())
     check_weights()
     check_tables(config)

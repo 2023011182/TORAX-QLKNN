@@ -294,9 +294,102 @@ def check(out, dest):
               "of", len(report["models"]))
 
 
+def check_saved(folder=ROOT / "provenance/independent17"):
+    """Independently rescore stored historical arrays. Never unpickle a restart."""
+    report = read(folder / "comparison.json")
+    prefix = report["prefix"]
+    plan = schedule()
+    require(prefix["initial_package_sha256"] == digest(STATES)
+            and prefix["log_sha256"] == digest(ROWS) and prefix["grid_sha256"] == digest(GRID)
+            and prefix["trials"] == [name for name, _ in plan]
+            and 0 <= report["highest_residual"] <= 1e-8, "Unexpected independent run")
+    ends = [t[-1] for _, t in plan]
+    require(report["through_s"] in ends, "Unknown end of independent run")
+    expected = np.r_[66., np.concatenate([s for _, s in plan[:ends.index(report["through_s"]) + 1]])]
+    with np.load(folder / "independent_fine.npz", allow_pickle=False) as z:
+        np.testing.assert_array_equal(z["t_s"], expected)
+        for k in FIELDS:
+            require(z[k].shape == (len(expected), 26 if k == "q_face" else 25)
+                    and np.isfinite(z[k]).all(), f"Invalid independent profile: {k}")
+        profiles = np.stack([z[k] for k in FIELDS[:3]], axis=-1)
+    new = compare_profiles(expected, profiles)
+    for field in ("through_s", "fine_steps", "matched_region_time_rows", "evaluated_times_s"):
+        require(new[field] == report[field], f"Wrong independent history field: {field}")
+    for field, val in new["max_abs_difference_percentage_points"].items():
+        np.testing.assert_allclose(val, report["max_abs_difference_percentage_points"][field],
+                                   rtol=1e-10, atol=1e-12)
+    require(new["models"].keys() == report["models"].keys(), "Incomplete model coverage")
+    for path, vals in new["models"].items():
+        recorded = report["models"][path]
+        for k in ("archived", "independent", "maximum_abs_delta"):
+            np.testing.assert_allclose(vals[k], recorded[k], rtol=1e-10, atol=1e-12)
+        require(vals["close"] == recorded["close"], f"Mismatch flag changed for {path}")
+    if expected[-1] == 72:
+        from check_supplement import history
+        selected = folder / "independent_anchors.npz"
+        target = new["evaluated_times_s"]
+        with np.load(selected, allow_pickle=False) as z:
+            np.testing.assert_array_equal(z["t_s"], target)
+            for i, k in enumerate(FIELDS[:3]):
+                np.testing.assert_array_equal(z[k], profiles[np.searchsorted(expected, target), :, i])
+        # Keep evidence of disagreements, including when all reported scores are close
+        # but the differences between the two reference profiles still fail a check.
+        history()
+        try:
+            history(selected)
+            passed = True
+        except AssertionError:
+            passed = False
+        require(report["passes_original_score_checks"] == passed, "Original score check flag changed")
+        new["passes_original_score_checks"] = passed
+    return new
+
+
+def original(home, out):
+    """Convert the three superseded intervals only if all six hashes match."""
+    import hashlib
+    from check_supplement import history
+
+    require(home.is_dir() and not out.exists() and not out.is_relative_to(ROOT),
+            "Use an existing source and a new external output directory")
+    proof = read(TRACES)["proof_old"]
+    times = (68, 70, 72)
+    intervals = {}
+    for t in times:
+        files = home / f"check_{t}.json", home / f"interval_{t}.pkl"
+        require(all(p.is_file() and not p.is_symlink() for p in files), f"Missing original files at {t} s")
+        values = [p.read_bytes() for p in files]
+        require([hashlib.sha256(b).hexdigest() for b in values] == proof[str(t)],
+                f"Original file hashes differ at {t} s")
+        intervals[t] = values
+
+    frames = []
+    for t, (header, payload) in intervals.items():
+        check = json.loads(header)
+        require(check["passed"] and check["t"] == check["checked_through_s"] == t
+                and max(check["maxdiff"]) < .01 and check["maxres"] <= 1e-8, "Rejected interval")
+        state, _, _, log = pickle.loads(payload)["half"][-1]
+        require(float(state.t) == log["t"] == t and log["branch"] == "half" and log["trial"] == check["trial"],
+                "Different trial or endpoint")
+        frames.append(snapshot(state)[:3])
+    arrays = dict(zip(FIELDS[:3], np.stack(frames, axis=1)))
+    with TemporaryDirectory() as tmp:
+        archive = Path(tmp) / "earlier_17MW.npz"
+        np.savez_compressed(archive, t_s=np.array(times, dtype=float), **arrays)
+        result = history(archive)
+        out.mkdir(parents=True, exist_ok=False)
+        with (out / archive.name).open("xb") as f:
+            f.write(archive.read_bytes())
+    print(json.dumps(result, indent=2))
+
+
 def main(args):
     require(not sys.flags.optimize, "Run without -O")
     verify_manifest()
+    if args.stage == "saved":
+        report = check_saved(args.output.resolve()) if args.output else check_saved()
+        print(json.dumps(report, allow_nan=False, indent=2))
+        return
     if args.stage == "grid":
         blocks = schedule()
         print(len(blocks), "intervals,", sum(len(s) for _, s in blocks), "fine steps from 66 to 72 s")
@@ -310,7 +403,10 @@ def main(args):
     out = args.output.resolve()
     require(not out.is_relative_to(ROOT) and not ROOT.is_relative_to(out), "Use a new external directory")
     sys.dont_write_bytecode = True
-    if args.stage == "prepare":
+    if args.stage == "original":
+        require(args.report is not None, "Choose --report for the extracted historical arrays")
+        original(out, args.report.resolve())
+    elif args.stage == "prepare":
         prepare(out, args)
     elif args.stage == "run":
         advance(out, args)
@@ -318,10 +414,10 @@ def main(args):
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("stage", choices=("grid", "prepare", "run", "check"))
+    p.add_argument("stage", choices=("grid", "prepare", "run", "check", "saved", "original"))
     p.add_argument("output", type=Path, nargs="?")
     p.add_argument("--until", type=int, choices=(68, 70, 72), default=72)
-    p.add_argument("--report", type=Path, help="New directory for the check stage")
+    p.add_argument("--report", type=Path, help="New directory for the check or original stage")
     p.add_argument("--cores", type=int, default=2)
     p.add_argument("--build", type=Path, default=Path("reproduced/build"))
     main(p.parse_args())

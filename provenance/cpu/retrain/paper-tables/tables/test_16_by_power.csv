@@ -1,0 +1,25 @@
+power_mw,path,last_scored_s,ti_kev,te_kev,ne_1e19_m3,steps,retries,runtime_ms
+17,Pretrained,80,0.5565,0.5312,0.2428,41,1,8448.50
+17,Pretrained + pointwise,80,0.3230,0.5464,0.1634,40,0,8531.66
+17,Pretrained + single-step,80,0.4916,0.4421,0.2711,44,7,11631.08
+17,Pretrained + multi-step,80,0.4903,0.4434,0.2688,42,3,8424.82
+17,Pretrained + pointwise + single-step,80,0.2758,0.4689,0.1896,41,1,8851.01
+17,Pretrained + pointwise + multi-step,80,0.2747,0.4644,0.1879,40,0,8297.70
+17,Random + single-step,46,,,,54,62,
+17,Random + multi-step,48,,,,57,61,
+21,Pretrained,80,0.6355,0.6373,0.2443,41,1,7560.56
+21,Pretrained + pointwise,80,0.3398,0.5433,0.1578,41,1,8596.08
+21,Pretrained + single-step,80,0.5691,0.5348,0.2685,41,1,7640.78
+21,Pretrained + multi-step,80,0.5675,0.5387,0.2659,41,1,7740.63
+21,Pretrained + pointwise + single-step,80,0.2913,0.4378,0.1735,42,2,8706.98
+21,Pretrained + pointwise + multi-step,80,0.2897,0.4328,0.1717,41,1,8504.90
+21,Random + single-step,38,,,,49,63,
+21,Random + multi-step,14,,,,26,3,
+23,Pretrained,80,0.6698,0.6954,0.2455,41,1,8339.79
+23,Pretrained + pointwise,80,0.3570,0.5646,0.1571,42,2,8830.41
+23,Pretrained + single-step,80,0.6023,0.5884,0.2681,41,1,8218.04
+23,Pretrained + multi-step,80,0.6005,0.5945,0.2653,41,1,8275.85
+23,Pretrained + pointwise + single-step,80,0.3083,0.4577,0.1674,41,1,8830.11
+23,Pretrained + pointwise + multi-step,80,0.3065,0.4528,0.1656,50,13,12171.32
+23,Random + single-step,12,,,,23,1,
+23,Random + multi-step,44,,,,58,86,

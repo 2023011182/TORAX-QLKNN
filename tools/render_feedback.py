@@ -1,5 +1,6 @@
 """Render the paired per-frame differences as a standalone, script-free SVG."""
 import csv
+import math
 from html import escape
 from pathlib import Path
 import argparse
@@ -21,13 +22,26 @@ def differences(traces):
                 for s in range(2, 81, 2)} for p in SERIES}
 
 
+def limits(values, default):
+    """Retain the published axis when possible. Expand it for other computers."""
+    low, high = min(values), max(values)
+    require(math.isfinite(low) and math.isfinite(high), "Non-finite score")
+    if low >= default[0] and high <= default[-1]:
+        return default
+    low, high = min(low, 0.), max(high, 0.)
+    interval = (high - low) / 5.
+    step = 10. ** math.floor(math.log10(interval))
+    spacing = next(s * step for s in (1, 2, 2.5, 5, 10, 20) if s * step >= interval)
+    return [i * spacing for i in range(math.floor(low/spacing), math.ceil(high/spacing)+1)]
+
+
 def render(traces):
     y = differences(traces)
     svg = ['<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="524" viewBox="0 0 1280 524" '
            'role="img" aria-labelledby="title desc">',
            '<title id="title">Effect of one state feedback on the 80-second rollout</title>',
-           '<desc id="desc">For the pointwise-tuned networks the multi-step gain is concentrated in '
-           'the first twenty seconds. The two panels use different scales.</desc>',
+           '<desc id="desc">Paired score differences at three test powers. '
+           'Positive values favor multi-step training. Each panel uses its own scale.</desc>',
            '<rect width="1280" height="524" fill="#fff"/>',
            '<g font-family="Arial, Helvetica, Liberation Sans, sans-serif">']
 
@@ -61,6 +75,7 @@ def render(traces):
 
     def panel(left, right, start, end, xticks, yticks, name, stride):
         steps = range(start, end+1, 2)
+        yticks = limits([y[p][i] for p in SERIES for i in steps], yticks)
         avg = mean(y[p][i] for p in SERIES for i in steps)
         label(left, 146, name, 22, color=INK, weight=700)
         label(right, 146, f"Mean {avg:+.4f}".replace("-", "−"), 20, "end", INK, 600)
@@ -89,7 +104,7 @@ def render(traces):
     panel(81, 554, 2, 20, [2, 6, 10, 14, 18, 20], [0, 2, 4, 6, 8], "First 20 seconds", 1)
     panel(664, 1237, 22, 80, [22, 30, 40, 50, 60, 70, 80], [-.6, -.4, -.2, 0, .2, .4],
           "Remaining 60 seconds", 3)
-    label(640, 510, "Positive values favor multi-step training. The right panel uses an expanded vertical scale.",
+    label(640, 510, "Positive values favor multi-step training. Each panel uses its own vertical scale.",
           17, "middle")
     svg.append("</g></svg>")
     return "\n".join(svg) + "\n"

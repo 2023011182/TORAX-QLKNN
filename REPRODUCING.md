@@ -21,11 +21,14 @@ git clone --depth 1 https://github.com/2023011182/TORAX-QLKNN.git
 cd TORAX-QLKNN
 python3.13 -m venv .audit
 source .audit/bin/activate
+python tools/verify.py --release
 python -m pip install -r requirements.txt
 python tools/reproduce.py
 python -m unittest discover -s tests -v
 deactivate
 ```
+
+Before editing, use `python tools/verify.py --release` with Python's standard library. It verifies the [checkout index](provenance/checkout.sha256) for all tracked files outside `coursework/` except that index itself, then verifies the 1,187 formal files against the [archive index](provenance/coursework.sha256). Extra output directories are ignored. To check just the experiment after editing documentation or launchers, omit `--release`.
 
 Look for `reproduced/numbers/summary.json`, `supplement.json`, `per_frame.csv`, `feedback.svg`, `pointwise.csv` and the six CSVs in `tables/`. Expected counts are 1,187 formal archive entries, 55 table rows, 960 scored time points and 256,000 point predictions. The relative score reduction for the point-tuned pair is about 1.263849%. For a second run, pass `--output ../another-audit`.
 
@@ -47,9 +50,29 @@ python -B -m unittest discover -s tests -v
 
 If you only need the point selection, figures and audits, use `python tools/setup_environment.py analysis` instead. For a CUDA 12 installation, create a separate venv, use `python tools/setup_environment.py cuda12` and unset `JAX_PLATFORMS`. Confirm the GPU with `jax.devices()`. The CPU runs in [the verification record](provenance/reproduction.json) do not establish compatibility with every driver or GPU.
 
-The installer reads the [original lock](coursework/configs/requirements.final.lock.txt), checks its SHA-256, drops the old machine's local path and selects the relevant pinned dependencies. The reference runner imports the bundled QuaLiKiz Python tools. It needs no original cloud mount. The launcher copies TORAX 2.0.0 into a temporary directory and verifies the two interfaces before using the archived versions. Use the launchers below to avoid changing the installed package. To check the original public ITER example, run `python examples/iter_rampup.py --output ../example20`. It exports a 41-frame NetCDF and checks the field values after reopening. This early case is separate from the training references. Do not run Python with `-O`. Some original safety checks use assertions. Review the source and trust the checkout before loading the archived Pickles or executing native code.
+The installer reads the [original lock](coursework/configs/requirements.final.lock.txt), checks its SHA-256, drops the old machine's local path and selects the relevant pinned dependencies. The reference runner imports the bundled QuaLiKiz Python tools. It needs no original cloud mount. The launcher copies TORAX 2.0.0 into a temporary directory and verifies the two interfaces before using the archived versions. Use the launchers below to avoid changing the installed package. Do not run Python with `-O`. Some original safety checks use assertions. Review the source and trust the checkout before loading the archived Pickles or executing native code.
+
+Run a first 20 MW example to check the environment and NetCDF export.
+
+```bash
+python examples/iter_rampup.py --output ../example20 --check
+```
+
+This example couples the pretrained QLKNN to the unmodified TORAX 2.0.0 installation. It reopens the new NetCDF and checks every exported field against memory. The optional `--check` also compares **5,494 values** in 41 frames with a [previous CPU run](examples/iter_rampup_cpu.npz), using elementwise `rtol=1e-7` and `atol=1e-9`. In `/profiles`, temperatures, electron density and poloidal flux include both boundaries and 25 cell centres. The total turbulent ion thermal diffusivity is on 26 faces. The comparison excludes separate component outputs with the same field name. This early example has a fixed 2 s interval and is independent of the accepted QuaLiKiz reference trajectories.
 
 Reserve several GB for the environment, a fresh clone and run directories. Full-precision training retains the differentiated solver state in memory. In a small WSL VM run the large stages sequentially. JAX compilation takes time on first use. Setting an optional `JAX_COMPILATION_CACHE_DIR` to a **private** local folder can help repeated runs.
+
+For scale, the CPU check used a 1.5 GiB Linux environment. Two completed working directories occupied about 338 MiB (`frozen`) and 378 MiB (`retrain`) each. This excludes the clone, compiler, JAX cache, reference replays and optional database. The following are wall times for specific stages on this WSL2 machine. They were recorded across separate invocations, sometimes alongside other jobs. They are not a benchmark or an estimate of the total time for all workflows.
+
+| Measured stage | Minutes |
+| --- | ---: |
+| Environment already installed, first four training stages through pointwise fitting | 2.7 |
+| Second independent fit, paired stage only | 49.2 |
+| Frozen models, `heldout` through `compare` | 58.6 |
+| Fresh models, `heldout` through `compare` | 55.4 |
+| Additional analyses after evaluation | 52.0–113.4 |
+
+The lightweight checks in Section 1 skip all of those stages. A fully coupled QuaLiKiz rerun has a separate cost. [Section 5](#reference) describes how to check the solver with much less computation.
 
 <a id="evaluate"></a>
 ## 2. Rerun the eight fitted models in TORAX
@@ -69,6 +92,20 @@ This mode verifies the checkpoints and model-selection record and reruns the ori
 | `validation/reselect128_ADYL01/retest/summary.json` | Evaluate again at 17, 21 and 23 MW with those reselected weights. |
 
 The root-level `profile_comparison.csv` checks the full arrays over the common valid prefix for 72 power and path combinations, including partial trajectories. The separate `comparison.csv` pairs new and published temperature and density errors and scores for 48 full-length evaluations. `comparison.json` reports the original 24 outcomes separately, all eight networks on 4,000 held-out rows, all 42 validation candidates at each step limit, changed checkpoint choices and the main effect size. Run `python tools/compare_run.py ../frozen --strict` to return a nonzero exit code on numerical or selection discrepancies. An interrupted original 16-step trial must reproduce its completion flag and last valid time. An interrupted 128-step trial fails the full-length comparison.
+
+### Export new paper tables from your own run
+
+After either pipeline reaches `compare`, generate the six tables and the time-resolved feedback figure from **that run**. The command reads the seven released reference datasets, the actual 19 MW validation results, training histories and the new held-out forecasts. In `frozen` mode the training histories belong to the original checkpoints. The pipeline never repeats training in this mode.
+
+```bash
+python tools/report_run.py ../frozen --strict
+# After training a new model set, run this in the same checkout.
+python tools/report_run.py ../fit
+```
+
+Open `paper-tables/` under the corresponding run. It contains `tables/`, `per_frame.csv`, `feedback.svg`, a summary, and `differences.csv`. The latter reports the one-based data row, column, published value and new value. Use `--output ../new-tables` to keep a previous export. Here `--strict` checks printed precision after excluding `runtime_ms`. This test and the numerical tolerances used by `compare_run.py` answer different questions.
+
+In the [frozen run](provenance/cpu/frozen/paper-tables/summary.json) only timing values changed. In the [new fit](provenance/cpu/retrain/paper-tables/differences.csv), 68 non-timing cells changed. Five were in the validation table, 24 in the original 16-step test, 28 in the retest of the two random initializations, and 11 in the 128-step mean table. The grid and feedback tables matched. Several cells describe the same interrupted forecast. A cell count is not a count of independent experiments. The bundled checks also rescore 960 frames in each CPU run and verify the mean and feedback tables directly from its predictions.
 
 ### Trace each training target to a native restart
 
@@ -113,6 +150,40 @@ The second part checks analytical gradients against finite differences and train
 
 The last part runs the same evaluations as `frozen`. A new fit creates a new checkpoint manifest. Drivers that originally pinned the published manifest instead pin the verified new manifest in separate files. The launcher records these changes in `qlk_experiments/logs/*_binding.json`. Original files remain intact. `--diagnostics` adds reference sensitivity, threshold crossings, profiles, validation horizons and fixed-window gradient comparisons. To add these after a successful standard run, use `python tools/pipeline.py retrain ../fit --start sensitivity --diagnostics`.
 
+Compare the optional analyses after a completed diagnostic run. Use the same command with `../frozen` after `python tools/pipeline.py frozen ../frozen --start sensitivity --diagnostics`, if the ordinary frozen run has already finished.
+
+```bash
+python tools/compare_diagnostics.py ../fit
+```
+
+This writes `diagnostics_comparison.json`. It separates missing and additional records from numerical differences on common cases. It checks the common threshold scans, coarse versus fine reference sensitivity, the paper profile summaries, the three forecast horizons of each model at 19 MW, 64 horizon arrays, and 117 fixed-weight gradient comparisons for each of three initializations. Failed windows remain in the comparison. Use `--strict` to fail on any discrepancies. The command only creates a new report, so retain or rename any earlier comparison first.
+
+The following counts are from the two optional diagnostic runs. “Matching” refers to records common to both sets and within tolerance. Missing or additional records are counted separately in `additional_diagnostics` in the [verification report](provenance/reproduction.json).
+
+| Post-selection comparison | Original rows | Frozen weights, matching / common | CPU retraining, matching / common |
+| --- | ---: | ---: | ---: |
+| Reference sensitivity | 42 | 42 / 42 | 31 / 38 |
+| Common threshold summaries | 3 | 3 / 3 | 3 / 3 |
+| Profile and error summaries | 264 | 264 / 264 | 189 / 238 |
+| Validation horizons | 24 | 24 / 24 | 15 / 24 |
+| Horizon arrays | 64 | 64 / 64 | 52 / 64 |
+| Initial gradient windows | 351 | 349 / 351 | 349 / 351 |
+
+Differences in trajectory completion affect the number of available profile records. The new fit has 240 records, 238 of them comparable to the original run. For both CPU experiments the same two gradient comparisons differed from the original, in randomly initialized 20 MW windows starting at 74 and 76 s. For the latter the multi-step calculation took ten internal steps compared with six originally. These tests use the **initial** weights. The frozen experiment therefore passes the primary prediction comparison but fails the optional `compare_diagnostics.py --strict` check. The result does not identify a single source of the discrepancy.
+
+### Check repeatability on a single machine
+
+To distinguish variation across machines from variation between runs on the same CPU, hold the environment, thread limits and all inputs fixed. After `../fit` has finished, run the training stages again in a separate directory.
+
+```bash
+python tools/pipeline.py retrain ../another --stop parameters
+python tools/check_training_repeat.py ../fit ../another --output ../repeats.json
+```
+
+The comparison checks the ordered parameter digests of 42 checkpoints, their exact validation scores and last valid times, the eight selected models and gradient probes. It excludes elapsed time and Pickle file metadata. Use `--strict` to require exact agreement. To compare the original run against your first CPU fit, pass `coursework ../fit` as the two directories.
+
+Two independent training runs in the same Linux CPU environment produced identical parameter digests for all 42 candidates, identical 19 MW validation records, the same eight selected models (step and digest) and identical gradient probes. See the [two run records](provenance/cpu/repeats.json). In the separate comparison to the original cloud run, 4 of 42 candidate parameter digests matched, 11 of 42 validation records were exactly equal and 7 of 8 final step numbers agreed. Only the unchanged pretrained model had an identical final parameter digest. These are exact comparisons. Numerically close forecasts can pass the tolerance tests in [Section 7](#limits) even if a digest changes.
+
 Stage order for recovery is `prepare → network → solver → point → paired → train-audit → parameters → release → heldout → metrics → test-cap → validation-cap → reselect → retest → compare`. Frozen mode replaces the first five with `frozen`. Use `--start` only at a known stage boundary with the same mode and directory. If an interrupted stage has left inconsistent outputs, retain that directory for inspection and start a new run. Check `comparison.json` even when the command exits successfully. By default the report preserves small cross-platform differences. Add `--strict` to make the comparison fail on a mismatch.
 
 <a id="points"></a>
@@ -123,9 +194,9 @@ python tools/rebuild_queries.py --output ../queries
 python tools/rebuild_points.py --queries ../queries --output ../points
 ```
 
-The first command runs the baseline TORAX + QLKNN solver for all seven powers and compares the resulting local inputs with the archived query arrays. The second uses those newly generated arrays. To select points without TORAX, omit `--queries ../queries` to use the archived queries. Both paths use the grid axes in [data/public](coursework/data/public). It verifies candidate IDs and ordering before joining archived labels, then checks group assignment, filters, masks, features, targets and scales. The expected split is **6,653 / 3,247 / 4,000** rows in **298 / 141 / 170** disjoint background groups. This subset contains the data used by the experiments.
+The first command runs the baseline TORAX + QLKNN solver for all seven powers and compares the resulting local inputs with the archived query arrays. The second uses those newly generated arrays. To select points without TORAX, omit `--queries ../queries` to use the archived queries. Both paths use the grid axes in [data/public](coursework/data/public). It verifies candidate IDs and ordering before joining archived labels, then checks group assignment, filters, masks, features, targets and scales. The [18,978 candidate rows](coursework/data/public/selected_indices.npz) have all thirteen sets of raw labels and quality values in the same directory. The expected split is **6,653 / 3,247 / 4,000** rows in **298 / 141 / 170** disjoint background groups. This subset contains the data used by the experiments.
 
-To audit the labels against their original source, obtain `Zeffcombo_prepared.nc.1` from the [QLKNN10D training set](https://zenodo.org/records/3497066). Keep it outside the checkout. The reader checks the recorded length of 12,584,525,386 bytes and MD5 `ad5b69e2e670f33c48b5e8242e4c0196` before reading the selected rows. This optional download is the entire public database. It is not required to repeat fitting.
+To audit the labels against their original source, obtain [Zeffcombo_prepared.nc.1 (12.58 GB)](https://zenodo.org/records/3497066/files/Zeffcombo_prepared.nc.1?download=1) from the original [QLKNN10D training set](https://zenodo.org/records/3497066). Keep it outside the checkout. The reader checks the recorded length of 12,584,525,386 bytes and MD5 `ad5b69e2e670f33c48b5e8242e4c0196` before reading the selected rows. This optional download is the entire public database. It is not required to repeat fitting.
 
 ```bash
 python tools/rebuild_points.py --output ../points-from-zenodo --database /path/to/Zeffcombo_prepared.nc.1
@@ -168,6 +239,8 @@ done
 
 Using only the original coefficient records, 13 of the 14 grids passed the 10⁻⁷ relative L2 tolerance. On the 22 MW fine grid, a difference first exceeded this threshold at 26.754464 s. The largest relative difference reached 9.4281 × 10⁻⁵ in ion temperature. Four interval starts in the interleaved acquisition log have additional evaluations. A single value per time coordinate cannot represent both evaluations at such a boundary. The loop above supplies four newly evaluated spectra at 26.75, 27.5, 28 and 78 s, in addition to the recorded coefficients. The maximum difference on that grid then fell to 6.37 × 10⁻¹⁰. All 14 replays passed. These comparisons test repeated execution at a fixed time step sequence. The paper's 1% criterion compares two different step sizes and uses volume weighting.
 
+The [error table](provenance/reference/transport.csv) records the largest spatial relative L2 discrepancy, its time, and the first time the discrepancy exceeded 10⁻⁷ for each grid and field. An empty crossing time means that no step exceeded the tolerance. Use `python tools/check_replays.py transport` to recompute the table from the stored stepwise errors, or `python tools/check_replays.py transport ../grid-{17..23}-{coarse,fine} --output ../transport-errors` in Bash to reconstruct it from your 14 integrations. The 22 MW fine case uses the four extra spectra in the loop above.
+
 The [additional input](inputs/diagnostics/22MW_fine.json) contains no target profiles. Inspect it with `python tools/boundary_flux.py`. To evaluate the four inputs yourself, first complete [the local build](#build), then run the following.
 
 ```bash
@@ -189,7 +262,7 @@ This supplies the recorded ion heat, electron heat and electron particle fluxes 
 <a id="build"></a>
 ### C. Rebuild QuaLiKiz and evaluate the coupled model
 
-On Debian or Ubuntu install GNU Fortran and Open MPI. Use the CPU environment in Section 1. The build links the archived MPI driver, 24 core modules and 16 library sources from the same [upstream revision](https://gitlab.com/qualikiz-group/QuaLiKiz/-/tree/c4c85108fbc9a39695e29f74b179e209e6cd034d). It omits machine-specific `-march=native` flags. [Library hashes](provenance/qualikiz-libraries.sha256) and `build.json` identify the source files. Prefer a local build. The original binary can fail with an illegal instruction on another CPU.
+On Debian or Ubuntu install GNU Fortran and Open MPI. Use the CPU environment in Section 1. The build links the archived MPI driver, 24 core modules and 16 library sources from the same [upstream revision](https://gitlab.com/qualikiz-group/QuaLiKiz/-/tree/c4c85108fbc9a39695e29f74b179e209e6cd034d). The default build omits machine-specific `-march=native` flags. [Library hashes](provenance/qualikiz-libraries.sha256) and `build.json` identify the source files. Prefer a local build. The original binary can fail with an illegal instruction on another CPU.
 
 ```bash
 sudo apt-get install gfortran libopenmpi-dev openmpi-bin
@@ -212,9 +285,52 @@ python tools/recheck_fluxes.py ../one-scan --run --powers 17 --times 6 --build .
 python tools/recheck_fluxes.py ../live-scans --run --build ../qlk-build --cores 2
 ```
 
-The first command reconstructs the scan inputs directly from the saved state at every sampling time, including 0 s. It checks the five state fields against the NPZ exports. Nine archived input scans permit an additional direct check on the 20 local input channels. With `--run`, the MPI driver computes new fluxes at each supplied state. These are independent evaluations. They do not advance the plasma in time. Each power produces `scans_<power>MW.npz`. Inspect `summary.json` and `comparison.csv`, which include exact matches, numerical matches and differences for each channel.
+The first command reconstructs the scan inputs directly from the saved state at every sampling time, including 0 s. It checks the five state fields against the NPZ exports. Every `inputs_<power>MW.npz` contains the 20 input channels on all 26 faces. Run `python tools/check_scans.py ../scan-inputs --only-inputs` to compare all 287 original input SHA-256 values, the spectrum IDs and the subset of 17 active faces. All 287 matched here. Nine archived input arrays also matched exactly on direct numerical comparison. With `--run`, the MPI driver computes new fluxes at each supplied state. These are independent evaluations. They do not advance the plasma in time. Each `scans_<power>MW.npz` contains the active input slices, augmented with new fluxes when `--run` is set. Inspect `summary.json` and `comparison.csv`, which include exact matches, numerical matches and differences for each channel.
 
 Scan-by-scan agreement is assessed separately from the integration checks. A matching local flux at an archived state does not test accumulated error in an 80 s simulation.
+
+The [portable build results](provenance/independent_flux/comparison.csv) record 222 exact matches and 224 passes out of 287 with `rtol=1e-7` and `atol=1e-9` applied to each element. On 12 frames the relative L2 difference exceeded 10⁻⁴ in at least one channel. All three channel maxima occurred at 22 MW and 70 s. They were 1.992% for ion heat, 0.321% for electron heat and 0.742% for electron particle flux. The [original cloud check](coursework/qlk_reference/deliverables/diagnostics/independent_flux_reviews) had 282 exact matches. At the five originally discrepant times the three new channel maxima differed from the original absolute discrepancies by at most about 10⁻⁶ gyro-Bohm units. The additional discrepancies on the local build are reported independently.
+
+For the separate, earlier standalone 17 MW check at 6 s, the [26-face plan and three text outputs](provenance/standalone17) are included. The offline command checks the active faces against spectrum 901. The optional second command runs the standalone executable on all 26 faces and records discrepancies relative to both archives. The historical run used 12 MPI ranks. The reproduction used two.
+
+```bash
+python tools/check_standalone.py
+python tools/check_standalone.py --run ../standalone17 --build ../qlk-build --cores 2
+```
+
+The original 6 s comparison differed on one active face at ρ = 0.72. The electron heat flux in gyro-Bohm units was 122.8030 in the coupled run and 122.8066 in the standalone output, a 0.00293% relative difference. The freshly compiled standalone executable matched the archived electron heat and particle fluxes at the printed precision. Its maximum absolute ion heat flux difference was 0.000001. The accepted inputs remain unchanged.
+
+<a id="sampled"></a>
+### E. Measure how the sampled fluxes affect the reported score
+
+The [CPU scan package](provenance/independent_flux) contains all 287 new spectra, their 20 input channels, and paired outputs for the three test powers. Run `python tools/check_scans.py` with the lightweight NumPy environment to recompute the per-frame discrepancies, channel norms, score changes and three-power mean from those arrays. This check does not invoke MPI. For your own complete set of scans from Section 5D, use `python tools/check_scans.py ../live-scans --only-scans`.
+
+To rerun the following sensitivity calculation, keep the live-scans directory and use the physics environment. For each test power it advances two new 80 s fine-grid solutions. The first converts the original sampled fluxes, the second converts the new fluxes evaluated at those same archived states. All non-sampled steps use the same stored transport coefficients. The predictions for all eight models remain fixed. A small effect here is specific to this intervention. It does not bound the error of a new fully coupled trajectory.
+
+```bash
+set -e
+for p in 17 21 23; do
+  scan="../live-scans/scans_${p}MW.npz"
+  python tools/replay_reference.py "../control-$p" --power "$p" --grid fine \
+    --full --recorded-transport --sampled-flux archive
+  python tools/replay_reference.py "../changed-$p" --power "$p" --grid fine \
+    --full --recorded-transport --sampled-flux "$scan"
+  python tools/check_flux_response.py "$p" "../control-$p" "../changed-$p" \
+    "$scan" "../live-scans/response-$p.json" --save-samples "../live-scans/test_${p}MW.npz"
+done
+python tools/check_scans.py ../live-scans
+```
+
+The final comparison computes the relative gain from the ratio of the two mean scores. Averaging the three power-specific percentages would change the result. Treat an appreciable difference between the control and the original reference as an additional source of uncertainty.
+
+| Power | Original sampled fluxes, gain (%) | Recomputed sampled fluxes, gain (%) |
+| --- | ---: | ---: |
+| [17 MW](provenance/independent_flux/response-17.json) | 1.079914 | 1.079925 |
+| [21 MW](provenance/independent_flux/response-21.json) | 1.336583 | 1.336645 |
+| [23 MW](provenance/independent_flux/response-23.json) | 1.358858 | 1.358953 |
+| Ratio of means | **1.263849** | **1.263907** |
+
+The three controls all satisfied the 10⁻⁷ replay criterion. The changed runs exceeded that threshold. The largest relative L2 discrepancy over the five fields and all steps reached 0.1081% at 21 MW. With model predictions fixed, the gain changed by **0.000058 percentage points**. This calculation isolates the effect of replacing sampled reference fluxes and does not evaluate training with a different reference.
 
 <a id="figures"></a>
 ## 6. Rebuild figures and tables
@@ -239,7 +355,9 @@ cd ..
 
 Each PDF has 14 pages. The early independent model has [four additional figures](legacy/reduced_transport/README.md) that can be regenerated with `python tools/render_reduced.py --output ../early-plots`. The [six tables](results/paper) have 55 rows in total. The optional `tools/extract_paper.py` is for comparison with separately held manuscript sources. No private manuscript or conference account is needed to reproduce the numerical results.
 
-`python tools/check_figures.py` checks both editions without invoking TeX. It recomputes the data, labels and marker positions in Figures 3, 7 and 10. The crossing analysis uses the same 79 ITG, 18 TEM and 76 ETG scans with common crossings in all three models. For the nine other data figures, the check covers the original PDF hashes recorded in the TikZ source. It does not extract values from the rendered curves. Figures 1 and 2 are schematics.
+`python tools/check_figures.py` checks both editions without invoking TeX. It recomputes the 29 labels and positions in Figures 3, 7 and 10. The crossing analysis uses the same 79 ITG, 18 TEM and 76 ETG scans with common crossings in all three models. Figures 1 and 2 are schematics.
+
+The nine remaining data figures are linked to the original PDF hashes. The [coordinate check](tools/check_plot_data.py) also reconstructs the plotted values from profiles, gradient diagnostics, accepted steps, refinement data and validation records. In each language it checks 218 series in 54 panels covering 8,345 source points and six gradient medians. It maps the data to the printed axes and compares the TikZ vertices within 0.001 bp. For seven long paths in Figures 8 and 9 the original renderer reduced the vertex count. For those paths the check measures the maximum vertex-to-polyline distance in both directions, with a limit of 0.1 bp (1 bp = 1/72 inch). These are rendering tolerances. Data and scores are checked separately at numerical precision.
 
 <a id="limits"></a>
 ## 7. What counts as a match?
@@ -250,13 +368,21 @@ A [machine-readable report](provenance/reproduction.json) separates the followin
 
 The [frozen](provenance/cpu/frozen/comparison.csv) and [retrained](provenance/cpu/retrain/comparison.csv) tables show each new score beside the archived score. Each `delta_score` equals the new value minus the archived value. The corresponding profile deltas are in [frozen profiles](provenance/cpu/frozen/profile_comparison.csv) and [retrained profiles](provenance/cpu/retrain/profile_comparison.csv). Run `python tools/check_receipts.py` to check the records against the original arrays and recalculate the means, paired gains and lists of outliers. Both numerical audits run automatically in `tools/reproduce.py`.
 
+The [frozen predictions](provenance/cpu/frozen/predictions.npz) and [retrained predictions](provenance/cpu/retrain/predictions.npz) store the numerical outputs of those CPU runs. Use `numpy.load(..., allow_pickle=False)`. The key `fixed__point_multi__21`, for example, gives 41 frames × 25 radial cells × 3 fields for the 21 MW test. Fields are ion temperature (keV), electron temperature (keV) and electron density (m⁻³). The time axis starts at zero and advances in 2 s increments. Keys beginning with `primary__` stop at the last valid frame. The prefix `reselected__` identifies the other cap-128 test. `pointwise__point_multi` gives the corresponding 4,000 × 8 point predictions in the original row order. The check re-scores all 48 complete cap-128 trajectories in each file and compares the valid portions of the primary runs. After a new run, use `python tools/prediction_bundle.py ../fit` to write your own `../fit/predictions.npz` and verify it against the comparison tables.
+
 * **Frozen inference passed `--strict`.** All 24 primary completion flags and last valid times matched. All 48 complete evaluations at cap 128, the shared valid prefixes of 72 profile sets, the 42 candidates at both validation limits and the 256,000 point values passed their checks. The cap-16 candidate records in frozen mode come from the original training run. The cap-128 scores come from new integrations.
 * **Retraining reproduced the main effect but failed the global strict test.** The two pointwise-tuned trajectories gave a 1.263849% relative improvement. The primary evaluation completed 18 of 24 runs, compared with 20 originally. At cap 128, 15 of 24 fixed-weight evaluations met the numerical tolerance. The exceptions were all powers for direct multi-step training from the public weights and both randomly initialized paths. The former's average score changed by about 0.00000040. The random single-step model selected update 80, whereas the original used the last-iterate fallback at 120. Its fixed-weight score changed from 2.679104 to 3.132847. Reselecting at cap 128 gave 2.556645. The random multi-step score changed from 2.391576 to 2.443283. A new training run can therefore produce different individual results. The program reports these discrepancies without changing the tolerance.
 * **Input and figure checks.** Regenerating the queries and rebuilding the subsets recovered the recorded row IDs, labels and groups. The 11 original analysis figures, both 14-page plot galleries and four historical figures were regenerated. The earlier independent reduced model reproduced all 30 profile comparisons. See [its documentation](legacy/reduced_transport/README.md) and [the preliminary solver and pointwise records](legacy/solver_development/README.md).
 
+To rerun the original point-fit and preliminary solver checks separately, use `python tools/replay_development.py ../development`. This independent route rebuilds the original 19 and 20 MW baselines without the test labels. It checks both pointwise learning rates, validation over three possibly overlapping subsets, forward prediction, and the first-step Jacobian and nonlinear iteration diagnostics. These calibrations use QLKNN. The original failed attempts at coupling QuaLiKiz remain identified as preliminary in [the development archive](legacy/solver_development/README.md).
+
+The early nonlinear solver used repeated and rejected steps. The [index](legacy/solver_development/iterations/sources.csv) links 41 original names to 34 distinct archived snapshots. `tools/check_development.py` recovers all [233 recorded iterations](legacy/solver_development/iterations/residuals.csv) and checks the final norms against the 100 residual components at each snapshot without executing a Pickle. The four channel columns report scaled maxima. The last available iterate passed the 10⁻⁴ threshold in 10 snapshots. The attempts overlap. These counts cannot establish convergence of the accepted 80 s references.
+
 ### The earlier 17 MW time grid
 
 The accepted 80 s trajectory and every training and test package are included. A separate post hoc comparison used an earlier grid through 72 s. The first 33 scored times are shared. For the remaining three old times (68, 70 and 72 s), the repository has the [original individual scores and checksums](coursework/qlk_experiments/metrics/history_sensitivity_17.json) and [474 common-time comparisons](coursework/qlk_gridcheck17/evidence/exact_time_repetition/matched.csv). The three original superseded arrays are unavailable. `tools/check_supplement.py` checks the 36 accepted frames, 33 shared old frames and the recorded scalar results. If the three originals are available, pass `--old-17 path/to/earlier.npz` with `t_s = [68, 70, 72]` and arrays `T_i_keV`, `T_e_keV` and `n_e_m3` of shape `(3, 25)`.
+
+If you possess the original six files, place `check_68.json`, `check_70.json`, `check_72.json` and the corresponding `interval_68.pkl`, `interval_70.pkl`, `interval_72.pkl` in a separate trusted directory. Run `python tools/history17.py original ../old-files --report ../extracted` in the Linux CPU environment. The helper checks all six SHA-256 values before deserializing any restart. It writes `earlier_17MW.npz` only after the original scores pass. This recovery route is optional and has only been tested for rejection of mismatched files.
 
 The trial identifiers in the matched-time record preserve 41 accepted intervals. Each records its end time and number of coarse steps. The original fine grid places twice as many steps in each interval, with the same `numpy.linspace` construction. `history17.py grid` checks all 237 distinct matching times, reported step widths and both checkpoint hashes. To independently integrate this historical **fine** grid, first build QuaLiKiz as in [Section 5](#build). This optional run requires 1,628 further steps. Its outputs are independent calculations and must remain separate from the original evidence.
 
