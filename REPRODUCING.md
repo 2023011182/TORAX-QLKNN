@@ -1,6 +1,6 @@
 # Reproducing the ITER ramp-up experiments
 
-[快速复算](README.md) · [环境](#environment) · [固定权重测试](#evaluate) · [从头训练](#train) · [逐点数据](#points) · [参考轨迹](#reference) · [图表](#figures) · [数值判据](#limits) · [早期实验](legacy/reduced_transport/README.md)
+[Project overview](README.md) · [中文复现指南](REPRODUCING.zh-CN.md) · [Setup](#environment) · [Evaluation](#evaluate) · [Training](#train) · [Point data](#points) · [References](#reference) · [Figures](#figures) · [Tolerances](#limits) · [Earlier experiments](legacy/reduced_transport/README.md)
 
 Run commands from the root of a fresh clone. Record `git rev-parse HEAD` with your results. Use a new output directory for each run and keep the original `coursework/` tree unchanged. The main numerical inputs and weights are ordinary Git files. The optional superseded-grid check has a separate scope in [Section 7](#limits). CPU users can run the numerical audit without a GPU. Use an ordinary, non-root account.
 

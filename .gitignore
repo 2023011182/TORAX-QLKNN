@@ -117,6 +117,7 @@
 /provenance/cpu/*/paper-tables/tables/*
 !/provenance/cpu/*/paper-tables/tables/*.csv
 !/REPRODUCING.md
+!/REPRODUCING.zh-CN.md
 !/tests/
 /tests/*
 !/tests/*.py
